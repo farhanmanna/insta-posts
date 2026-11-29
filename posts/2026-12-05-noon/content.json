@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Gaming",
+ "slides": [
+  {
+   "hindi": "Ek aur game khelte hain",
+   "english": "Let's play one more game."
+  },
+  {
+   "hindi": "Mera level upgrade ho gaya",
+   "english": "I've reached the next level."
+  },
+  {
+   "hindi": "Mera controller kaam nahi kar raha",
+   "english": "My controller isn't working properly."
+  },
+  {
+   "hindi": "Game bahut lag kar raha hai",
+   "english": "The game keeps lagging."
+  },
+  {
+   "hindi": "Mujhe boss ko harana hai",
+   "english": "I have to beat the boss."
+  }
+ ],
+ "question": {
+  "hindi": "Tum online khelte ho?",
+  "prompt": "How do you say this in English?"
+ }
+}

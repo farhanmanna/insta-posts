@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Ideas and careers: Put forward, Job / Work / Career and more",
+ "pages": [
+  {
+   "title": "Put forward",
+   "meaning": "to suggest an idea or a name",
+   "synonym": "suggest, propose",
+   "examples": [
+    "She *put forward* a new idea.",
+    "Two names were *put forward* today."
+   ],
+   "tip": [
+    "Put forward -> suggest formally"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Job / Work / Career",
+   "intro": "Similar words, different uses.",
+   "columns": [
+    {
+     "label": "Job",
+     "examples": [
+      "Find a *job*.",
+      "A *job* interview."
+     ],
+     "note": "One paid position"
+    },
+    {
+     "label": "Work",
+     "examples": [
+      "Hard *work* pays off.",
+      "I'm at *work*."
+     ],
+     "note": "Effort or place"
+    },
+    {
+     "label": "Career",
+     "examples": [
+      "A *career* in law.",
+      "*Career* goals."
+     ],
+     "note": "Long-term path"
+    }
+   ],
+   "tip": [
+    "Job -> one position",
+    "Career -> your whole path"
+   ]
+  },
+  {
+   "title": "Pick out",
+   "meaning": "to choose one from a group",
+   "synonym": "select, choose",
+   "examples": [
+    "*Pick out* a shirt you like.",
+    "She *picked out* a red dress."
+   ],
+   "tip": [
+    "Pick out -> choose carefully"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Like vs As",
+   "intro": "Easy to mix up.",
+   "left": {
+    "label": "Like",
+    "examples": [
+     "She looks *like* her mum.",
+     "It tastes *like* chicken."
+    ],
+    "note": "Similar to"
+   },
+   "right": {
+    "label": "As",
+    "examples": [
+     "She works *as* a nurse.",
+     "Use it *as* a spoon."
+    ],
+    "note": "In the role of"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Like -> similar to",
+    "As -> in the role of"
+   ]
+  },
+  {
+   "title": "Get the ball rolling",
+   "meaning": "to start an activity or process",
+   "synonym": "get started",
+   "examples": [
+    "Let's *get the ball rolling* now.",
+    "Someone has to *get the ball rolling*."
+   ],
+   "tip": [
+    "Idiom: start the process"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'She works ___ a nurse at the hospital.'",
+   "options": [
+    "a) like",
+    "b) as"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

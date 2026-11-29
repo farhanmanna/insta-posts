@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Stress and patience: Hit the roof, Good vs Well and more",
+ "pages": [
+  {
+   "title": "Hit the roof",
+   "meaning": "to become suddenly very angry",
+   "synonym": "blow up, explode",
+   "examples": [
+    "Dad *hit the roof* when he saw it.",
+    "Mum will *hit the roof* if we're late."
+   ],
+   "tip": [
+    "Idiom: very angry, very fast"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Good vs Well",
+   "intro": "Adjective or adverb? Choose carefully.",
+   "left": {
+    "label": "Good",
+    "examples": [
+     "She's a *good* cook.",
+     "That's a *good* idea."
+    ],
+    "note": "Describes a noun"
+   },
+   "right": {
+    "label": "Well",
+    "examples": [
+     "She sings *well*.",
+     "He speaks English *well*."
+    ],
+    "note": "Describes an action"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Good -> describes a noun",
+    "Well -> describes a verb"
+   ]
+  },
+  {
+   "title": "The last straw",
+   "meaning": "the final problem that makes you lose patience",
+   "synonym": "breaking point",
+   "examples": [
+    "Being late again was *the last straw*.",
+    "That noise was *the last straw*!"
+   ],
+   "tip": [
+    "Idiom: the final thing that's too much"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Stop -ing vs Stop to",
+   "intro": "Both use 'stop', but the meanings differ.",
+   "left": {
+    "label": "Stop + -ing",
+    "examples": [
+     "I *stopped* smoking last year.",
+     "She *stopped* eating sugar."
+    ],
+    "note": "Quit the habit"
+   },
+   "right": {
+    "label": "Stop + to",
+    "examples": [
+     "I *stopped* to buy milk.",
+     "We *stopped* to rest."
+    ],
+    "note": "Pause, then act"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Stop -ing -> quit a habit",
+    "Stop to -> pause to do"
+   ]
+  },
+  {
+   "title": "Bite your tongue",
+   "meaning": "to stop yourself from saying something",
+   "synonym": "hold back",
+   "examples": [
+    "I *bit my tongue* in the meeting.",
+    "Please *bite your tongue* for now."
+   ],
+   "tip": [
+    "Idiom: stay quiet on purpose"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'She speaks English very ___.'",
+   "options": [
+    "a) good",
+    "b) well"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Sleep and daily routines",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "ROUTINE",
+     "bullets": [
+      "A regular order of daily activities.",
+      "Also an adjective: *routine* check-ups."
+     ],
+     "examples": [
+      "My morning *routine* starts with a glass of water.",
+      "A *routine* bedtime helps your body rest."
+     ]
+    },
+    {
+     "heading": "INSOMNIA",
+     "bullets": [
+      "Difficulty falling or staying asleep.",
+      "A noun; not used as a verb."
+     ],
+     "examples": [
+      "Stress can cause *insomnia* for weeks.",
+      "Many people with *insomnia* feel tired all day."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "EVERYDAY",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "sleepy",
+     "drowsy"
+    ],
+    [
+     "wake up",
+     "awaken"
+    ],
+    [
+     "get up early",
+     "rise early"
+    ],
+    [
+     "a short nap",
+     "brief rest"
+    ],
+    [
+     "stay up late",
+     "remain awake"
+    ],
+    [
+     "a bad dream",
+     "nightmare"
+    ],
+    [
+     "sleep badly",
+     "sleep poorly"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "BEDTIME HABITS",
+   "tag": "PHRASES",
+   "rows": [
+    [
+     "switch off phones",
+     "limit screen use"
+    ],
+    [
+     "relax before bed",
+     "wind down"
+    ],
+    [
+     "avoid coffee",
+     "limit caffeine"
+    ],
+    [
+     "same bedtime daily",
+     "regular schedule"
+    ],
+    [
+     "sleep well",
+     "rest soundly"
+    ],
+    [
+     "feel rested",
+     "feel refreshed"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "SLEEP WORDS",
+   "items": [
+    {
+     "word": "Restless",
+     "meaning": "unable to relax or keep still",
+     "example": "The baby was *restless* all night."
+    },
+    {
+     "word": "Circadian rhythm",
+     "meaning": "the body's natural daily clock",
+     "example": "Light affects your *circadian rhythm*."
+    },
+    {
+     "word": "Melatonin",
+     "meaning": "a hormone that helps control sleep",
+     "example": "Darkness increases *melatonin* production."
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "RECOMMEND",
+     "bullets": [
+      "Means to suggest something is good.",
+      "Followed by a noun or verb-ing."
+     ],
+     "example": "Experts *recommend* at least seven hours of sleep."
+    },
+    {
+     "heading": "SUFFER FROM",
+     "bullets": [
+      "Means to have a problem or illness.",
+      "Often used with *insomnia* or *stress*."
+     ],
+     "example": "Many students *suffer from* lack of sleep."
+    },
+    {
+     "heading": "DISRUPT",
+     "bullets": [
+      "Means to interrupt something normal.",
+      "Common with *sleep* or *routine*."
+     ],
+     "example": "Noise can *disrupt* your sleep."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Fill the gap: 'Noise can ___ your sleep.'",
+   "options": [
+    "a) disrupt",
+    "b) disruption"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Exam Results",
+ "slides": [
+  {
+   "hindi": "Result kab aayega?",
+   "english": "When will the results be declared?"
+  },
+  {
+   "hindi": "Maine bahut mehnat ki thi",
+   "english": "I had worked really hard for these exams."
+  },
+  {
+   "hindi": "Marks ummeed se kam aaye",
+   "english": "I scored lower marks than I expected."
+  },
+  {
+   "hindi": "Ummeed hai is baar pass ho jaunga",
+   "english": "I hope I passed this time."
+  },
+  {
+   "hindi": "Badhai ho, tum topper ho!",
+   "english": "Congratulations, you topped the class!"
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe dobara exam dena padega",
+  "prompt": "How do you say this in English?"
+ }
+}

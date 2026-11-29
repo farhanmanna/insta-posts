@@ -1,0 +1,116 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Winding down: Wind down, Turn in, Some / Any / No and more",
+ "pages": [
+  {
+   "title": "Wind down",
+   "meaning": "to relax after a busy day",
+   "synonym": "unwind, relax",
+   "examples": [
+    "I like to *wind down* with music.",
+    "Let's *wind down* after the exam."
+   ],
+   "tip": [
+    "Wind down -> relax slowly",
+    "Used for evenings and breaks"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Good at vs Good for",
+   "intro": "Both use 'good' with a preposition.",
+   "left": {
+    "label": "Good at",
+    "examples": [
+     "She's *good at* maths.",
+     "I'm *good at* cooking."
+    ],
+    "note": "Skill or ability"
+   },
+   "right": {
+    "label": "Good for",
+    "examples": [
+     "Exercise is *good for* you.",
+     "Fruit is *good for* health."
+    ],
+    "note": "Helpful or healthy"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "good at -> skill [check]",
+    "good for -> benefit [check]"
+   ]
+  },
+  {
+   "title": "Turn in",
+   "meaning": "to go to bed",
+   "synonym": "go to sleep",
+   "examples": [
+    "I'm exhausted, so I'll *turn in* now.",
+    "We *turned in* early last night."
+   ],
+   "tip": [
+    "Turn in -> go to bed",
+    "Informal, used in the evening"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Some / Any / No",
+   "intro": "All about how much or how many.",
+   "columns": [
+    {
+     "label": "Some",
+     "examples": [
+      "Want *some* tea?",
+      "*Some* people agree."
+     ],
+     "note": "Positives and offers"
+    },
+    {
+     "label": "Any",
+     "examples": [
+      "Any questions?",
+      "I don't have *any*."
+     ],
+     "note": "Questions, negatives"
+    },
+    {
+     "label": "No",
+     "examples": [
+      "*No* money left.",
+      "There's *no* milk."
+     ],
+     "note": "Means not any"
+    }
+   ],
+   "tip": [
+    "Any -> questions & negatives",
+    "No -> means 'not any'"
+   ]
+  },
+  {
+   "title": "Sleep like a log",
+   "meaning": "to sleep very deeply and soundly",
+   "synonym": "sleep soundly",
+   "examples": [
+    "I *slept like a log* last night.",
+    "After the trek, we *slept like logs*."
+   ],
+   "tip": [
+    "Idiom: deep, heavy sleep"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'I don't have ___ time tonight.'",
+   "options": [
+    "a) some",
+    "b) any"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

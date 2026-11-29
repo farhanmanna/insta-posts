@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Car Service",
+ "slides": [
+  {
+   "hindi": "Gaadi ki service kab due hai?",
+   "english": "When is the car service due?"
+  },
+  {
+   "hindi": "Engine oil change karna hai",
+   "english": "The engine oil needs to be changed."
+  },
+  {
+   "hindi": "Brake se awaaz aa rahi hai",
+   "english": "There's a noise coming from the brakes."
+  },
+  {
+   "hindi": "Gaadi kab tak ready hogi?",
+   "english": "When will my car be ready?"
+  },
+  {
+   "hindi": "Tyre ka air pressure check kar dijiye",
+   "english": "Please check the tyre air pressure."
+  }
+ ],
+ "question": {
+  "hindi": "Gaadi ka AC thanda nahi kar raha",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Ageing population and retirement",
+ "pages": [
+  {
+   "type": "glossary",
+   "left": "CHATTY",
+   "right": "ACADEMIC",
+   "rows": [
+    [
+     "old people",
+     "the elderly"
+    ],
+    [
+     "people over 65",
+     "senior citizens"
+    ],
+    [
+     "lots of old people",
+     "an ageing population"
+    ],
+    [
+     "money after retiring",
+     "pension"
+    ],
+    [
+     "stop working",
+     "retire"
+    ],
+    [
+     "get sick",
+     "fall ill"
+    ],
+    [
+     "look after",
+     "provide care"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "PENSION",
+     "bullets": [
+      "Money paid to people after they retire.",
+      "Often funded by workers and governments."
+     ],
+     "examples": [
+      "Many workers rely on a *pension* after retiring.",
+      "Some governments are reviewing their *pension* systems."
+     ]
+    },
+    {
+     "heading": "LIFE EXPECTANCY",
+     "bullets": [
+      "The average number of years a person lives.",
+      "It has risen in most developed countries."
+     ],
+     "examples": [
+      "*Life expectancy* has risen over the last century.",
+      "Better healthcare has improved *life expectancy*."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "AGEING",
+     "bullets": [
+      "Getting older over time.",
+      "Used with *population* or *society*."
+     ],
+     "example": "The *ageing* population needs more doctors."
+    },
+    {
+     "heading": "DEPENDENT",
+     "bullets": [
+      "Relying on someone for support.",
+      "Often followed by *on* and a noun."
+     ],
+     "example": "Many elderly people are *dependent on* carers."
+    },
+    {
+     "heading": "CARER",
+     "bullets": [
+      "A person who looks after someone ill.",
+      "Also called a caregiver."
+     ],
+     "example": "Family members often work as unpaid *carers*."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "RETIREMENT PHRASES",
+   "tag": "IELTS",
+   "rows": [
+    [
+     "save money",
+     "accumulate savings"
+    ],
+    [
+     "have enough money",
+     "be financially secure"
+    ],
+    [
+     "keep busy",
+     "stay active"
+    ],
+    [
+     "live alone",
+     "live independently"
+    ],
+    [
+     "get help",
+     "receive assistance"
+    ],
+    [
+     "feel lonely",
+     "experience isolation"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "POPULATION WORDS",
+   "items": [
+    {
+     "word": "Demographic",
+     "meaning": "relating to the make-up of a population",
+     "example": "A *demographic* shift is affecting schools and hospitals."
+    },
+    {
+     "word": "Birth rate",
+     "meaning": "the number of births per 1,000 people",
+     "example": "The *birth rate* has fallen in many countries."
+    },
+    {
+     "word": "Retiree",
+     "meaning": "a person who has stopped working",
+     "example": "My uncle, a *retiree*, volunteers at the library."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'money paid to people after they retire'?",
+   "options": [
+    "a) pension",
+    "b) pensioner"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

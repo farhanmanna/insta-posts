@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Favours and help: Pick someone's brain, Buy vs Bring and more",
+ "pages": [
+  {
+   "title": "Pick someone's brain",
+   "meaning": "to ask someone for their advice or ideas",
+   "synonym": "ask for advice",
+   "examples": [
+    "Can I *pick your brain* about this?",
+    "I *picked her brain* about careers."
+   ],
+   "tip": [
+    "Idiom: ask an expert for help"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Buy vs Bring",
+   "intro": "Easy to confuse, but very different.",
+   "left": {
+    "label": "Buy",
+    "examples": [
+     "I *bought* a new bag.",
+     "Let's *buy* some milk."
+    ],
+    "note": "Pay for it"
+   },
+   "right": {
+    "label": "Bring",
+    "examples": [
+     "*Bring* your ID tomorrow.",
+     "She *brought* snacks for us."
+    ],
+    "note": "Take it to a place"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Buy -> pay for something",
+    "Bring -> carry to a place"
+   ]
+  },
+  {
+   "title": "Off the hook",
+   "meaning": "no longer in trouble or responsibility",
+   "synonym": "let off, cleared",
+   "examples": [
+    "The teacher let me *off the hook*.",
+    "You're *off the hook* this time!"
+   ],
+   "tip": [
+    "Idiom: free from blame or duty"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Actually vs Currently",
+   "intro": "False friends for many learners.",
+   "left": {
+    "label": "Actually",
+    "examples": [
+     "*Actually*, I'm not hungry.",
+     "I *actually* liked it."
+    ],
+    "note": "In fact"
+   },
+   "right": {
+    "label": "Currently",
+    "examples": [
+     "I'm *currently* in Pune.",
+     "The shop is *currently* closed."
+    ],
+    "note": "At the moment"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Actually -> in fact",
+    "Currently -> at the moment"
+   ]
+  },
+  {
+   "title": "Pull strings",
+   "meaning": "to use influence to get something",
+   "synonym": "use connections",
+   "examples": [
+    "He *pulled strings* to get the job.",
+    "Don't *pull strings* for me."
+   ],
+   "tip": [
+    "Idiom: get help through contacts"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'Please ___ your ID to the office tomorrow.'",
+   "options": [
+    "a) buy",
+    "b) bring"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

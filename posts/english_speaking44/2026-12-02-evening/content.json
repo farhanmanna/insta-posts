@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Pharmacy",
+ "slides": [
+  {
+   "hindi": "Kya aapke paas yeh medicine hai?",
+   "english": "Do you have this medicine?"
+  },
+  {
+   "hindi": "Iske liye prescription chahiye?",
+   "english": "Do I need a prescription for this?"
+  },
+  {
+   "hindi": "Yeh medicine khane ke baad lo",
+   "english": "Take this medicine after eating."
+  },
+  {
+   "hindi": "Din mein kitni goliyan leni hain?",
+   "english": "How many tablets should I take daily?"
+  },
+  {
+   "hindi": "Kya iska koi side effect hai?",
+   "english": "Does this medicine have any side effects?"
+  }
+ ],
+ "question": {
+  "hindi": "Ek strip de dijiye",
+  "prompt": "How do you say this in English?"
+ }
+}

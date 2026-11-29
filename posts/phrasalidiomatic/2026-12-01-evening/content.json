@@ -1,0 +1,107 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Getting things done: Carry out, Pull off, Who vs Which and more",
+ "pages": [
+  {
+   "title": "Carry out",
+   "meaning": "to do or complete a task",
+   "synonym": "perform, complete",
+   "examples": [
+    "Engineers will *carry out* repairs tomorrow.",
+    "We *carried out* a short survey."
+   ],
+   "tip": [
+    "Carry out -> do a job",
+    "Formal, used for plans and tasks"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Farther vs Further",
+   "intro": "Both compare distance or amount.",
+   "left": {
+    "label": "Farther",
+    "examples": [
+     "The park is *farther*.",
+     "*Farther* than I thought."
+    ],
+    "note": "Physical distance"
+   },
+   "right": {
+    "label": "Further",
+    "examples": [
+     "Any *further* questions?",
+     "Let's discuss it *further*."
+    ],
+    "note": "More or extra"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Farther -> physical distance",
+    "Further -> more, extra"
+   ]
+  },
+  {
+   "title": "Pull off",
+   "meaning": "to succeed at something difficult",
+   "synonym": "manage, achieve",
+   "examples": [
+    "She *pulled off* the impossible.",
+    "They *pulled off* a surprise win."
+   ],
+   "tip": [
+    "Pull off -> succeed [check]"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Who vs Which",
+   "intro": "Both start a relative clause.",
+   "left": {
+    "label": "Who",
+    "examples": [
+     "The girl *who* helped me.",
+     "A man *who* sells tea."
+    ],
+    "note": "For people"
+   },
+   "right": {
+    "label": "Which",
+    "examples": [
+     "The phone *which* broke.",
+     "The shop *which* opened today."
+    ],
+    "note": "For things"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Who -> people",
+    "Which -> things"
+   ]
+  },
+  {
+   "title": "Call the shots",
+   "meaning": "to be in charge and make the decisions",
+   "synonym": "be in control",
+   "examples": [
+    "Her mum *calls the shots* at home.",
+    "He likes to *call the shots* at work."
+   ],
+   "tip": [
+    "Idiom: the one who decides"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'The girl ___ helped me was very kind.'",
+   "options": [
+    "a) which",
+    "b) who"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

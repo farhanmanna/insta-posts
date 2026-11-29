@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "End of week: Rain cats and dogs, Imply vs Infer and more",
+ "pages": [
+  {
+   "title": "Rain cats and dogs",
+   "meaning": "to rain very heavily",
+   "synonym": "pour down",
+   "examples": [
+    "It's *raining cats and dogs* outside.",
+    "We got wet; it *rained cats and dogs*."
+   ],
+   "tip": [
+    "Idiom: a very heavy downpour"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Sensible vs Sensitive",
+   "intro": "Two words that look alike.",
+   "left": {
+    "label": "Sensible",
+    "examples": [
+     "That's a *sensible* choice.",
+     "Be *sensible* about money."
+    ],
+    "note": "Wise, practical"
+   },
+   "right": {
+    "label": "Sensitive",
+    "examples": [
+     "I have *sensitive* skin.",
+     "She's *sensitive* about this."
+    ],
+    "note": "Easily upset"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Sensible -> wise, practical",
+    "Sensitive -> easily upset or affected"
+   ]
+  },
+  {
+   "title": "Once and for all",
+   "meaning": "finally and permanently",
+   "synonym": "for good",
+   "examples": [
+    "Let's solve this *once and for all*.",
+    "I'll settle it *once and for all*."
+   ],
+   "tip": [
+    "Idiom: no more delays"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Imply vs Infer",
+   "intro": "Speaker and listener roles.",
+   "left": {
+    "label": "Imply",
+    "examples": [
+     "Her smile *implied* yes.",
+     "He *implied* I was lazy."
+    ],
+    "note": "Speaker suggests"
+   },
+   "right": {
+    "label": "Infer",
+    "examples": [
+     "I *inferred* he was upset.",
+     "We *inferred* the answer."
+    ],
+    "note": "Listener concludes"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Imply -> suggest indirectly",
+    "Infer -> work out the meaning"
+   ]
+  },
+  {
+   "title": "Beat the clock",
+   "meaning": "to finish before a deadline",
+   "synonym": "finish in time",
+   "examples": [
+    "We *beat the clock* and finished on time.",
+    "Let's *beat the clock* today!"
+   ],
+   "tip": [
+    "Idiom: finish just in time"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'The speaker ___ that the plan was risky, but never said it.'",
+   "options": [
+    "a) inferred",
+    "b) implied"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

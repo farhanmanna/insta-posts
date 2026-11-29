@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Tailor Shop",
+ "slides": [
+  {
+   "hindi": "Kurta ke side thode tight karo",
+   "english": "Please take in the sides a little."
+  },
+  {
+   "hindi": "Blouse ki fitting theek nahi hai",
+   "english": "The fitting of this blouse isn't right."
+  },
+  {
+   "hindi": "Sleeves thodi lambi karo",
+   "english": "Please lengthen the sleeves a little."
+  },
+  {
+   "hindi": "Kab tak ready hoga?",
+   "english": "When will it be ready?"
+  },
+  {
+   "hindi": "Button tight laga do",
+   "english": "Could you sew the button back on?"
+  }
+ ],
+ "question": {
+  "hindi": "Mera suit kab milega?",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Parking",
+ "slides": [
+  {
+   "hindi": "Parking yahan allowed nahi hai",
+   "english": "Parking is not allowed here."
+  },
+  {
+   "hindi": "Gaadi kahan park karoon?",
+   "english": "Where should I park the car?"
+  },
+  {
+   "hindi": "Parking ka kitna charge hai?",
+   "english": "How much is the parking charge?"
+  },
+  {
+   "hindi": "Mujhe basement mein jagah mili",
+   "english": "I found a spot in the basement."
+  },
+  {
+   "hindi": "Gaadi thoda aage le lo",
+   "english": "Please move the car a little forward."
+  }
+ ],
+ "question": {
+  "hindi": "Parking mein jagah nahi hai",
+  "prompt": "How do you say this in English?"
+ }
+}

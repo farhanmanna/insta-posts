@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Sharing and sayings: Go Dutch, Can vs Could and more",
+ "pages": [
+  {
+   "title": "Go Dutch",
+   "meaning": "to share a bill equally between everyone",
+   "synonym": "split the bill",
+   "examples": [
+    "Let's *go Dutch* on the bill.",
+    "We *went Dutch* on the trip."
+   ],
+   "tip": [
+    "Idiom: everyone pays their own share"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Can vs Could",
+   "intro": "Both are about ability.",
+   "left": {
+    "label": "Can",
+    "examples": [
+     "I *can* swim now.",
+     "*Can* I ask something?"
+    ],
+    "note": "Now or in general"
+   },
+   "right": {
+    "label": "Could",
+    "examples": [
+     "I *could* read at four.",
+     "*Could* you help, please?"
+    ],
+    "note": "Past ability or polite"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Can -> ability now",
+    "Could -> past ability or polite"
+   ]
+  },
+  {
+   "title": "Cry wolf",
+   "meaning": "to ask for help when you don't really need it",
+   "synonym": "raise a false alarm",
+   "examples": [
+    "Don't *cry wolf* about small things.",
+    "He *cried wolf* too often."
+   ],
+   "tip": [
+    "Idiom: false alarms lose trust"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Hear of vs Hear from",
+   "intro": "Both use 'hear' with a preposition.",
+   "left": {
+    "label": "Hear of",
+    "examples": [
+     "I've *heard of* that film.",
+     "Have you *heard of* him?"
+    ],
+    "note": "Know it exists"
+   },
+   "right": {
+    "label": "Hear from",
+    "examples": [
+     "I haven't *heard from* Sam.",
+     "Did you *hear from* her?"
+    ],
+    "note": "Get news from"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Hear of -> know about",
+    "Hear from -> get news from"
+   ]
+  },
+  {
+   "title": "Tie the knot",
+   "meaning": "to get married",
+   "synonym": "get married, wed",
+   "examples": [
+    "They *tied the knot* in June.",
+    "My cousin *tied the knot* last year."
+   ],
+   "tip": [
+    "Idiom: getting married"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'I haven't ___ my cousin for months.'",
+   "options": [
+    "a) heard of",
+    "b) heard from"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Ordering Pizza",
+ "slides": [
+  {
+   "hindi": "Ek medium veg pizza dijiye",
+   "english": "I'd like one medium veggie pizza."
+  },
+  {
+   "hindi": "Extra cheese daal dijiye",
+   "english": "Please add extra cheese."
+  },
+  {
+   "hindi": "Pizza kitne minute mein aayega?",
+   "english": "How many minutes will the pizza take?"
+  },
+  {
+   "hindi": "Coke bhi add kar dijiye",
+   "english": "Please add a Coke too."
+  },
+  {
+   "hindi": "Mera flat teesri manzil par hai",
+   "english": "My flat is on the third floor."
+  }
+ ],
+ "question": {
+  "hindi": "Cash mein pay karunga",
+  "prompt": "How do you say this in English?"
+ }
+}

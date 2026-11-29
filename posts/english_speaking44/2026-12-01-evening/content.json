@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Gifts",
+ "slides": [
+  {
+   "hindi": "Yeh tumhare liye gift hai",
+   "english": "This is a gift for you."
+  },
+  {
+   "hindi": "Kya ise gift wrap kar sakte ho?",
+   "english": "Can you gift-wrap this, please?"
+  },
+  {
+   "hindi": "Birthday ke liye kuch lena hai",
+   "english": "I need to buy something for a birthday."
+  },
+  {
+   "hindi": "Tumhe gift pasand aaya?",
+   "english": "Did you like the gift?"
+  },
+  {
+   "hindi": "Bahut shukriya, yeh bahut sundar hai",
+   "english": "Thank you, it's really beautiful."
+  }
+ ],
+ "question": {
+  "hindi": "Gift ke saath card bhi dedo",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Coffee Shop",
+ "slides": [
+  {
+   "hindi": "Ek cappuccino dena, please",
+   "english": "Can I get a cappuccino, please?"
+  },
+  {
+   "hindi": "Coffee mein cheeni kam daalna",
+   "english": "Please use less sugar in my coffee."
+  },
+  {
+   "hindi": "Iced latte bana do",
+   "english": "Could you make that an iced latte?"
+  },
+  {
+   "hindi": "Yeh table khaali hai kya?",
+   "english": "Is this table free?"
+  },
+  {
+   "hindi": "Wi-Fi ka password kya hai?",
+   "english": "What's the Wi-Fi password, please?"
+  }
+ ],
+ "question": {
+  "hindi": "Coffee thandi ho gayi hai",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Flatmates",
+ "slides": [
+  {
+   "hindi": "Kitchen ki safai teri baari hai",
+   "english": "It's your turn to clean the kitchen."
+  },
+  {
+   "hindi": "Bijli ka bill bhar diya kya?",
+   "english": "Have you paid the electricity bill?"
+  },
+  {
+   "hindi": "Toothpaste khatam ho gaya",
+   "english": "We've run out of toothpaste."
+  },
+  {
+   "hindi": "Raat ko music dheemi rakho",
+   "english": "Please keep the music down at night."
+  },
+  {
+   "hindi": "Mera khana kisne khaya?",
+   "english": "Who ate my leftover food?"
+  }
+ ],
+ "question": {
+  "hindi": "Rent kal tak dena hai",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Volunteering and charity",
+ "pages": [
+  {
+   "type": "boxes",
+   "title": "CHARITY WORDS",
+   "items": [
+    {
+     "word": "Volunteer",
+     "meaning": "someone who works without pay",
+     "example": "Hundreds of *volunteers* helped after the flood."
+    },
+    {
+     "word": "Donate",
+     "meaning": "to give money or goods for free",
+     "example": "Many people *donate* to local food banks."
+    },
+    {
+     "word": "Fundraiser",
+     "meaning": "an event held to collect money",
+     "example": "The school held a *fundraiser* for winter coats."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SPOKEN",
+   "right": "WRITTEN",
+   "rows": [
+    [
+     "give money",
+     "donate funds"
+    ],
+    [
+     "poor people",
+     "disadvantaged groups"
+    ],
+    [
+     "get people involved",
+     "mobilise communities"
+    ],
+    [
+     "a lot of money",
+     "substantial funds"
+    ],
+    [
+     "do good",
+     "contribute to society"
+    ],
+    [
+     "ask for money",
+     "seek donations"
+    ],
+    [
+     "big help",
+     "considerable support"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "BENEFITS",
+     "bullets": [
+      "Volunteering builds useful work skills.",
+      "It can reduce feelings of loneliness."
+     ],
+     "examples": [
+      "Volunteering can strengthen your *CV*.",
+      "Many people feel *fulfilled* after helping others."
+     ]
+    },
+    {
+     "heading": "MOTIVATION",
+     "bullets": [
+      "Reasons why people choose to help.",
+      "Some want experience for a future career."
+     ],
+     "examples": [
+      "Some people are driven by *altruism*.",
+      "Others simply want to *give back* to their community."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "CHARITY PHRASES",
+   "tag": "SAY",
+   "rows": [
+    [
+     "raise money",
+     "fundraise"
+    ],
+    [
+     "a good cause",
+     "a worthy cause"
+    ],
+    [
+     "a big gift",
+     "a generous donation"
+    ],
+    [
+     "make a difference",
+     "have an impact"
+    ],
+    [
+     "work for free",
+     "volunteer your time"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "APPEAL",
+     "bullets": [
+      "A public request for help or money.",
+      "Often used with *urgent* or *emergency*."
+     ],
+     "example": "The charity made an urgent *appeal* for blankets."
+    },
+    {
+     "heading": "CAUSE",
+     "bullets": [
+      "A goal or movement that people support.",
+      "Often used with *good* or *worthy*."
+     ],
+     "example": "She gives her weekends to a *worthy cause*."
+    },
+    {
+     "heading": "UNPAID",
+     "bullets": [
+      "Adjective: without pay.",
+      "Often used for work or internships."
+     ],
+     "example": "He works as an *unpaid* intern."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Fill the gap: 'The charity made an urgent ___ for blankets.'",
+   "options": [
+    "a) appeal",
+    "b) appetite"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

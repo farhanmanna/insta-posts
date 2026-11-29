@@ -1,0 +1,167 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Careers and jobs",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "CAREER",
+     "bullets": [
+      "A long series of jobs in one field.",
+      "Describes your professional progress over time."
+     ],
+     "examples": [
+      "She built a successful *career* in law.",
+      "A *career* is more than a single job."
+     ]
+    },
+    {
+     "heading": "VOCATION",
+     "bullets": [
+      "A job you feel strongly called to do.",
+      "Often used for teaching or nursing."
+     ],
+     "examples": [
+      "For many people, nursing is a *vocation*.",
+      "Teaching was her *vocation* from an early age."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "JOB WORDS",
+   "tag": "SAY",
+   "rows": [
+    [
+     "get a job",
+     "secure employment"
+    ],
+    [
+     "leave a job",
+     "resign"
+    ],
+    [
+     "get fired",
+     "be dismissed"
+    ],
+    [
+     "a pay rise",
+     "a salary increase"
+    ],
+    [
+     "do well",
+     "excel"
+    ],
+    [
+     "work hard",
+     "strive"
+    ],
+    [
+     "learn skills",
+     "acquire expertise"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "WORKPLACE WORDS",
+   "items": [
+    {
+     "word": "Qualification",
+     "meaning": "an official record of training",
+     "example": "She holds a *qualification* in nursing."
+    },
+    {
+     "word": "Promotion",
+     "meaning": "moving up to a higher job",
+     "example": "He received a *promotion* after two years."
+    },
+    {
+     "word": "Vacancy",
+     "meaning": "a job that is available",
+     "example": "There is a *vacancy* in the accounts team."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "JOB CHAT",
+   "right": "IELTS STYLE",
+   "rows": [
+    [
+     "boss",
+     "supervisor"
+    ],
+    [
+     "job",
+     "occupation"
+    ],
+    [
+     "pay",
+     "remuneration"
+    ],
+    [
+     "go up",
+     "progress"
+    ],
+    [
+     "hard worker",
+     "diligent employee"
+    ],
+    [
+     "good at",
+     "proficient"
+    ],
+    [
+     "co-workers",
+     "colleagues"
+    ],
+    [
+     "new job",
+     "new position"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "APPLY FOR",
+     "bullets": [
+      "Means to ask formally for a job.",
+      "Always followed by *for* and the job."
+     ],
+     "example": "She *applied for* a marketing role."
+    },
+    {
+     "heading": "SUITABLE FOR",
+     "bullets": [
+      "Means right or appropriate for a job.",
+      "Followed by *for* and a noun."
+     ],
+     "example": "He is *suitable for* the leadership role."
+    },
+    {
+     "heading": "ENTRY-LEVEL",
+     "bullets": [
+      "A job for beginners with little experience.",
+      "Often the first step in a career."
+     ],
+     "example": "She started in an *entry-level* post."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'a job for beginners'?",
+   "options": [
+    "a) entry-level",
+    "b) vocational"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

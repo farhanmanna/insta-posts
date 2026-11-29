@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Library",
+ "slides": [
+  {
+   "hindi": "Mujhe yeh kitaab issue karni hai",
+   "english": "I'd like to borrow this book."
+  },
+  {
+   "hindi": "Yeh kitaab kab wapas karni hai?",
+   "english": "When do I need to return this book?"
+  },
+  {
+   "hindi": "Library mein shor mat karo",
+   "english": "Please don't make noise in the library."
+  },
+  {
+   "hindi": "Is kitaab ka naya edition hai?",
+   "english": "Is there a newer edition of this book?"
+  },
+  {
+   "hindi": "Mera library card expire ho gaya",
+   "english": "My library card has expired."
+  }
+ ],
+ "question": {
+  "hindi": "Library mein wifi hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

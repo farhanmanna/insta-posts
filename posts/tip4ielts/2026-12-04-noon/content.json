@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Teenagers and youth",
+ "pages": [
+  {
+   "type": "list",
+   "title": "TEENAGE LIFE",
+   "tag": "PHRASES",
+   "rows": [
+    [
+     "teenage years",
+     "adolescence"
+    ],
+    [
+     "worry a lot",
+     "be anxious"
+    ],
+    [
+     "make friends",
+     "form friendships"
+    ],
+    [
+     "pay attention",
+     "concentrate"
+    ],
+    [
+     "want to be different",
+     "rebel"
+    ],
+    [
+     "spend time online",
+     "be online"
+    ],
+    [
+     "a good student",
+     "a diligent student"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "ADOLESCENT",
+     "bullets": [
+      "A formal word for a teenager.",
+      "Common in academic writing."
+     ],
+     "example": "*Adolescents* often face pressure from their peers."
+    },
+    {
+     "heading": "SPEND TIME ON",
+     "bullets": [
+      "Means to use time doing something.",
+      "Use with a noun or verb-ing."
+     ],
+     "example": "Many teenagers *spend time on* social media."
+    },
+    {
+     "heading": "INFLUENCE",
+     "bullets": [
+      "Means to affect how someone thinks or acts.",
+      "Works as a noun or a verb."
+     ],
+     "example": "Role models can *influence* young people."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "TEEN TALK",
+   "right": "IELTS",
+   "rows": [
+    [
+     "teens",
+     "adolescents"
+    ],
+    [
+     "mess around",
+     "misbehave"
+    ],
+    [
+     "really bad",
+     "detrimental"
+    ],
+    [
+     "show off",
+     "boast"
+    ],
+    [
+     "a lot of stress",
+     "considerable pressure"
+    ],
+    [
+     "grow up",
+     "mature"
+    ],
+    [
+     "learn",
+     "acquire knowledge"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "YOUTH WORDS",
+   "items": [
+    {
+     "word": "Mentor",
+     "meaning": "an experienced adviser for a younger person",
+     "example": "She has a *mentor* at her new job."
+    },
+    {
+     "word": "Apprenticeship",
+     "meaning": "paid training while working in a trade",
+     "example": "He began an *apprenticeship* as an electrician."
+    },
+    {
+     "word": "Gap year",
+     "meaning": "a break from study before university",
+     "example": "Many students take a *gap year* before university."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "CONFIDENCE",
+     "bullets": [
+      "Belief in your own abilities.",
+      "Low confidence can affect young people's choices."
+     ],
+     "examples": [
+      "Sports clubs can build *confidence* in teenagers.",
+      "She spoke with real *confidence* in her presentation."
+     ]
+    },
+    {
+     "heading": "ROLE MODELS",
+     "bullets": [
+      "People young people admire and copy.",
+      "Can be family members, athletes or teachers."
+     ],
+     "examples": [
+      "A kind teacher can be a strong *role model*.",
+      "Famous athletes are *role models* for many teenagers."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'a teenager' in formal writing?",
+   "options": [
+    "a) adolescent",
+    "b) apprentice"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

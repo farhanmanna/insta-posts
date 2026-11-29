@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Suspicion and peace: Smell a rat, Angry with vs Angry at and more",
+ "pages": [
+  {
+   "title": "Smell a rat",
+   "meaning": "to suspect that something is wrong",
+   "synonym": "be suspicious",
+   "examples": [
+    "Something *smells a rat* about this deal.",
+    "I *smell a rat* in his story."
+   ],
+   "tip": [
+    "Idiom: a sign of a trick"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Angry with vs Angry at",
+   "intro": "Both are used with 'angry'.",
+   "left": {
+    "label": "Angry with",
+    "examples": [
+     "I'm *angry with* you.",
+     "She's *angry with* her son."
+    ],
+    "note": "A person"
+   },
+   "right": {
+    "label": "Angry at",
+    "examples": [
+     "I'm *angry at* the delay.",
+     "He's *angry at* the rules."
+    ],
+    "note": "A thing or event"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Angry with -> a person",
+    "Angry at -> a thing or event"
+   ]
+  },
+  {
+   "title": "Rule of thumb",
+   "meaning": "a general guide that is not exact",
+   "synonym": "general guide",
+   "examples": [
+    "As a *rule of thumb*, drink more water.",
+    "*Rule of thumb*: rest after exams."
+   ],
+   "tip": [
+    "Idiom: a rough guideline"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Remember to vs Remember -ing",
+   "intro": "The meaning changes with the form.",
+   "left": {
+    "label": "Remember to",
+    "examples": [
+     "*Remember to* lock the door.",
+     "Please *remember to* call Mum."
+    ],
+    "note": "Do it later"
+   },
+   "right": {
+    "label": "Remember -ing",
+    "examples": [
+     "I *remember* locking the door.",
+     "She *remembers* meeting you."
+    ],
+    "note": "Recall the past"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Remember to -> don't forget a task",
+    "Remember -ing -> recall an action"
+   ]
+  },
+  {
+   "title": "Clear the air",
+   "meaning": "to settle a misunderstanding or tension",
+   "synonym": "sort things out",
+   "examples": [
+    "Let's talk to *clear the air*.",
+    "A chat helped *clear the air*."
+   ],
+   "tip": [
+    "Idiom: fix a bad atmosphere"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'I'm angry ___ the delay.'",
+   "options": [
+    "a) with",
+    "b) at"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

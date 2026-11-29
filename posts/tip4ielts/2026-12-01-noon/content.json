@@ -1,0 +1,155 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Hobbies and free time",
+ "pages": [
+  {
+   "type": "boxes",
+   "title": "HOBBY WORDS",
+   "items": [
+    {
+     "word": "Pastime",
+     "meaning": "an activity done for fun",
+     "example": "Chess is my favourite *pastime*."
+    },
+    {
+     "word": "Unwind",
+     "meaning": "to relax after a busy day",
+     "example": "I *unwind* by reading novels at night."
+    },
+    {
+     "word": "Pursue",
+     "meaning": "to follow an interest seriously",
+     "example": "She *pursues* photography as a serious hobby."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "FREE TIME",
+     "bullets": [
+      "*Spare time* means free time you have.",
+      "*Leisure* is a more formal word."
+     ],
+     "examples": [
+      "I have little *spare time* this month.",
+      "Reading is my favourite *leisure* activity."
+     ]
+    },
+    {
+     "heading": "BE KEEN ON",
+     "bullets": [
+      "Means to be very interested in something.",
+      "Followed by a noun or verb-ing."
+     ],
+     "examples": [
+      "He is *keen on* photography.",
+      "We are *keen on* trying new foods."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "INSTEAD OF 'FUN'",
+   "tag": "SAY",
+   "rows": [
+    [
+     "really fun",
+     "thoroughly enjoyable"
+    ],
+    [
+     "very interesting",
+     "fascinating"
+    ],
+    [
+     "boring",
+     "monotonous"
+    ],
+    [
+     "a hard hobby",
+     "a demanding pursuit"
+    ],
+    [
+     "really good at",
+     "proficient in"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "HOBBY TALK",
+   "right": "UPGRADE",
+   "rows": [
+    [
+     "hobby",
+     "pursuit"
+    ],
+    [
+     "fun",
+     "enjoyment"
+    ],
+    [
+     "try",
+     "attempt"
+    ],
+    [
+     "play",
+     "engage in"
+    ],
+    [
+     "join",
+     "participate in"
+    ],
+    [
+     "quit",
+     "abandon"
+    ],
+    [
+     "knitting",
+     "needlework"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "TAKE UP",
+     "bullets": [
+      "Means to start a new hobby.",
+      "Often followed by a noun or verb-ing."
+     ],
+     "example": "I *took up* yoga last year."
+    },
+    {
+     "heading": "GIVE UP",
+     "bullets": [
+      "Means to stop doing something.",
+      "Opposite of *take up*."
+     ],
+     "example": "He *gave up* football after his injury."
+    },
+    {
+     "heading": "BE INTO",
+     "bullets": [
+      "Informal: really interested in something.",
+      "Common in speaking, not in writing."
+     ],
+     "example": "I'm really *into* board games."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence is correct?",
+   "options": [
+    "a) I am keen on photography.",
+    "b) I am keen to photography."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

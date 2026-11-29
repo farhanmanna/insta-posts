@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Winter Clothes",
+ "slides": [
+  {
+   "hindi": "Sardi ke liye jacket chahiye",
+   "english": "I need a jacket for the winter."
+  },
+  {
+   "hindi": "Yeh sweater bahut garam hai",
+   "english": "This sweater is really warm."
+  },
+  {
+   "hindi": "Mere paas gloves nahi hain",
+   "english": "I don't have any gloves."
+  },
+  {
+   "hindi": "Is shawl ka rang kaisa hai?",
+   "english": "What colour does this shawl come in?"
+  },
+  {
+   "hindi": "Woolen cap pehen lo, thand hai",
+   "english": "Wear a woollen cap, it's freezing."
+  }
+ ],
+ "question": {
+  "hindi": "Thand bahut badh gayi hai",
+  "prompt": "How do you say this in English?"
+ }
+}

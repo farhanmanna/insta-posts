@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Family and travel: Look for, Adopt vs Adapt, Set off and more",
+ "pages": [
+  {
+   "title": "Look for",
+   "meaning": "to try to find something",
+   "synonym": "search for",
+   "examples": [
+    "I'm *looking for* my keys.",
+    "She's *looking for* a new job."
+   ],
+   "tip": [
+    "Look for -> search, try to find"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Adopt vs Adapt",
+   "intro": "Similar sounds, different meanings.",
+   "left": {
+    "label": "Adopt",
+    "examples": [
+     "They *adopted* a puppy.",
+     "*Adopt* a healthy habit."
+    ],
+    "note": "Take as your own"
+   },
+   "right": {
+    "label": "Adapt",
+    "examples": [
+     "Plants *adapt* to the climate.",
+     "We must *adapt* to change."
+    ],
+    "note": "Change to fit"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Adopt -> take as your own",
+    "Adapt -> adjust to fit"
+   ]
+  },
+  {
+   "title": "Tell apart",
+   "meaning": "to see the difference between two things",
+   "synonym": "distinguish",
+   "examples": [
+    "Can you *tell the twins apart*?",
+    "I can't *tell these brands apart*."
+   ],
+   "tip": [
+    "Tell apart -> spot the difference"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Eldest vs Oldest",
+   "intro": "Both describe age.",
+   "left": {
+    "label": "Eldest",
+    "examples": [
+     "My *eldest* brother is a doctor.",
+     "Her *eldest* son is ten."
+    ],
+    "note": "Family members only"
+   },
+   "right": {
+    "label": "Oldest",
+    "examples": [
+     "This is the *oldest* temple.",
+     "The *oldest* tree in town."
+    ],
+    "note": "Anything or anyone"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Eldest -> family only",
+    "Oldest -> anything [check]"
+   ]
+  },
+  {
+   "title": "Set off",
+   "meaning": "to start a journey",
+   "synonym": "leave, depart",
+   "examples": [
+    "We *set off* at dawn.",
+    "Let's *set off* before the traffic."
+   ],
+   "tip": [
+    "Set off -> leave on a trip"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'Our family ___ a puppy last month.'",
+   "options": [
+    "a) adapted",
+    "b) adopted"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

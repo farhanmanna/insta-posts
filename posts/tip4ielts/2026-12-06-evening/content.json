@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Public speaking and presentations",
+ "pages": [
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "DELIVER",
+     "bullets": [
+      "Means to give a speech or talk.",
+      "Common phrase: deliver a presentation."
+     ],
+     "example": "He *delivered* a clear speech at the conference."
+    },
+    {
+     "heading": "NERVOUS",
+     "bullets": [
+      "Feeling worried or anxious before speaking.",
+      "Use *nervous about* with a noun or -ing."
+     ],
+     "example": "I am *nervous about* speaking in public."
+    },
+    {
+     "heading": "ENGAGE",
+     "bullets": [
+      "Means to capture an audience's interest.",
+      "Use *engage* with an audience or a topic."
+     ],
+     "example": "Good speakers *engage* their audience with questions."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "PRESENTATION WORDS",
+   "items": [
+    {
+     "word": "Audience",
+     "meaning": "people who listen or watch",
+     "example": "The *audience* clapped at the end."
+    },
+    {
+     "word": "Slides",
+     "meaning": "visual pages used in a presentation",
+     "example": "Keep your *slides* simple and clear."
+    },
+    {
+     "word": "Rehearse",
+     "meaning": "to practise before performing",
+     "example": "I *rehearsed* my talk three times."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "SPEAKING WELL",
+   "tag": "SAY",
+   "rows": [
+    [
+     "talk clearly",
+     "articulate ideas"
+    ],
+    [
+     "speak loudly",
+     "project your voice"
+    ],
+    [
+     "speak with confidence",
+     "present with poise"
+    ],
+    [
+     "look at people",
+     "make eye contact"
+    ],
+    [
+     "get ready",
+     "prepare thoroughly"
+    ],
+    [
+     "nervous feeling",
+     "anxiety"
+    ],
+    [
+     "quiet voice",
+     "soft tone"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SLANG",
+   "right": "STANDARD",
+   "rows": [
+    [
+     "cool",
+     "impressive"
+    ],
+    [
+     "a bit",
+     "somewhat"
+    ],
+    [
+     "plenty of",
+     "abundant"
+    ],
+    [
+     "sort of",
+     "rather"
+    ],
+    [
+     "tell",
+     "inform"
+    ],
+    [
+     "go on",
+     "continue"
+    ],
+    [
+     "fine",
+     "acceptable"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "BODY LANGUAGE",
+     "bullets": [
+      "Gestures and posture show confidence.",
+      "Avoid folding your arms during presentations."
+     ],
+     "examples": [
+      "Smiling helps you appear *approachable*.",
+      "Keep your hands *visible* when you gesture."
+     ]
+    },
+    {
+     "heading": "OPENING LINES",
+     "bullets": [
+      "Start with a question or surprising fact.",
+      "Avoid starting with an apology."
+     ],
+     "examples": [
+      "Today I'd like to *outline* three key points.",
+      "Good speakers grab attention in the first minute."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which verb means 'to give a speech'?",
+   "options": [
+    "a) deliver",
+    "b) desert"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

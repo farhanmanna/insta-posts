@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Money matters: Make ends meet, Ensure vs Insure and more",
+ "pages": [
+  {
+   "title": "Make ends meet",
+   "meaning": "to earn just enough money for basic needs",
+   "synonym": "manage money",
+   "examples": [
+    "It's hard to *make ends meet*.",
+    "We *made ends meet* on one salary."
+   ],
+   "tip": [
+    "Idiom: money is tight"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Ensure vs Insure",
+   "intro": "They look alike but mean different things.",
+   "left": {
+    "label": "Ensure",
+    "examples": [
+     "*Ensure* the door is locked.",
+     "*Ensure* you have tickets."
+    ],
+    "note": "Make certain"
+   },
+   "right": {
+    "label": "Insure",
+    "examples": [
+     "We *insured* our car.",
+     "Is your phone *insured*?"
+    ],
+    "note": "Buy insurance"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Ensure -> make sure",
+    "Insure -> cover with insurance"
+   ]
+  },
+  {
+   "title": "Bang for your buck",
+   "meaning": "good value for the money you spend",
+   "synonym": "value for money",
+   "examples": [
+    "This phone gives great *bang for your buck*.",
+    "Cheap food, great *bang for your buck*."
+   ],
+   "tip": [
+    "Idiom: worth the price"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Compliment vs Complement",
+   "intro": "Sound alike but mean different things.",
+   "left": {
+    "label": "Compliment",
+    "examples": [
+     "She paid me a *compliment*.",
+     "Take it as a *compliment*."
+    ],
+    "note": "Praise"
+   },
+   "right": {
+    "label": "Complement",
+    "examples": [
+     "Wine will *complement* the food.",
+     "This tie *complements* your shirt."
+    ],
+    "note": "Go well with"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Compliment -> praise",
+    "Complement -> go well with"
+   ]
+  },
+  {
+   "title": "Save for a rainy day",
+   "meaning": "to save money for emergencies",
+   "synonym": "keep money aside",
+   "examples": [
+    "Always *save for a rainy day*.",
+    "Save a little *for a rainy day*."
+   ],
+   "tip": [
+    "Idiom: prepare for hard times"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'The wine will ___ the dinner perfectly.'",
+   "options": [
+    "a) compliment",
+    "b) complement"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

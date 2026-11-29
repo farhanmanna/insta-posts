@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Bakery",
+ "slides": [
+  {
+   "hindi": "Mujhe ek cake order karna hai",
+   "english": "I'd like to place a cake order."
+  },
+  {
+   "hindi": "Cake par naam likh dijiye",
+   "english": "Please write a name on the cake."
+  },
+  {
+   "hindi": "Kya eggless cake available hai?",
+   "english": "Is eggless cake available?"
+  },
+  {
+   "hindi": "Bread abhi bhi garam hai",
+   "english": "The bread is still warm."
+  },
+  {
+   "hindi": "Yeh pastry bahut mitha hai",
+   "english": "This pastry is very sweet."
+  }
+ ],
+ "question": {
+  "hindi": "Do pastry pack kar dijiye",
+  "prompt": "How do you say this in English?"
+ }
+}

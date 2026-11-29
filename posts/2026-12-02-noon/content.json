@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Airport",
+ "slides": [
+  {
+   "hindi": "Check-in counter kahan hai?",
+   "english": "Where is the check-in counter?"
+  },
+  {
+   "hindi": "Meri flight ka gate kaunsa hai?",
+   "english": "Which gate is my flight boarding from?"
+  },
+  {
+   "hindi": "Mera bag overweight hai",
+   "english": "My baggage is over the weight limit."
+  },
+  {
+   "hindi": "Flight ek ghante late hai",
+   "english": "The flight is delayed by an hour."
+  },
+  {
+   "hindi": "Passport aur ticket dikhaiye",
+   "english": "Please show your passport and ticket."
+  }
+ ],
+ "question": {
+  "hindi": "Aapki flight kitne baje hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

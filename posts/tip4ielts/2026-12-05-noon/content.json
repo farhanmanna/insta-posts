@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Farming and agriculture",
+ "pages": [
+  {
+   "type": "boxes",
+   "title": "FARM WORDS",
+   "items": [
+    {
+     "word": "Harvest",
+     "meaning": "gather crops at the end of the season",
+     "example": "Farmers *harvest* wheat in late summer."
+    },
+    {
+     "word": "Livestock",
+     "meaning": "animals kept on a farm",
+     "example": "The farm raises *livestock* such as cows and sheep."
+    },
+    {
+     "word": "Irrigation",
+     "meaning": "supplying water to crops",
+     "example": "*Irrigation* keeps the fields productive in dry months."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "FARMING PHRASES",
+   "tag": "SAY",
+   "rows": [
+    [
+     "grow food",
+     "cultivate crops"
+    ],
+    [
+     "very dry",
+     "drought-prone"
+    ],
+    [
+     "poor soil",
+     "infertile land"
+    ],
+    [
+     "lots of rain",
+     "heavy rainfall"
+    ],
+    [
+     "use machines",
+     "mechanise"
+    ],
+    [
+     "produce less",
+     "reduce yields"
+    ],
+    [
+     "food sold locally",
+     "local produce"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "YIELD",
+     "bullets": [
+      "Noun: the amount a field produces.",
+      "Often used with *crop* or *harvest*."
+     ],
+     "example": "Good weather gave a high *yield* of rice."
+    },
+    {
+     "heading": "ORGANIC",
+     "bullets": [
+      "Grown without chemical pesticides.",
+      "Often more expensive than regular food."
+     ],
+     "example": "Many shoppers pay more for *organic* vegetables."
+    },
+    {
+     "heading": "SUSTAINABLE",
+     "bullets": [
+      "Protects the land for future generations.",
+      "Common in farming and agriculture."
+     ],
+     "example": "*Sustainable* farming keeps soil healthy for decades."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "CROPS",
+     "bullets": [
+      "Plants grown for food or sale.",
+      "Wheat, rice and maize are common crops."
+     ],
+     "examples": [
+      "Rice is the main *crop* in many countries.",
+      "Farmers rotate their *crops* to protect the soil."
+     ]
+    },
+    {
+     "heading": "FARM LABOUR",
+     "bullets": [
+      "Work done by people on farms.",
+      "Seasonal work is common at harvest time."
+     ],
+     "examples": [
+      "Many farms rely on *seasonal* workers.",
+      "Farm *labour* is often physically demanding."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "FARM TALK",
+   "right": "REPORTS",
+   "rows": [
+    [
+     "plant food",
+     "fertiliser"
+    ],
+    [
+     "crop-eating insects",
+     "pests"
+    ],
+    [
+     "animal feed",
+     "fodder"
+    ],
+    [
+     "plant seeds",
+     "sow"
+    ],
+    [
+     "dry weather",
+     "drought"
+    ],
+    [
+     "farmland",
+     "arable land"
+    ],
+    [
+     "farm products",
+     "produce"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'the amount of crops a field produces'?",
+   "options": [
+    "a) yield",
+    "b) fodder"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

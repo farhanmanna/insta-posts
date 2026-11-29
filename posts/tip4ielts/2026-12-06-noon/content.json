@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Festivals and celebrations",
+ "pages": [
+  {
+   "type": "list",
+   "title": "CELEBRATION WORDS",
+   "tag": "PHRASES",
+   "rows": [
+    [
+     "a big event",
+     "a festival"
+    ],
+    [
+     "give presents",
+     "exchange gifts"
+    ],
+    [
+     "dress up",
+     "wear traditional attire"
+    ],
+    [
+     "show respect",
+     "honour"
+    ],
+    [
+     "join in",
+     "take part"
+    ],
+    [
+     "lots of people",
+     "a crowd"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "FESTIVAL WORDS",
+   "items": [
+    {
+     "word": "Parade",
+     "meaning": "a procession of people moving through streets",
+     "example": "The *parade* included dancers and brass bands."
+    },
+    {
+     "word": "Tradition",
+     "meaning": "a custom passed down through generations",
+     "example": "Lighting lanterns is a *tradition* in my town."
+    },
+    {
+     "word": "Ceremony",
+     "meaning": "a formal event for a special occasion",
+     "example": "The opening *ceremony* began at dawn."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "ATTEND",
+     "bullets": [
+      "Means to go to an event.",
+      "Formal and common in writing."
+     ],
+     "examples": [
+      "Thousands of people *attended* the carnival.",
+      "I *attended* my cousin's wedding last year."
+     ]
+    },
+    {
+     "heading": "CELEBRATE",
+     "bullets": [
+      "Means to mark a special occasion.",
+      "Followed by an object, not a preposition."
+     ],
+     "examples": [
+      "We *celebrated* the harvest with a feast.",
+      "They *celebrated* their anniversary at a restaurant."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "PARTY TALK",
+   "right": "POLISHED",
+   "rows": [
+    [
+     "big party",
+     "gala"
+    ],
+    [
+     "fun",
+     "festive"
+    ],
+    [
+     "lots of food",
+     "abundance"
+    ],
+    [
+     "good time",
+     "merriment"
+    ],
+    [
+     "very happy",
+     "jubilant"
+    ],
+    [
+     "get together",
+     "gathering"
+    ],
+    [
+     "fancy dinner",
+     "banquet"
+    ],
+    [
+     "fireworks show",
+     "pyrotechnic display"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "COMMEMORATE",
+     "bullets": [
+      "Means to honour a person or event.",
+      "Often used for anniversaries."
+     ],
+     "example": "The town *commemorated* its 100th anniversary."
+    },
+    {
+     "heading": "ANNUAL",
+     "bullets": [
+      "Happens once every year.",
+      "An adjective used before a noun."
+     ],
+     "example": "The city holds an *annual* music festival."
+    },
+    {
+     "heading": "CUSTOM",
+     "bullets": [
+      "A usual practice in a community.",
+      "Often used with *local* or *old*."
+     ],
+     "example": "It is a *custom* to bring gifts to hosts."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'happens once every year'?",
+   "options": [
+    "a) annual",
+    "b) annul"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Online and on the move: Sign up, Log out, Make / Let / Allow and more",
+ "pages": [
+  {
+   "title": "Sign up",
+   "meaning": "to register for something",
+   "synonym": "enrol, register",
+   "examples": [
+    "I *signed up* for a yoga class.",
+    "*Sign up* on the website today."
+   ],
+   "tip": [
+    "Sign up -> register [check]"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Arrive in vs Arrive at",
+   "intro": "Both mean reaching a place.",
+   "left": {
+    "label": "Arrive in",
+    "examples": [
+     "We *arrived in* Paris.",
+     "They *arrived in* London."
+    ],
+    "note": "Cities, countries"
+   },
+   "right": {
+    "label": "Arrive at",
+    "examples": [
+     "We *arrived at* the station.",
+     "I *arrived at* the hotel."
+    ],
+    "note": "Specific places"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Arrive in -> city or country",
+    "Arrive at -> a specific place"
+   ]
+  },
+  {
+   "title": "Log out",
+   "meaning": "to end your session on a computer or app",
+   "synonym": "sign out",
+   "examples": [
+    "Always *log out* of shared computers.",
+    "I forgot to *log out* again."
+   ],
+   "tip": [
+    "Log out -> end your session"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Make / Let / Allow",
+   "intro": "All about someone else doing something.",
+   "columns": [
+    {
+     "label": "Make",
+     "examples": [
+      "*Make* me laugh.",
+      "*Make* him wait."
+     ],
+     "note": "Force, no 'to'"
+    },
+    {
+     "label": "Let",
+     "examples": [
+      "*Let* me help.",
+      "*Let* them decide."
+     ],
+     "note": "Allow, no 'to'"
+    },
+    {
+     "label": "Allow",
+     "examples": [
+      "*Allow* us to enter.",
+      "*Allow* kids to play."
+     ],
+     "note": "Needs 'to'"
+    }
+   ],
+   "tip": [
+    "Make + verb (no to)",
+    "Allow + to + verb"
+   ]
+  },
+  {
+   "title": "Put away",
+   "meaning": "to store something in its usual place",
+   "synonym": "tidy, store",
+   "examples": [
+    "*Put away* your toys, please.",
+    "Please *put away* the dishes."
+   ],
+   "tip": [
+    "Put away -> store, tidy up"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'Mum ___ me stay up late last night.'",
+   "options": [
+    "a) allowed",
+    "b) let"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

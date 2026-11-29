@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "At the Dentist",
+ "slides": [
+  {
+   "hindi": "Mujhe kal se daant mein dard hai",
+   "english": "I have had a toothache since yesterday."
+  },
+  {
+   "hindi": "Muh thoda aur khol dijiye",
+   "english": "Please open your mouth a little wider."
+  },
+  {
+   "hindi": "Yeh daant nikalna padega",
+   "english": "This tooth will have to be pulled out."
+  },
+  {
+   "hindi": "Injection se dard nahi hoga",
+   "english": "The injection won't hurt much."
+  },
+  {
+   "hindi": "Mujhe dentist se bahut darr lagta hai",
+   "english": "I'm really scared of going to the dentist."
+  }
+ ],
+ "question": {
+  "hindi": "Mera daant hil raha hai",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Waiting and chatting: Cut in, By / Until / Till and more",
+ "pages": [
+  {
+   "title": "Cut in",
+   "meaning": "to interrupt someone while they are speaking",
+   "synonym": "interrupt",
+   "examples": [
+    "Please don't *cut in* while I'm talking.",
+    "Sorry to *cut in*, but I have a question."
+   ],
+   "tip": [
+    "Cut in -> interrupt someone"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "By / Until / Till",
+   "intro": "All about time limits.",
+   "columns": [
+    {
+     "label": "By",
+     "examples": [
+      "Finish *by* Friday.",
+      "Back *by* six."
+     ],
+     "note": "Deadline"
+    },
+    {
+     "label": "Until",
+     "examples": [
+      "Wait *until* six.",
+      "Stay *until* Monday."
+     ],
+     "note": "Up to a time"
+    },
+    {
+     "label": "Till",
+     "examples": [
+      "Open *till* nine.",
+      "Stay *till* Monday."
+     ],
+     "note": "Same as until"
+    }
+   ],
+   "tip": [
+    "By -> no later than",
+    "Until / till -> up to a point"
+   ]
+  },
+  {
+   "title": "Speak up",
+   "meaning": "to speak more loudly",
+   "synonym": "talk louder",
+   "examples": [
+    "Please *speak up*, I can't hear you.",
+    "*Speak up* if you have questions."
+   ],
+   "tip": [
+    "Speak up -> talk louder"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Afraid of vs Afraid to",
+   "intro": "Both use 'afraid', with different patterns.",
+   "left": {
+    "label": "Afraid of",
+    "examples": [
+     "I'm *afraid of* spiders.",
+     "She's *afraid of* heights."
+    ],
+    "note": "Fear of a thing"
+   },
+   "right": {
+    "label": "Afraid to",
+    "examples": [
+     "I was *afraid to* ask.",
+     "He's *afraid to* fly."
+    ],
+    "note": "Too scared to do"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Afraid of + noun or -ing",
+    "Afraid to + verb"
+   ]
+  },
+  {
+   "title": "Hang around",
+   "meaning": "to spend time somewhere doing very little",
+   "synonym": "loiter, wait",
+   "examples": [
+    "We *hung around* the station for hours.",
+    "Don't *hang around* outside after dark."
+   ],
+   "tip": [
+    "Hang around -> wait, do nothing"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'Please finish the report ___ Friday.'",
+   "options": [
+    "a) until",
+    "b) by"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Friends and fun: Hit it off, Agree with vs Agree to and more",
+ "pages": [
+  {
+   "title": "Hit it off",
+   "meaning": "to get along well from the start",
+   "synonym": "click, get along",
+   "examples": [
+    "They *hit it off* immediately.",
+    "We *hit it off* at the party."
+   ],
+   "tip": [
+    "Hit it off -> become friends fast"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Agree with vs Agree to",
+   "intro": "Both use 'agree' with a preposition.",
+   "left": {
+    "label": "Agree with",
+    "examples": [
+     "I *agree with* you.",
+     "She *agrees with* the plan."
+    ],
+    "note": "A person or opinion"
+   },
+   "right": {
+    "label": "Agree to",
+    "examples": [
+     "She *agreed to* the plan.",
+     "I *agreed to* help."
+    ],
+    "note": "A plan or offer"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Agree with -> person or opinion",
+    "Agree to -> plan or offer"
+   ]
+  },
+  {
+   "title": "Get a kick out of",
+   "meaning": "to enjoy something very much",
+   "synonym": "enjoy, like",
+   "examples": [
+    "I *get a kick out of* cooking.",
+    "Kids *get a kick out of* magic shows."
+   ],
+   "tip": [
+    "Idiom: love doing it"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Interesting vs Interested",
+   "intro": "Same root, different meaning.",
+   "left": {
+    "label": "Interesting",
+    "examples": [
+     "The film was *interesting*.",
+     "A very *interesting* book."
+    ],
+    "note": "Causes interest"
+   },
+   "right": {
+    "label": "Interested",
+    "examples": [
+     "I'm *interested* in art.",
+     "Are you *interested*?"
+    ],
+    "note": "Feels interest"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "-ing -> the thing is interesting",
+    "-ed -> the person feels it"
+   ]
+  },
+  {
+   "title": "Read between the lines",
+   "meaning": "to find the hidden meaning",
+   "synonym": "understand the real message",
+   "examples": [
+    "You have to *read between the lines*.",
+    "Can you *read between the lines* here?"
+   ],
+   "tip": [
+    "Idiom: look for the real message"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'I'm really ___ in learning Spanish.'",
+   "options": [
+    "a) interesting",
+    "b) interested"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

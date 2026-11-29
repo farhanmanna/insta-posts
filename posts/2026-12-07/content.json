@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Music",
+ "slides": [
+  {
+   "hindi": "Yeh gaana bahut sundar hai",
+   "english": "This song is really beautiful."
+  },
+  {
+   "hindi": "Mujhe classical music pasand hai",
+   "english": "I love classical music."
+  },
+  {
+   "hindi": "Main guitar seekh raha hoon",
+   "english": "I'm learning to play the guitar."
+  },
+  {
+   "hindi": "Speaker ki awaaz kam karo",
+   "english": "Please lower the speaker volume."
+  },
+  {
+   "hindi": "Concert ki tickets mil gayi",
+   "english": "I got the concert tickets."
+  }
+ ],
+ "question": {
+  "hindi": "Yeh gaana kisne gaya hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

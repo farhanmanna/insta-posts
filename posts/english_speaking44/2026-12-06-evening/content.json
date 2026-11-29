@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Newspaper & News",
+ "slides": [
+  {
+   "hindi": "Aaj ka akhbaar aa gaya kya?",
+   "english": "Has today's newspaper arrived?"
+  },
+  {
+   "hindi": "Mujhe sports ki news padhni hai",
+   "english": "I want to read the sports news."
+  },
+  {
+   "hindi": "Yeh news bilkul sach nahi hai",
+   "english": "This news is not true at all."
+  },
+  {
+   "hindi": "Kal ke akhbaar mein kya tha?",
+   "english": "What was in yesterday's newspaper?"
+  },
+  {
+   "hindi": "Breaking news dekhi kya?",
+   "english": "Have you seen the breaking news?"
+  }
+ ],
+ "question": {
+  "hindi": "Akhbaar wala abhi tak nahi aaya",
+  "prompt": "How do you say this in English?"
+ }
+}

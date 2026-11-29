@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Office Lunch",
+ "slides": [
+  {
+   "hindi": "Lunch ka time ho gaya hai",
+   "english": "It's lunch time now."
+  },
+  {
+   "hindi": "Aaj main tiffin laaya hoon",
+   "english": "I've brought my tiffin today."
+  },
+  {
+   "hindi": "Kya aap bhi mere saath khaoge?",
+   "english": "Will you have lunch with me?"
+  },
+  {
+   "hindi": "Canteen ka khana achha nahi tha",
+   "english": "The canteen food wasn't good today."
+  },
+  {
+   "hindi": "Chalo, bahar lunch karte hain",
+   "english": "Let's grab lunch outside today."
+  }
+ ],
+ "question": {
+  "hindi": "Aaj ka lunch mera treat hai",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Shopping Mall",
+ "slides": [
+  {
+   "hindi": "Lift kahan hai, bata sakte hain?",
+   "english": "Could you tell me where the lift is?"
+  },
+  {
+   "hindi": "Yeh shop kis floor par hai?",
+   "english": "Which floor is this shop on?"
+  },
+  {
+   "hindi": "Mujhe changing room chahiye",
+   "english": "I need a changing room, please."
+  },
+  {
+   "hindi": "Sale kab tak chalegi?",
+   "english": "Till when is the sale on?"
+  },
+  {
+   "hindi": "Chalo, food court mein chalte hain",
+   "english": "Let's head to the food court now."
+  }
+ ],
+ "question": {
+  "hindi": "Mall ka time kya hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

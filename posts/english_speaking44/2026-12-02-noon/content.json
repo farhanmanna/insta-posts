@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Yoga Class",
+ "slides": [
+  {
+   "hindi": "Aaj yoga class mein jaana hai",
+   "english": "I'm going to yoga class today."
+  },
+  {
+   "hindi": "Pehle thoda stretching karte hain",
+   "english": "Let's start with some stretching first."
+  },
+  {
+   "hindi": "Apni saans dheere lo",
+   "english": "Breathe in slowly and deeply."
+  },
+  {
+   "hindi": "Yeh pose thoda mushkil hai",
+   "english": "This pose is a little difficult."
+  },
+  {
+   "hindi": "Aankhein band karke baith jao",
+   "english": "Sit down and close your eyes."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe yoga se bahut fayda hua",
+  "prompt": "How do you say this in English?"
+ }
+}

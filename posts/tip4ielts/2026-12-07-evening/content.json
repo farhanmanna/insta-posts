@@ -1,0 +1,167 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Ethics and honesty",
+ "pages": [
+  {
+   "type": "list",
+   "title": "HONESTY WORDS",
+   "tag": "IELTS",
+   "rows": [
+    [
+     "be honest",
+     "be truthful"
+    ],
+    [
+     "lie to someone",
+     "deceive"
+    ],
+    [
+     "copy someone's work",
+     "plagiarise"
+    ],
+    [
+     "bad behaviour",
+     "misconduct"
+    ],
+    [
+     "fair to everyone",
+     "impartial"
+    ],
+    [
+     "do the right thing",
+     "act ethically"
+    ],
+    [
+     "keep a promise",
+     "be reliable"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "BASIC",
+   "right": "ADVANCED",
+   "rows": [
+    [
+     "not true",
+     "false"
+    ],
+    [
+     "fake",
+     "counterfeit"
+    ],
+    [
+     "make up",
+     "fabricate"
+    ],
+    [
+     "bad",
+     "unethical"
+    ],
+    [
+     "fair",
+     "equitable"
+    ],
+    [
+     "secret",
+     "covert"
+    ],
+    [
+     "good person",
+     "principled individual"
+    ],
+    [
+     "tell the truth",
+     "be candid"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "WHITE LIE",
+     "bullets": [
+      "A small lie told to be kind.",
+      "Common in everyday conversation."
+     ],
+     "examples": [
+      "I told a *white lie* and said I liked the meal.",
+      "A *white lie* can avoid hurting someone's feelings."
+     ]
+    },
+    {
+     "heading": "CONFLICT OF INTEREST",
+     "bullets": [
+      "When personal gain clashes with your duty.",
+      "Common in business and politics."
+     ],
+     "examples": [
+      "The judge had a *conflict of interest* and stepped aside.",
+      "He hid a *conflict of interest* from the board."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "DECEIVE",
+     "bullets": [
+      "Means to make someone believe something false.",
+      "Stronger and more formal than *lie*."
+     ],
+     "example": "The company *deceived* customers about product safety."
+    },
+    {
+     "heading": "REPUTATION",
+     "bullets": [
+      "How people generally see your character.",
+      "Often used with *damage* or *protect*."
+     ],
+     "example": "Cheating can seriously damage your *reputation*."
+    },
+    {
+     "heading": "ACCOUNTABLE",
+     "bullets": [
+      "Responsible for your own actions.",
+      "Usually followed by *to* and a person or group."
+     ],
+     "example": "Leaders must be *accountable* to the public."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "ETHICS WORDS",
+   "items": [
+    {
+     "word": "Integrity",
+     "meaning": "strong moral principles; honesty",
+     "example": "She is admired for her *integrity*."
+    },
+    {
+     "word": "Bias",
+     "meaning": "an unfair preference for one side",
+     "example": "The survey showed clear *bias* towards urban voters."
+    },
+    {
+     "word": "Corruption",
+     "meaning": "dishonest use of power for gain",
+     "example": "Two officials were charged with *corruption*."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'strong moral principles'?",
+   "options": [
+    "a) integrity",
+    "b) corruption"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

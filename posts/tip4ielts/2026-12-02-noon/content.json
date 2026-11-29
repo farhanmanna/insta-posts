@@ -1,0 +1,151 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Globalisation",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "GLOBALISATION",
+     "bullets": [
+      "The growing connection between countries.",
+      "Trade, culture and ideas now move across borders."
+     ],
+     "examples": [
+      "*Globalisation* has increased international trade.",
+      "Many cultures are now more *interconnected*."
+     ]
+    },
+    {
+     "heading": "MULTINATIONAL",
+     "bullets": [
+      "A company that operates in several countries.",
+      "Its products are sold worldwide."
+     ],
+     "examples": [
+      "Apple is a *multinational* company.",
+      "Many *multinationals* operate in developing countries."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "TRADE WORDS",
+   "items": [
+    {
+     "word": "Import",
+     "meaning": "bring goods in from abroad",
+     "example": "The country must *import* much of its oil."
+    },
+    {
+     "word": "Export",
+     "meaning": "send goods to another country",
+     "example": "Japan *exports* many electronic goods."
+    },
+    {
+     "word": "Tariff",
+     "meaning": "a tax on imported goods",
+     "example": "The new *tariff* made foreign cars more expensive."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "GLOBAL WORDS",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "between countries",
+     "international"
+    ],
+    [
+     "all over the world",
+     "worldwide"
+    ],
+    [
+     "close links",
+     "interdependence"
+    ],
+    [
+     "mixing of cultures",
+     "cultural fusion"
+    ],
+    [
+     "big change",
+     "transformation"
+    ],
+    [
+     "spread quickly",
+     "proliferate"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "DEPEND ON",
+     "bullets": [
+      "Means to rely on something.",
+      "Followed by a noun or verb-ing."
+     ],
+     "example": "Many countries *depend on* imported oil."
+    },
+    {
+     "heading": "WIDESPREAD",
+     "bullets": [
+      "Means found in many places.",
+      "Used before a noun."
+     ],
+     "example": "English is a *widespread* language in business."
+    },
+    {
+     "heading": "IMPACT",
+     "bullets": [
+      "A strong effect on something.",
+      "Often used with *on*."
+     ],
+     "example": "Trade has a major *impact* on local jobs."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "TRADITIONAL",
+     "bullets": [
+      "Based on old customs and values.",
+      "Local traditions can disappear over time."
+     ],
+     "examples": [
+      "*Traditional* crafts are losing popularity.",
+      "Globalisation can threaten *local* customs."
+     ]
+    },
+    {
+     "heading": "STANDARDISED",
+     "bullets": [
+      "Made the same way everywhere.",
+      "Common in products and services."
+     ],
+     "examples": [
+      "Global chains offer *standardised* menus.",
+      "Many airports have *standardised* signs."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'bring goods in from abroad'?",
+   "options": [
+    "a) export",
+    "b) import"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

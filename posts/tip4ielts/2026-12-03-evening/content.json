@@ -1,0 +1,161 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Books and reading",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "NOVEL",
+     "bullets": [
+      "A long fictional story in book form.",
+      "Often describes characters and events."
+     ],
+     "examples": [
+      "I'm reading a *novel* about a lighthouse keeper.",
+      "Her *novels* are popular with teenagers."
+     ]
+    },
+    {
+     "heading": "NONFICTION",
+     "bullets": [
+      "Books based on real facts.",
+      "Covers history, science or biography."
+     ],
+     "examples": [
+      "*Nonfiction* is useful for research.",
+      "Biographies are a popular type of *nonfiction*."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "READING WORDS",
+   "items": [
+    {
+     "word": "Chapter",
+     "meaning": "a numbered section of a book",
+     "example": "This *chapter* explains the main theme."
+    },
+    {
+     "word": "Plot",
+     "meaning": "the events that make up a story",
+     "example": "The *plot* was hard to follow."
+    },
+    {
+     "word": "Bestseller",
+     "meaning": "a book that sells extremely well",
+     "example": "The novel became a *bestseller* almost overnight."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "BOOK WORDS",
+   "tag": "SAY",
+   "rows": [
+    [
+     "a good book",
+     "a compelling read"
+    ],
+    [
+     "read quickly",
+     "skim"
+    ],
+    [
+     "read carefully",
+     "study closely"
+    ],
+    [
+     "a short book",
+     "a concise text"
+    ],
+    [
+     "a boring book",
+     "a tedious read"
+    ],
+    [
+     "the main idea",
+     "the central theme"
+    ],
+    [
+     "a book review",
+     "a critique"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "LIBRARY",
+     "bullets": [
+      "A place where people borrow books.",
+      "Usually free for local residents."
+     ],
+     "examples": [
+      "The *library* offers free access to computers.",
+      "Many students study there every evening."
+     ]
+    },
+    {
+     "heading": "E-BOOKS",
+     "bullets": [
+      "Digital books read on screens.",
+      "Cheaper and easier to carry."
+     ],
+     "examples": [
+      "*E-books* are convenient when travelling.",
+      "Some readers still prefer printed *books*."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "BOOK CHAT",
+   "right": "ESSAY WORDS",
+   "rows": [
+    [
+     "a lot of books",
+     "an extensive collection"
+    ],
+    [
+     "read a lot",
+     "read extensively"
+    ],
+    [
+     "look at closely",
+     "examine"
+    ],
+    [
+     "look through",
+     "peruse"
+    ],
+    [
+     "short summary",
+     "synopsis"
+    ],
+    [
+     "makes you think",
+     "thought-provoking"
+    ],
+    [
+     "book list",
+     "bibliography"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'a short summary of a book'?",
+   "options": [
+    "a) synopsis",
+    "b) bestseller"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

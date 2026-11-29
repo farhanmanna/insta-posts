@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Plumber",
+ "slides": [
+  {
+   "hindi": "Nal se paani tapak raha hai",
+   "english": "Water is dripping from the tap."
+  },
+  {
+   "hindi": "Bathroom ka nal kharab ho gaya",
+   "english": "The bathroom tap has broken down."
+  },
+  {
+   "hindi": "Kya aap kal subah aa sakte hain?",
+   "english": "Can you come tomorrow morning?"
+  },
+  {
+   "hindi": "Drain bhi saaf karni hai",
+   "english": "The drain also needs to be cleaned."
+  },
+  {
+   "hindi": "Total kitna charge lagega?",
+   "english": "What will be the total charge?"
+  }
+ ],
+ "question": {
+  "hindi": "Pipe thodi leak ho rahi hai",
+  "prompt": "How do you say this in English?"
+ }
+}

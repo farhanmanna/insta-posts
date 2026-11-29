@@ -1,0 +1,167 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Architecture and buildings",
+ "pages": [
+  {
+   "type": "glossary",
+   "left": "PLAIN",
+   "right": "UPGRADED",
+   "rows": [
+    [
+     "old buildings",
+     "historic structures"
+    ],
+    [
+     "tall buildings",
+     "skyscrapers"
+    ],
+    [
+     "building plan",
+     "blueprint"
+    ],
+    [
+     "fancy",
+     "ornate"
+    ],
+    [
+     "strong",
+     "robust"
+    ],
+    [
+     "be built",
+     "be constructed"
+    ],
+    [
+     "open space",
+     "open-plan layout"
+    ],
+    [
+     "simple design",
+     "minimalist style"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "CONSTRUCT",
+     "bullets": [
+      "Means to build something large.",
+      "A formal alternative to build."
+     ],
+     "example": "The new bridge was *constructed* in two years."
+    },
+    {
+     "heading": "LANDMARK",
+     "bullets": [
+      "A famous building easy to recognise.",
+      "Often used for historic sites."
+     ],
+     "example": "The Eiffel Tower is a *landmark* in Paris."
+    },
+    {
+     "heading": "DESIGN",
+     "bullets": [
+      "As a noun: a plan or visual style.",
+      "As a verb: to plan and create something."
+     ],
+     "example": "The *design* of the museum is striking."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "DESCRIBE A BUILDING",
+   "tag": "IELTS",
+   "rows": [
+    [
+     "a small house",
+     "a cottage"
+    ],
+    [
+     "a big room",
+     "a spacious room"
+    ],
+    [
+     "wide view",
+     "panoramic view"
+    ],
+    [
+     "easy to use",
+     "functional"
+    ],
+    [
+     "blends in",
+     "harmonious"
+    ],
+    [
+     "very old",
+     "centuries-old"
+    ],
+    [
+     "made of stone",
+     "stone-built"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "PARTS OF A BUILDING",
+   "items": [
+    {
+     "word": "Facade",
+     "meaning": "the front face of a building",
+     "example": "The museum's *facade* is painted bright white."
+    },
+    {
+     "word": "Foundation",
+     "meaning": "the base a building stands on",
+     "example": "The *foundations* were weak after the flood."
+    },
+    {
+     "word": "Column",
+     "meaning": "a tall vertical support",
+     "example": "The temple has huge stone *columns*."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "ECO-FRIENDLY",
+     "bullets": [
+      "Designed to protect the environment.",
+      "Often uses solar panels or recycled materials."
+     ],
+     "examples": [
+      "Many modern homes are *eco-friendly*.",
+      "Solar panels make the house more *sustainable*."
+     ]
+    },
+    {
+     "heading": "PUBLIC SPACE",
+     "bullets": [
+      "An area that everyone can use.",
+      "Parks and squares are common examples."
+     ],
+     "examples": [
+      "The city built a new *public space* by the river.",
+      "Good *public spaces* encourage people to meet."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Fill the gap: 'The new museum's ___ is painted bright white.'",
+   "options": [
+    "a) facade",
+    "b) foundation"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

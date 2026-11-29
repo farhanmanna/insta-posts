@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Electrician",
+ "slides": [
+  {
+   "hindi": "Light nahi jal rahi",
+   "english": "The light isn't working."
+  },
+  {
+   "hindi": "Fan ki speed kam ho gayi hai",
+   "english": "The fan's speed has gone down."
+  },
+  {
+   "hindi": "Switch board mein short circuit hai",
+   "english": "There's a short circuit in the switchboard."
+  },
+  {
+   "hindi": "Aaj wiring check kar sakte ho?",
+   "english": "Can you check the wiring today?"
+  },
+  {
+   "hindi": "Bijli kab aayegi?",
+   "english": "When will the power come back?"
+  }
+ ],
+ "question": {
+  "hindi": "Inverter ki battery kharab hai",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Tuition Teacher",
+ "slides": [
+  {
+   "hindi": "Sir, yeh question samajh nahi aaya",
+   "english": "I didn't understand this question, sir."
+  },
+  {
+   "hindi": "Kya aap ek baar phir samjhayenge?",
+   "english": "Could you explain it once more?"
+  },
+  {
+   "hindi": "Mera homework complete ho gaya",
+   "english": "I've completed my homework."
+  },
+  {
+   "hindi": "Test kab hai?",
+   "english": "When is the test?"
+  },
+  {
+   "hindi": "Aaj ka lesson revise karna hai",
+   "english": "I need to revise today's lesson."
+  }
+ ],
+ "question": {
+  "hindi": "Class mein der ho gayi",
+  "prompt": "How do you say this in English?"
+ }
+}

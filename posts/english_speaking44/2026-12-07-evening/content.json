@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Weekend Plans",
+ "slides": [
+  {
+   "hindi": "Is weekend kya plan hai?",
+   "english": "What are your plans this weekend?"
+  },
+  {
+   "hindi": "Chalo, picnic par chalte hain",
+   "english": "Let's go for a picnic."
+  },
+  {
+   "hindi": "Main ghar par aaram karunga",
+   "english": "I'm going to relax at home."
+  },
+  {
+   "hindi": "Sunday ko movie dekhenge",
+   "english": "We'll watch a movie on Sunday."
+  },
+  {
+   "hindi": "Saturday subah der tak sounga",
+   "english": "I'll sleep in on Saturday morning."
+  }
+ ],
+ "question": {
+  "hindi": "Main Saturday ko busy hoon",
+  "prompt": "How do you say this in English?"
+ }
+}

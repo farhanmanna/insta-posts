@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Sports Day",
+ "slides": [
+  {
+   "hindi": "Race mein main pehle aaya",
+   "english": "I came first in the race."
+  },
+  {
+   "hindi": "Pair mein moch aa gayi",
+   "english": "I've sprained my ankle."
+  },
+  {
+   "hindi": "Team ne bahut achha khela",
+   "english": "Our team played really well."
+  },
+  {
+   "hindi": "Medal jeetkar bahut khushi hui",
+   "english": "I'm thrilled to have won a medal."
+  },
+  {
+   "hindi": "Sab log taali bajao",
+   "english": "Everyone, please clap for the winners."
+  }
+ ],
+ "question": {
+  "hindi": "Mera number kab aayega?",
+  "prompt": "How do you say this in English?"
+ }
+}

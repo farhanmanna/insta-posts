@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Decisions: Think over, Will vs Going to, Both / Either / Neither and more",
+ "pages": [
+  {
+   "title": "Think over",
+   "meaning": "to consider something carefully before deciding",
+   "synonym": "consider, reflect on",
+   "examples": [
+    "Let me *think it over*.",
+    "*Think over* the offer carefully."
+   ],
+   "tip": [
+    "Think over -> consider first"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Will vs Going to",
+   "intro": "Both talk about the future.",
+   "left": {
+    "label": "Will",
+    "examples": [
+     "I'll call you later.",
+     "I think it *will* rain."
+    ],
+    "note": "Decided on the spot"
+   },
+   "right": {
+    "label": "Going to",
+    "examples": [
+     "I'm *going to* visit Goa.",
+     "Look, it's *going to* rain!"
+    ],
+    "note": "Planned or evidence"
+   },
+   "tip_title": "Remember:",
+   "tip": [
+    "Will -> instant decision",
+    "Going to -> plan or clue"
+   ]
+  },
+  {
+   "title": "Up in the air",
+   "meaning": "not yet decided or settled",
+   "synonym": "uncertain, unsettled",
+   "examples": [
+    "Our trip is *up in the air*.",
+    "The date is still *up in the air*."
+   ],
+   "tip": [
+    "Idiom: plans not confirmed yet"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Both / Either / Neither",
+   "intro": "Used with two things or people.",
+   "columns": [
+    {
+     "label": "Both",
+     "examples": [
+      "*Both* kids are tall.",
+      "*Both* of them came."
+     ],
+     "note": "Two, together"
+    },
+    {
+     "label": "Either",
+     "examples": [
+      "*Either* day works.",
+      "Take *either* one."
+     ],
+     "note": "One of the two"
+    },
+    {
+     "label": "Neither",
+     "examples": [
+      "*Neither* is ready.",
+      "*Neither* option works."
+     ],
+     "note": "Not one of two"
+    }
+   ],
+   "tip": [
+    "Both -> yes to both",
+    "Neither -> no to both [check]"
+   ]
+  },
+  {
+   "title": "Take the plunge",
+   "meaning": "to decide to do something big or risky",
+   "synonym": "go for it",
+   "examples": [
+    "We finally *took the plunge*.",
+    "She *took the plunge* and quit."
+   ],
+   "tip": [
+    "Idiom: a bold first step"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: 'I don't like ___ of these two colours.'",
+   "options": [
+    "a) neither",
+    "b) either"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

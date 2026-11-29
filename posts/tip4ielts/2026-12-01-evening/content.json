@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Parenting and childhood",
+ "pages": [
+  {
+   "type": "list",
+   "title": "BRINGING UP CHILDREN",
+   "tag": "SAY",
+   "rows": [
+    [
+     "bring up a child",
+     "raise a child"
+    ],
+    [
+     "look after",
+     "provide care"
+    ],
+    [
+     "a baby",
+     "an infant"
+    ],
+    [
+     "pocket money",
+     "an allowance"
+    ],
+    [
+     "grow up",
+     "mature"
+    ],
+    [
+     "spoil a child",
+     "overindulge"
+    ],
+    [
+     "well behaved",
+     "well-mannered"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "SPOIL",
+     "bullets": [
+      "Means giving a child too much.",
+      "Often has a negative meaning."
+     ],
+     "example": "Grandparents often *spoil* their grandchildren."
+    },
+    {
+     "heading": "RAISE",
+     "bullets": [
+      "A formal way to say bring up.",
+      "Used for children and families."
+     ],
+     "example": "She *raised* three children on her own."
+    },
+    {
+     "heading": "NURTURE",
+     "bullets": [
+      "Means to care for and help someone grow.",
+      "Often used for children and talent."
+     ],
+     "example": "Parents should *nurture* their children's curiosity."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "CHILDHOOD WORDS",
+   "items": [
+    {
+     "word": "Toddler",
+     "meaning": "a child aged about one to three",
+     "example": "The *toddler* was learning to walk."
+    },
+    {
+     "word": "Nursery",
+     "meaning": "a place where young children are cared for",
+     "example": "My daughter goes to a *nursery* on weekdays."
+    },
+    {
+     "word": "Curfew",
+     "meaning": "a time when a child must be home",
+     "example": "My teenager has a 10 p.m. *curfew*."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "SCREEN TIME",
+     "bullets": [
+      "Time spent using phones or tablets.",
+      "A common worry for parents."
+     ],
+     "examples": [
+      "Too much *screen time* can affect sleep.",
+      "Parents should set clear limits on *screen time*."
+     ]
+    },
+    {
+     "heading": "DISCIPLINE",
+     "bullets": [
+      "Ways of teaching children good behaviour.",
+      "Consistent rules work better than harsh punishment."
+     ],
+     "examples": [
+      "Clear rules help children feel *secure*.",
+      "Good *discipline* teaches self-control."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SPEAKING",
+   "right": "WRITING",
+   "rows": [
+    [
+     "kids",
+     "children"
+    ],
+    [
+     "mum and dad",
+     "parents"
+    ],
+    [
+     "grown-ups",
+     "adults"
+    ],
+    [
+     "fed up",
+     "frustrated"
+    ],
+    [
+     "ask for",
+     "request"
+    ],
+    [
+     "tell off",
+     "reprimand"
+    ],
+    [
+     "a lot of",
+     "numerous"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Fill the gap: 'Grandparents often ___ their grandchildren with gifts.'",
+   "options": [
+    "a) spoil",
+    "b) raise"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

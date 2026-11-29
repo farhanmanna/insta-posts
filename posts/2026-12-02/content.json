@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Cab Booking",
+ "slides": [
+  {
+   "hindi": "Cab book karni hai",
+   "english": "I need to book a cab."
+  },
+  {
+   "hindi": "Aap kitni der mein pahunchoge?",
+   "english": "How many minutes away are you?"
+  },
+  {
+   "hindi": "Meter se chalna",
+   "english": "Please take the meter."
+  },
+  {
+   "hindi": "Mujhe main gate par utaar dena",
+   "english": "Please drop me at the main gate."
+  },
+  {
+   "hindi": "AC on kar do, bahut garmi hai",
+   "english": "Please switch on the AC, it's hot."
+  }
+ ],
+ "question": {
+  "hindi": "Cab cancel karni hai",
+  "prompt": "How do you say this in English?"
+ }
+}

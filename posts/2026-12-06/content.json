@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Job Resignation",
+ "slides": [
+  {
+   "hindi": "Main resignation dena chahta hoon",
+   "english": "I want to submit my resignation."
+  },
+  {
+   "hindi": "Aaj mera last working day hai",
+   "english": "Today is my last working day."
+  },
+  {
+   "hindi": "Mujhe nayi job mil gayi hai",
+   "english": "I've got a new job."
+  },
+  {
+   "hindi": "Notice period kitne din ka hai?",
+   "english": "How long is the notice period?"
+  },
+  {
+   "hindi": "Aapke saath kaam karke accha laga",
+   "english": "I really enjoyed working with you."
+  }
+ ],
+ "question": {
+  "hindi": "Farewell party kab hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

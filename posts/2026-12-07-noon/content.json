@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Post Office",
+ "slides": [
+  {
+   "hindi": "Yeh letter registered post se bhejna hai",
+   "english": "Please send this letter by registered post."
+  },
+  {
+   "hindi": "Stamp kitne ka hai?",
+   "english": "How much is a stamp?"
+  },
+  {
+   "hindi": "Parcel speed post se bhejo",
+   "english": "Please send this parcel by speed post."
+  },
+  {
+   "hindi": "Pin code kya hai?",
+   "english": "What's the PIN code?"
+  },
+  {
+   "hindi": "Receipt sambhal kar rakhna",
+   "english": "Please keep the receipt safe."
+  }
+ ],
+ "question": {
+  "hindi": "Mera money order nahi aaya",
+  "prompt": "How do you say this in English?"
+ }
+}

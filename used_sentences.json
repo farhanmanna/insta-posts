@@ -1806,116 +1806,900 @@
    "question": "Which sentence is correct? a) I *agree* with you. b) I am *agree* with you."
   },
   {
-    "channel": "learnenglishsentences",
-    "date": "2026-11-30",
-    "slot": "noon",
-    "theme": "Cooking at Home",
-    "english": [
-      "Let's make khichdi today.",
-      "Soak the rice first.",
-      "There is too much salt in the dal.",
-      "Cutting onions is making my eyes water.",
-      "Eat the food while it's hot."
-    ],
-    "question": "Gas band kar do"
+   "channel": "learnenglishsentences",
+   "date": "2026-11-30",
+   "slot": "noon",
+   "theme": "Cooking at Home",
+   "english": [
+    "Let's make khichdi today.",
+    "Soak the rice first.",
+    "There is too much salt in the dal.",
+    "Cutting onions is making my eyes water.",
+    "Eat the food while it's hot."
+   ],
+   "question": "Gas band kar do"
   },
   {
-    "channel": "learnenglishsentences",
-    "date": "2026-11-30",
-    "slot": "evening",
-    "theme": "Hotel Stay",
-    "english": [
-      "What is my room number?",
-      "Will breakfast be served in the morning?",
-      "I need an extra towel.",
-      "What time is the checkout?",
-      "What is the hotel's Wi-Fi password?"
-    ],
-    "question": "Kamra saaf karwa do"
+   "channel": "learnenglishsentences",
+   "date": "2026-11-30",
+   "slot": "evening",
+   "theme": "Hotel Stay",
+   "english": [
+    "What is my room number?",
+    "Will breakfast be served in the morning?",
+    "I need an extra towel.",
+    "What time is the checkout?",
+    "What is the hotel's Wi-Fi password?"
+   ],
+   "question": "Kamra saaf karwa do"
   },
   {
-    "channel": "english_speaking44",
-    "date": "2026-11-30",
-    "slot": "noon",
-    "theme": "At the Salon",
-    "english": [
-      "Just give me a little trim.",
-      "My hair has grown really long.",
-      "I want a layered haircut.",
-      "Apply conditioner after the shampoo.",
-      "Trim my beard as well."
-    ],
-    "question": "Hair colour karwana hai"
+   "channel": "english_speaking44",
+   "date": "2026-11-30",
+   "slot": "noon",
+   "theme": "At the Salon",
+   "english": [
+    "Just give me a little trim.",
+    "My hair has grown really long.",
+    "I want a layered haircut.",
+    "Apply conditioner after the shampoo.",
+    "Trim my beard as well."
+   ],
+   "question": "Hair colour karwana hai"
   },
   {
-    "channel": "english_speaking44",
-    "date": "2026-11-30",
-    "slot": "evening",
-    "theme": "Online Shopping",
-    "english": [
-      "When will this order arrive?",
-      "How much is the delivery charge?",
-      "I received the wrong size.",
-      "How can I return this?",
-      "Can I pay by card?"
-    ],
-    "question": "Refund kab milega"
+   "channel": "english_speaking44",
+   "date": "2026-11-30",
+   "slot": "evening",
+   "theme": "Online Shopping",
+   "english": [
+    "When will this order arrive?",
+    "How much is the delivery charge?",
+    "I received the wrong size.",
+    "How can I return this?",
+    "Can I pay by card?"
+   ],
+   "question": "Refund kab milega"
   },
   {
-    "channel": "phrasalidiomatic",
-    "date": "2026-11-30",
-    "slot": "noon",
-    "theme": "Call it a day, Raise vs Rise, Much / Many / A lot of and more",
-    "english": [
-      "Call it a day",
-      "Raise vs Rise",
-      "Much / Many / A lot of",
-      "Spill the beans",
-      "Fewer vs Less"
-    ],
-    "question": "Which one is correct? There isn't ___ time left."
+   "channel": "phrasalidiomatic",
+   "date": "2026-11-30",
+   "slot": "noon",
+   "theme": "Call it a day, Raise vs Rise, Much / Many / A lot of and more",
+   "english": [
+    "Call it a day",
+    "Raise vs Rise",
+    "Much / Many / A lot of",
+    "Spill the beans",
+    "Fewer vs Less"
+   ],
+   "question": "Which one is correct? There isn't ___ time left."
   },
   {
-    "channel": "phrasalidiomatic",
-    "date": "2026-11-30",
-    "slot": "evening",
-    "theme": "Hit the sack, Hold your horses, Accept vs Except and more",
-    "english": [
-      "Hit the sack",
-      "Accept vs Except",
-      "Hold your horses",
-      "Make / Do / Take",
-      "Under the weather"
-    ],
-    "question": "Which sentence is correct?"
+   "channel": "phrasalidiomatic",
+   "date": "2026-11-30",
+   "slot": "evening",
+   "theme": "Hit the sack, Hold your horses, Accept vs Except and more",
+   "english": [
+    "Hit the sack",
+    "Accept vs Except",
+    "Hold your horses",
+    "Make / Do / Take",
+    "Under the weather"
+   ],
+   "question": "Which sentence is correct?"
   },
   {
-    "channel": "tip4ielts",
-    "date": "2026-11-30",
-    "slot": "noon",
-    "theme": "Technology and the internet",
-    "english": [
-      "ADDICTED & CONNECT / LINK",
-      "Tech words",
-      "Tech upgrades",
-      "Moreover / On the other hand / In addition",
-      "Casual vs formal tech words"
-    ],
-    "question": "Which sentence would get a higher band score?"
+   "channel": "tip4ielts",
+   "date": "2026-11-30",
+   "slot": "noon",
+   "theme": "Technology and the internet",
+   "english": [
+    "ADDICTED & CONNECT / LINK",
+    "Tech words",
+    "Tech upgrades",
+    "Moreover / On the other hand / In addition",
+    "Casual vs formal tech words"
+   ],
+   "question": "Which sentence would get a higher band score?"
   },
   {
-    "channel": "tip4ielts",
-    "date": "2026-11-30",
-    "slot": "evening",
-    "theme": "Health and lifestyle",
-    "english": [
-      "Stress / Pressure & Fit / Healthy",
-      "Health words",
-      "Casual vs formal health words",
-      "Health collocations",
-      "It is essential / advisable / beneficial to"
-    ],
-    "question": "Which one sounds more formal?"
+   "channel": "tip4ielts",
+   "date": "2026-11-30",
+   "slot": "evening",
+   "theme": "Health and lifestyle",
+   "english": [
+    "Stress / Pressure & Fit / Healthy",
+    "Health words",
+    "Casual vs formal health words",
+    "Health collocations",
+    "It is essential / advisable / beneficial to"
+   ],
+   "question": "Which one sounds more formal?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-01",
+   "slot": "noon",
+   "theme": "At the Dentist",
+   "english": [
+    "I have had a toothache since yesterday.",
+    "Please open your mouth a little wider.",
+    "This tooth will have to be pulled out.",
+    "The injection won't hurt much.",
+    "I'm really scared of going to the dentist."
+   ],
+   "question": "Mera daant hil raha hai"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-01",
+   "slot": "evening",
+   "theme": "Coffee Shop",
+   "english": [
+    "Can I get a cappuccino, please?",
+    "Please use less sugar in my coffee.",
+    "Could you make that an iced latte?",
+    "Is this table free?",
+    "What's the Wi-Fi password, please?"
+   ],
+   "question": "Coffee thandi ho gayi hai"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-02",
+   "slot": "noon",
+   "theme": "Airport",
+   "english": [
+    "Where is the check-in counter?",
+    "Which gate is my flight boarding from?",
+    "My baggage is over the weight limit.",
+    "The flight is delayed by an hour.",
+    "Please show your passport and ticket."
+   ],
+   "question": "Aapki flight kitne baje hai?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-02",
+   "slot": "evening",
+   "theme": "Cab Booking",
+   "english": [
+    "I need to book a cab.",
+    "How many minutes away are you?",
+    "Please take the meter.",
+    "Please drop me at the main gate.",
+    "Please switch on the AC, it's hot."
+   ],
+   "question": "Cab cancel karni hai"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-03",
+   "slot": "noon",
+   "theme": "Tailor Shop",
+   "english": [
+    "Please take in the sides a little.",
+    "The fitting of this blouse isn't right.",
+    "Please lengthen the sleeves a little.",
+    "When will it be ready?",
+    "Could you sew the button back on?"
+   ],
+   "question": "Mera suit kab milega?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-03",
+   "slot": "evening",
+   "theme": "Exam Results",
+   "english": [
+    "When will the results be declared?",
+    "I had worked really hard for these exams.",
+    "I scored lower marks than I expected.",
+    "I hope I passed this time.",
+    "Congratulations, you topped the class!"
+   ],
+   "question": "Mujhe dobara exam dena padega"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-04",
+   "slot": "noon",
+   "theme": "Ordering Pizza",
+   "english": [
+    "I'd like one medium veggie pizza.",
+    "Please add extra cheese.",
+    "How many minutes will the pizza take?",
+    "Please add a Coke too.",
+    "My flat is on the third floor."
+   ],
+   "question": "Cash mein pay karunga"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-04",
+   "slot": "evening",
+   "theme": "Winter Clothes",
+   "english": [
+    "I need a jacket for the winter.",
+    "This sweater is really warm.",
+    "I don't have any gloves.",
+    "What colour does this shawl come in?",
+    "Wear a woollen cap, it's freezing."
+   ],
+   "question": "Thand bahut badh gayi hai"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-05",
+   "slot": "noon",
+   "theme": "Gaming",
+   "english": [
+    "Let's play one more game.",
+    "I've reached the next level.",
+    "My controller isn't working properly.",
+    "The game keeps lagging.",
+    "I have to beat the boss."
+   ],
+   "question": "Tum online khelte ho?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-05",
+   "slot": "evening",
+   "theme": "Flatmates",
+   "english": [
+    "It's your turn to clean the kitchen.",
+    "Have you paid the electricity bill?",
+    "We've run out of toothpaste.",
+    "Please keep the music down at night.",
+    "Who ate my leftover food?"
+   ],
+   "question": "Rent kal tak dena hai"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-06",
+   "slot": "noon",
+   "theme": "Sports Day",
+   "english": [
+    "I came first in the race.",
+    "I've sprained my ankle.",
+    "Our team played really well.",
+    "I'm thrilled to have won a medal.",
+    "Everyone, please clap for the winners."
+   ],
+   "question": "Mera number kab aayega?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-06",
+   "slot": "evening",
+   "theme": "Job Resignation",
+   "english": [
+    "I want to submit my resignation.",
+    "Today is my last working day.",
+    "I've got a new job.",
+    "How long is the notice period?",
+    "I really enjoyed working with you."
+   ],
+   "question": "Farewell party kab hai?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-07",
+   "slot": "noon",
+   "theme": "Post Office",
+   "english": [
+    "Please send this letter by registered post.",
+    "How much is a stamp?",
+    "Please send this parcel by speed post.",
+    "What's the PIN code?",
+    "Please keep the receipt safe."
+   ],
+   "question": "Mera money order nahi aaya"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-07",
+   "slot": "evening",
+   "theme": "Music",
+   "english": [
+    "This song is really beautiful.",
+    "I love classical music.",
+    "I'm learning to play the guitar.",
+    "Please lower the speaker volume.",
+    "I got the concert tickets."
+   ],
+   "question": "Yeh gaana kisne gaya hai?"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-01",
+   "slot": "noon",
+   "theme": "Parking",
+   "english": [
+    "Parking is not allowed here.",
+    "Where should I park the car?",
+    "How much is the parking charge?",
+    "I found a spot in the basement.",
+    "Please move the car a little forward."
+   ],
+   "question": "Parking mein jagah nahi hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-01",
+   "slot": "evening",
+   "theme": "Gifts",
+   "english": [
+    "This is a gift for you.",
+    "Can you gift-wrap this, please?",
+    "I need to buy something for a birthday.",
+    "Did you like the gift?",
+    "Thank you, it's really beautiful."
+   ],
+   "question": "Gift ke saath card bhi dedo"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-02",
+   "slot": "noon",
+   "theme": "Yoga Class",
+   "english": [
+    "I'm going to yoga class today.",
+    "Let's start with some stretching first.",
+    "Breathe in slowly and deeply.",
+    "This pose is a little difficult.",
+    "Sit down and close your eyes."
+   ],
+   "question": "Mujhe yoga se bahut fayda hua"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-02",
+   "slot": "evening",
+   "theme": "Pharmacy",
+   "english": [
+    "Do you have this medicine?",
+    "Do I need a prescription for this?",
+    "Take this medicine after eating.",
+    "How many tablets should I take daily?",
+    "Does this medicine have any side effects?"
+   ],
+   "question": "Ek strip de dijiye"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-03",
+   "slot": "noon",
+   "theme": "Plumber",
+   "english": [
+    "Water is dripping from the tap.",
+    "The bathroom tap has broken down.",
+    "Can you come tomorrow morning?",
+    "The drain also needs to be cleaned.",
+    "What will be the total charge?"
+   ],
+   "question": "Pipe thodi leak ho rahi hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-03",
+   "slot": "evening",
+   "theme": "Office Lunch",
+   "english": [
+    "It's lunch time now.",
+    "I've brought my tiffin today.",
+    "Will you have lunch with me?",
+    "The canteen food wasn't good today.",
+    "Let's grab lunch outside today."
+   ],
+   "question": "Aaj ka lunch mera treat hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-04",
+   "slot": "noon",
+   "theme": "Library",
+   "english": [
+    "I'd like to borrow this book.",
+    "When do I need to return this book?",
+    "Please don't make noise in the library.",
+    "Is there a newer edition of this book?",
+    "My library card has expired."
+   ],
+   "question": "Library mein wifi hai?"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-04",
+   "slot": "evening",
+   "theme": "Bakery",
+   "english": [
+    "I'd like to place a cake order.",
+    "Please write a name on the cake.",
+    "Is eggless cake available?",
+    "The bread is still warm.",
+    "This pastry is very sweet."
+   ],
+   "question": "Do pastry pack kar dijiye"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-05",
+   "slot": "noon",
+   "theme": "Shopping Mall",
+   "english": [
+    "Could you tell me where the lift is?",
+    "Which floor is this shop on?",
+    "I need a changing room, please.",
+    "Till when is the sale on?",
+    "Let's head to the food court now."
+   ],
+   "question": "Mall ka time kya hai?"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-05",
+   "slot": "evening",
+   "theme": "Electrician",
+   "english": [
+    "The light isn't working.",
+    "The fan's speed has gone down.",
+    "There's a short circuit in the switchboard.",
+    "Can you check the wiring today?",
+    "When will the power come back?"
+   ],
+   "question": "Inverter ki battery kharab hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-06",
+   "slot": "noon",
+   "theme": "Car Service",
+   "english": [
+    "When is the car service due?",
+    "The engine oil needs to be changed.",
+    "There's a noise coming from the brakes.",
+    "When will my car be ready?",
+    "Please check the tyre air pressure."
+   ],
+   "question": "Gaadi ka AC thanda nahi kar raha"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-06",
+   "slot": "evening",
+   "theme": "Newspaper & News",
+   "english": [
+    "Has today's newspaper arrived?",
+    "I want to read the sports news.",
+    "This news is not true at all.",
+    "What was in yesterday's newspaper?",
+    "Have you seen the breaking news?"
+   ],
+   "question": "Akhbaar wala abhi tak nahi aaya"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-07",
+   "slot": "noon",
+   "theme": "Tuition Teacher",
+   "english": [
+    "I didn't understand this question, sir.",
+    "Could you explain it once more?",
+    "I've completed my homework.",
+    "When is the test?",
+    "I need to revise today's lesson."
+   ],
+   "question": "Class mein der ho gayi"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-07",
+   "slot": "evening",
+   "theme": "Weekend Plans",
+   "english": [
+    "What are your plans this weekend?",
+    "Let's go for a picnic.",
+    "I'm going to relax at home.",
+    "We'll watch a movie on Sunday.",
+    "I'll sleep in on Saturday morning."
+   ],
+   "question": "Main Saturday ko busy hoon"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-01",
+   "slot": "noon",
+   "theme": "Winding down: Wind down, Turn in, Some / Any / No and more",
+   "english": [
+    "Wind down",
+    "Good at vs Good for",
+    "Turn in",
+    "Some / Any / No",
+    "Sleep like a log"
+   ],
+   "question": "Fill the gap: 'I don't have ___ time tonight.' a) some b) any"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-01",
+   "slot": "evening",
+   "theme": "Getting things done: Carry out, Pull off, Who vs Which and more",
+   "english": [
+    "Carry out",
+    "Farther vs Further",
+    "Pull off",
+    "Who vs Which",
+    "Call the shots"
+   ],
+   "question": "Fill the gap: 'The girl ___ helped me was very kind.' a) which b) who"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-02",
+   "slot": "noon",
+   "theme": "Decisions: Think over, Will vs Going to, Both / Either / Neither and more",
+   "english": [
+    "Think over",
+    "Will vs Going to",
+    "Up in the air",
+    "Both / Either / Neither",
+    "Take the plunge"
+   ],
+   "question": "Fill the gap: 'I don't like ___ of these two colours.' a) neither b) either"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-02",
+   "slot": "evening",
+   "theme": "Money matters: Make ends meet, Ensure vs Insure and more",
+   "english": [
+    "Make ends meet",
+    "Ensure vs Insure",
+    "Bang for your buck",
+    "Compliment vs Complement",
+    "Save for a rainy day"
+   ],
+   "question": "Fill the gap: 'The wine will ___ the dinner perfectly.' a) compliment b) complement"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-03",
+   "slot": "noon",
+   "theme": "Waiting and chatting: Cut in, By / Until / Till and more",
+   "english": [
+    "Cut in",
+    "By / Until / Till",
+    "Speak up",
+    "Afraid of vs Afraid to",
+    "Hang around"
+   ],
+   "question": "Fill the gap: 'Please finish the report ___ Friday.' a) until b) by"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-03",
+   "slot": "evening",
+   "theme": "Family and travel: Look for, Adopt vs Adapt, Set off and more",
+   "english": [
+    "Look for",
+    "Adopt vs Adapt",
+    "Tell apart",
+    "Eldest vs Oldest",
+    "Set off"
+   ],
+   "question": "Fill the gap: 'Our family ___ a puppy last month.' a) adapted b) adopted"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-04",
+   "slot": "noon",
+   "theme": "Online and on the move: Sign up, Log out, Make / Let / Allow and more",
+   "english": [
+    "Sign up",
+    "Arrive in vs Arrive at",
+    "Log out",
+    "Make / Let / Allow",
+    "Put away"
+   ],
+   "question": "Fill the gap: 'Mum ___ me stay up late last night.' a) allowed b) let"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-04",
+   "slot": "evening",
+   "theme": "Friends and fun: Hit it off, Agree with vs Agree to and more",
+   "english": [
+    "Hit it off",
+    "Agree with vs Agree to",
+    "Get a kick out of",
+    "Interesting vs Interested",
+    "Read between the lines"
+   ],
+   "question": "Fill the gap: 'I'm really ___ in learning Spanish.' a) interesting b) interested"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-05",
+   "slot": "noon",
+   "theme": "Ideas and careers: Put forward, Job / Work / Career and more",
+   "english": [
+    "Put forward",
+    "Job / Work / Career",
+    "Pick out",
+    "Like vs As",
+    "Get the ball rolling"
+   ],
+   "question": "Fill the gap: 'She works ___ a nurse at the hospital.' a) like b) as"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-05",
+   "slot": "evening",
+   "theme": "Favours and help: Pick someone's brain, Buy vs Bring and more",
+   "english": [
+    "Pick someone's brain",
+    "Buy vs Bring",
+    "Off the hook",
+    "Actually vs Currently",
+    "Pull strings"
+   ],
+   "question": "Fill the gap: 'Please ___ your ID to the office tomorrow.' a) buy b) bring"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-06",
+   "slot": "noon",
+   "theme": "Stress and patience: Hit the roof, Good vs Well and more",
+   "english": [
+    "Hit the roof",
+    "Good vs Well",
+    "The last straw",
+    "Stop -ing vs Stop to",
+    "Bite your tongue"
+   ],
+   "question": "Fill the gap: 'She speaks English very ___.' a) good b) well"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-06",
+   "slot": "evening",
+   "theme": "Suspicion and peace: Smell a rat, Angry with vs Angry at and more",
+   "english": [
+    "Smell a rat",
+    "Angry with vs Angry at",
+    "Rule of thumb",
+    "Remember to vs Remember -ing",
+    "Clear the air"
+   ],
+   "question": "Fill the gap: 'I'm angry ___ the delay.' a) with b) at"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-07",
+   "slot": "noon",
+   "theme": "Sharing and sayings: Go Dutch, Can vs Could and more",
+   "english": [
+    "Go Dutch",
+    "Can vs Could",
+    "Cry wolf",
+    "Hear of vs Hear from",
+    "Tie the knot"
+   ],
+   "question": "Fill the gap: 'I haven't ___ my cousin for months.' a) heard of b) heard from"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-07",
+   "slot": "evening",
+   "theme": "End of week: Rain cats and dogs, Imply vs Infer and more",
+   "english": [
+    "Rain cats and dogs",
+    "Sensible vs Sensitive",
+    "Once and for all",
+    "Imply vs Infer",
+    "Beat the clock"
+   ],
+   "question": "Fill the gap: 'The speaker ___ that the plan was risky, but never said it.' a) inferred b) implied"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-01",
+   "slot": "noon",
+   "theme": "Hobbies and free time",
+   "english": [
+    "HOBBY WORDS",
+    "FREE TIME / BE KEEN ON",
+    "INSTEAD OF 'FUN'",
+    "HOBBY TALK / UPGRADE",
+    "TAKE UP / GIVE UP / BE INTO"
+   ],
+   "question": "Which sentence is correct? a) I am keen on photography. b) I am keen to photography."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-01",
+   "slot": "evening",
+   "theme": "Parenting and childhood",
+   "english": [
+    "BRINGING UP CHILDREN",
+    "SPOIL / RAISE / NURTURE",
+    "CHILDHOOD WORDS",
+    "SCREEN TIME / DISCIPLINE",
+    "SPEAKING / WRITING"
+   ],
+   "question": "Fill the gap: 'Grandparents often ___ their grandchildren with gifts.' a) spoil b) raise"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-02",
+   "slot": "noon",
+   "theme": "Globalisation",
+   "english": [
+    "GLOBALISATION / MULTINATIONAL",
+    "TRADE WORDS",
+    "GLOBAL WORDS",
+    "DEPEND ON / WIDESPREAD / IMPACT",
+    "TRADITIONAL / STANDARDISED"
+   ],
+   "question": "Which word means 'bring goods in from abroad'? a) export b) import"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-02",
+   "slot": "evening",
+   "theme": "Architecture and buildings",
+   "english": [
+    "PLAIN / UPGRADED",
+    "CONSTRUCT / LANDMARK / DESIGN",
+    "DESCRIBE A BUILDING",
+    "PARTS OF A BUILDING",
+    "ECO-FRIENDLY / PUBLIC SPACE"
+   ],
+   "question": "Fill the gap: 'The new museum's ___ is painted bright white.' a) facade b) foundation"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-03",
+   "slot": "noon",
+   "theme": "Careers and jobs",
+   "english": [
+    "CAREER / VOCATION",
+    "JOB WORDS",
+    "WORKPLACE WORDS",
+    "JOB CHAT / IELTS STYLE",
+    "APPLY FOR / SUITABLE FOR / ENTRY-LEVEL"
+   ],
+   "question": "Which word means 'a job for beginners'? a) entry-level b) vocational"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-03",
+   "slot": "evening",
+   "theme": "Books and reading",
+   "english": [
+    "NOVEL / NONFICTION",
+    "READING WORDS",
+    "BOOK WORDS",
+    "LIBRARY / E-BOOKS",
+    "BOOK CHAT / ESSAY WORDS"
+   ],
+   "question": "Which word means 'a short summary of a book'? a) synopsis b) bestseller"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-04",
+   "slot": "noon",
+   "theme": "Teenagers and youth",
+   "english": [
+    "TEENAGE LIFE",
+    "ADOLESCENT / SPEND TIME ON / INFLUENCE",
+    "TEEN TALK / IELTS",
+    "YOUTH WORDS",
+    "CONFIDENCE / ROLE MODELS"
+   ],
+   "question": "Which word means 'a teenager' in formal writing? a) adolescent b) apprentice"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-04",
+   "slot": "evening",
+   "theme": "Volunteering and charity",
+   "english": [
+    "CHARITY WORDS",
+    "SPOKEN / WRITTEN",
+    "BENEFITS / MOTIVATION",
+    "CHARITY PHRASES",
+    "APPEAL / CAUSE / UNPAID"
+   ],
+   "question": "Fill the gap: 'The charity made an urgent ___ for blankets.' a) appeal b) appetite"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-05",
+   "slot": "noon",
+   "theme": "Farming and agriculture",
+   "english": [
+    "FARM WORDS",
+    "FARMING PHRASES",
+    "YIELD / ORGANIC / SUSTAINABLE",
+    "CROPS / FARM LABOUR",
+    "FARM TALK / REPORTS"
+   ],
+   "question": "Which word means 'the amount of crops a field produces'? a) yield b) fodder"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-05",
+   "slot": "evening",
+   "theme": "Ageing population and retirement",
+   "english": [
+    "CHATTY / ACADEMIC",
+    "PENSION / LIFE EXPECTANCY",
+    "AGEING / DEPENDENT / CARER",
+    "RETIREMENT PHRASES",
+    "POPULATION WORDS"
+   ],
+   "question": "Which word means 'money paid to people after they retire'? a) pension b) pensioner"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-06",
+   "slot": "noon",
+   "theme": "Festivals and celebrations",
+   "english": [
+    "CELEBRATION WORDS",
+    "FESTIVAL WORDS",
+    "ATTEND / CELEBRATE",
+    "PARTY TALK / POLISHED",
+    "COMMEMORATE / ANNUAL / CUSTOM"
+   ],
+   "question": "Which word means 'happens once every year'? a) annual b) annul"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-06",
+   "slot": "evening",
+   "theme": "Public speaking and presentations",
+   "english": [
+    "DELIVER / NERVOUS / ENGAGE",
+    "PRESENTATION WORDS",
+    "SPEAKING WELL",
+    "SLANG / STANDARD",
+    "BODY LANGUAGE / OPENING LINES"
+   ],
+   "question": "Which verb means 'to give a speech'? a) deliver b) desert"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-07",
+   "slot": "noon",
+   "theme": "Sleep and daily routines",
+   "english": [
+    "ROUTINE / INSOMNIA",
+    "EVERYDAY / FORMAL",
+    "BEDTIME HABITS",
+    "SLEEP WORDS",
+    "RECOMMEND / SUFFER FROM / DISRUPT"
+   ],
+   "question": "Fill the gap: 'Noise can ___ your sleep.' a) disrupt b) disruption"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-07",
+   "slot": "evening",
+   "theme": "Ethics and honesty",
+   "english": [
+    "HONESTY WORDS",
+    "BASIC / ADVANCED",
+    "WHITE LIE / CONFLICT OF INTEREST",
+    "DECEIVE / REPUTATION / ACCOUNTABLE",
+    "ETHICS WORDS"
+   ],
+   "question": "Which word means 'strong moral principles'? a) integrity b) corruption"
   }
-]
+ ]
 }
