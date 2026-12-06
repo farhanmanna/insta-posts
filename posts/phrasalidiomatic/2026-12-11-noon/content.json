@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Food and cooking",
+ "pages": [
+  {
+   "title": "Whip up",
+   "meaning": "to make something quickly",
+   "synonym": "make quickly",
+   "examples": [
+    "I can whip up a quick lunch.",
+    "She whipped up a cake in ten minutes."
+   ],
+   "tip": [
+    "Whip up -> cook fast"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Cloth vs Clothes",
+   "intro": "Both are about fabric.",
+   "left": {
+    "label": "Cloth",
+    "examples": [
+     "Wipe it with a cloth.",
+     "A cotton cloth for the table."
+    ],
+    "note": "A piece of material"
+   },
+   "right": {
+    "label": "Clothes",
+    "examples": [
+     "I need new clothes.",
+     "Put on your clothes."
+    ],
+    "note": "Things you wear"
+   },
+   "tip": [
+    "cloth -> one piece of fabric",
+    "clothes -> things you wear"
+   ]
+  },
+  {
+   "title": "Eat out",
+   "meaning": "to eat at a restaurant",
+   "synonym": "dine out",
+   "examples": [
+    "Let's eat out tonight.",
+    "We eat out every Sunday."
+   ],
+   "tip": [
+    "Eat out -> eat in a restaurant"
+   ]
+  },
+  {
+   "title": "Go off",
+   "meaning": "to spoil or become bad (food)",
+   "synonym": "spoil",
+   "examples": [
+    "The milk has gone off.",
+    "Don't eat that, it's gone off."
+   ],
+   "tip": [
+    "Food goes off -> it spoils"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Boil / Simmer / Fry",
+   "intro": "Cooking verbs",
+   "columns": [
+    {
+     "label": "Boil",
+     "examples": [
+      "Boil the pasta for ten minutes.",
+      "Boil some water first."
+     ],
+     "note": "Cook in very hot water"
+    },
+    {
+     "label": "Simmer",
+     "examples": [
+      "Simmer the sauce for 20 minutes.",
+      "Let the soup simmer."
+     ],
+     "note": "Cook gently, just below boiling"
+    },
+    {
+     "label": "Fry",
+     "examples": [
+      "Fry the onions in oil.",
+      "I fry eggs every morning."
+     ],
+     "note": "Cook in hot oil"
+    }
+   ],
+   "tip": [
+    "boil -> bubbling hard",
+    "simmer -> gentle bubbles"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which word means 'cook gently in liquid, just below boiling'?",
+   "options": [
+    "a) Fry",
+    "b) Simmer"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

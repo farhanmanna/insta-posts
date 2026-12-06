@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Movie night",
+ "slides": [
+  {
+   "hindi": "Chalo, movie dekhne chalte hain",
+   "english": "Let's go and watch a movie."
+  },
+  {
+   "hindi": "Tickets kis time ke hain?",
+   "english": "What time are the tickets for?"
+  },
+  {
+   "hindi": "Yeh movie bahut lambi hai",
+   "english": "This movie is really long."
+  },
+  {
+   "hindi": "Ek bada popcorn le lo",
+   "english": "Let's get a large popcorn."
+  },
+  {
+   "hindi": "Ending bahut achhi thi",
+   "english": "The ending was really good."
+  }
+ ],
+ "question": {
+  "hindi": "Yeh movie kaisi lagi?",
+  "prompt": "How do you say this in English?"
+ }
+}

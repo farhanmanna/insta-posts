@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Online shopping",
+ "slides": [
+  {
+   "hindi": "Maine ek naya phone online order kiya",
+   "english": "I ordered a new phone online."
+  },
+  {
+   "hindi": "Delivery kal tak aa jayegi",
+   "english": "The delivery will arrive by tomorrow."
+  },
+  {
+   "hindi": "Kya COD ki suvidha hai?",
+   "english": "Do you offer cash on delivery?"
+  },
+  {
+   "hindi": "Yeh item bahut chhota hai",
+   "english": "This item is too small."
+  },
+  {
+   "hindi": "Return policy kya hai?",
+   "english": "What is the return policy?"
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe refund chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

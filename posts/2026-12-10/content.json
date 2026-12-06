@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Hotel stay",
+ "slides": [
+  {
+   "hindi": "Mera room kahan hai?",
+   "english": "Where is my room?"
+  },
+  {
+   "hindi": "Breakfast kitne baje milta hai?",
+   "english": "What time is breakfast served?"
+  },
+  {
+   "hindi": "Mujhe ek aur towel chahiye",
+   "english": "Could I get one more towel?"
+  },
+  {
+   "hindi": "Wi-Fi ka password kya hai?",
+   "english": "What's the Wi-Fi password?"
+  },
+  {
+   "hindi": "Checkout kal subah hai",
+   "english": "I check out tomorrow morning."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe late checkout chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

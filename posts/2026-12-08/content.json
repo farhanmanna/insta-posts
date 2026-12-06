@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Cooking",
+ "slides": [
+  {
+   "hindi": "Aaj main dal banaungi",
+   "english": "I'm going to make dal today."
+  },
+  {
+   "hindi": "Namak thoda kam daal do",
+   "english": "Please add a little less salt."
+  },
+  {
+   "hindi": "Sabzi mein mirchi zyada hai",
+   "english": "There's too much chilli in the vegetables."
+  },
+  {
+   "hindi": "Khana ab taiyar hai",
+   "english": "The food is ready now."
+  },
+  {
+   "hindi": "Pani ubal raha hai, dhyan do",
+   "english": "The water is boiling. Please keep an eye on it."
+  }
+ ],
+ "question": {
+  "hindi": "Kya aap mujhe recipe bhej sakte ho?",
+  "prompt": "How do you say this in English?"
+ }
+}

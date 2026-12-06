@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "At the gym",
+ "slides": [
+  {
+   "hindi": "Aaj gym mein bahut bheed hai",
+   "english": "The gym is very crowded today."
+  },
+  {
+   "hindi": "Thoda aur weight badha do",
+   "english": "Please add a little more weight."
+  },
+  {
+   "hindi": "Main ek ghanta workout karta hoon",
+   "english": "I work out for one hour."
+  },
+  {
+   "hindi": "Pani peeke thoda aaram karo",
+   "english": "Drink some water and take a short break."
+  },
+  {
+   "hindi": "Kal se main diet shuru karungi",
+   "english": "I'll start my diet from tomorrow."
+  }
+ ],
+ "question": {
+  "hindi": "Main roz subah jogging karti hoon",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Cricket",
+ "slides": [
+  {
+   "hindi": "Aaj ka match bahut romanchak tha",
+   "english": "Today's match was really exciting."
+  },
+  {
+   "hindi": "Kaun sa team jeet raha hai?",
+   "english": "Which team is winning?"
+  },
+  {
+   "hindi": "Mera favourite player out ho gaya",
+   "english": "My favourite player got out."
+  },
+  {
+   "hindi": "Chalo, ek aur over dekhte hain",
+   "english": "Let's watch one more over."
+  },
+  {
+   "hindi": "Humari team ne match jeet liya!",
+   "english": "Our team won the match!"
+  }
+ ],
+ "question": {
+  "hindi": "Yeh catch kisne pakda?",
+  "prompt": "How do you say this in English?"
+ }
+}

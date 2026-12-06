@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Technology and the internet",
+ "pages": [
+  {
+   "title": "Shut down",
+   "meaning": "to turn off a device or system",
+   "synonym": "switch off",
+   "examples": [
+    "Shut down your laptop before travel.",
+    "The app shut down unexpectedly."
+   ],
+   "tip": [
+    "Shut down -> turn off"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Download vs Upload",
+   "intro": "Both move data, but in opposite directions.",
+   "left": {
+    "label": "Download",
+    "examples": [
+     "I'll download the app now.",
+     "Download the file to your phone."
+    ],
+    "note": "Get data from the internet"
+   },
+   "right": {
+    "label": "Upload",
+    "examples": [
+     "Upload your photo to the site.",
+     "I uploaded the video yesterday."
+    ],
+    "note": "Send data to the internet"
+   },
+   "tip": [
+    "download -> receive",
+    "upload -> send"
+   ]
+  },
+  {
+   "title": "Scroll through",
+   "meaning": "to look through a long list or feed",
+   "synonym": "browse",
+   "examples": [
+    "I scroll through my feed at night.",
+    "Scroll through the photos to find one."
+   ],
+   "tip": [
+    "Scroll through -> look at many items"
+   ]
+  },
+  {
+   "title": "Cut off",
+   "meaning": "to disconnect or stop a connection",
+   "synonym": "disconnect",
+   "examples": [
+    "The call was cut off.",
+    "We got cut off during the video call."
+   ],
+   "tip": [
+    "Cut off -> disconnected"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Online / Offline / Off the grid",
+   "intro": "Connection words",
+   "columns": [
+    {
+     "label": "Online",
+     "examples": [
+      "Are you online now?",
+      "I'm online every evening."
+     ],
+     "note": "Connected to the internet"
+    },
+    {
+     "label": "Offline",
+     "examples": [
+      "The app works offline too.",
+      "My phone is offline."
+     ],
+     "note": "Not connected"
+    },
+    {
+     "label": "Off the grid",
+     "examples": [
+      "They live off the grid in the mountains.",
+      "I'd love to go off the grid."
+     ],
+     "note": "Living without modern technology"
+    }
+   ],
+   "tip": [
+    "online = connected",
+    "off the grid = no technology"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which word means 'send a file from your computer to the internet'?",
+   "options": [
+    "a) Download",
+    "b) Upload"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

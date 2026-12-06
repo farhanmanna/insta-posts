@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Sports and games",
+ "pages": [
+  {
+   "title": "Bounce back",
+   "meaning": "to recover quickly after a setback",
+   "synonym": "recover",
+   "examples": [
+    "Our team bounced back after the loss.",
+    "She bounced back from injury."
+   ],
+   "tip": [
+    "Bounce back -> recover quickly"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Draw vs Tie",
+   "intro": "Both mean equal scores.",
+   "left": {
+    "label": "Draw",
+    "examples": [
+     "The match ended in a draw.",
+     "We drew 1-1."
+    ],
+    "note": "Common in British English"
+   },
+   "right": {
+    "label": "Tie",
+    "examples": [
+     "The game ended in a tie.",
+     "It was a tie."
+    ],
+    "note": "Common in American English"
+   },
+   "tip": [
+    "draw = British",
+    "tie = American"
+   ]
+  },
+  {
+   "title": "Come from behind",
+   "meaning": "to win after being behind in the game",
+   "synonym": "make a comeback",
+   "examples": [
+    "They came from behind to win.",
+    "We came from behind in the last minute."
+   ],
+   "tip": [
+    "Come from behind -> win after losing early"
+   ]
+  },
+  {
+   "title": "Psych up",
+   "meaning": "to get mentally ready for a game",
+   "synonym": "get ready",
+   "examples": [
+    "He psyched himself up before the race.",
+    "Psych up before the big match."
+   ],
+   "tip": [
+    "Psych up -> get excited and ready"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Play in / Play for / Play against",
+   "intro": "Prepositions in sports",
+   "columns": [
+    {
+     "label": "Play in",
+     "examples": [
+      "I play in the local league.",
+      "She plays in the final."
+     ],
+     "note": "A league or competition"
+    },
+    {
+     "label": "Play for",
+     "examples": [
+      "He plays for our school team.",
+      "I play for my town."
+     ],
+     "note": "A team you belong to"
+    },
+    {
+     "label": "Play against",
+     "examples": [
+      "We play against Delhi on Sunday.",
+      "They play against the best team."
+     ],
+     "note": "The other side"
+    }
+   ],
+   "tip": [
+    "in = competition",
+    "for = your team",
+    "against = opponent"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) We played against the best team.",
+    "b) We played with the best team."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

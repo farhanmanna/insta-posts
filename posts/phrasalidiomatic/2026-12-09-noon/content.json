@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Work and the office",
+ "pages": [
+  {
+   "title": "Touch base",
+   "meaning": "to briefly contact someone to catch up",
+   "synonym": "check in",
+   "examples": [
+    "Let's touch base next week.",
+    "I'll touch base with the team."
+   ],
+   "tip": [
+    "Touch base -> quick check-in"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Sit vs Set",
+   "intro": "Both are about putting things down.",
+   "left": {
+    "label": "Sit",
+    "examples": [
+     "Please sit down.",
+     "I sit at my desk."
+    ],
+    "note": "No object after it"
+   },
+   "right": {
+    "label": "Set",
+    "examples": [
+     "Set the file on my desk.",
+     "Set the meeting for 3 p.m."
+    ],
+    "note": "Needs an object: set something"
+   },
+   "tip": [
+    "sit -> no object",
+    "set -> needs an object"
+   ]
+  },
+  {
+   "title": "Hand over",
+   "meaning": "to give responsibility for something to someone else",
+   "synonym": "pass on",
+   "examples": [
+    "Hand over the keys when you leave.",
+    "She handed over the project to me."
+   ],
+   "tip": [
+    "Hand over -> give responsibility"
+   ]
+  },
+  {
+   "title": "Take on",
+   "meaning": "to accept new work or responsibility",
+   "synonym": "accept",
+   "examples": [
+    "I can take on one more project.",
+    "She took on extra shifts."
+   ],
+   "tip": [
+    "Take on + work or task"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Quit / Resign / Retire",
+   "intro": "Leaving a job",
+   "columns": [
+    {
+     "label": "Quit",
+     "examples": [
+      "I quit my job today.",
+      "She quit after one year."
+     ],
+     "note": "Informal"
+    },
+    {
+     "label": "Resign",
+     "examples": [
+      "He resigned as manager.",
+      "She resigned in writing."
+     ],
+     "note": "Formal, official"
+    },
+    {
+     "label": "Retire",
+     "examples": [
+      "My dad retired at 60.",
+      "She retired last year."
+     ],
+     "note": "Stop working for good"
+    }
+   ],
+   "tip": [
+    "quit -> informal",
+    "resign -> formal"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) Please sit the file on my desk.",
+    "b) Please set the file on my desk."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

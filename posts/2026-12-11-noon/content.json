@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Job interview",
+ "slides": [
+  {
+   "hindi": "Mere baare mein thoda batayiye",
+   "english": "Please tell me a little about yourself."
+  },
+  {
+   "hindi": "Mujhe is job mein interest hai",
+   "english": "I'm interested in this job."
+  },
+  {
+   "hindi": "Mera do saal ka experience hai",
+   "english": "I have two years of experience."
+  },
+  {
+   "hindi": "Kya main ek sawaal puchh sakta hoon?",
+   "english": "May I ask a question?"
+  },
+  {
+   "hindi": "Mauka dene ke liye shukriya",
+   "english": "Thank you for this opportunity."
+  }
+ ],
+ "question": {
+  "hindi": "Main is kaam ke liye ready hoon",
+  "prompt": "How do you say this in English?"
+ }
+}

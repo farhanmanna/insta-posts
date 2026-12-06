@@ -1,0 +1,155 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Speaking: starting your answer",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "BUYING TIME",
+     "bullets": [
+      "Gives you a moment to think.",
+      "Sounds natural in Part 2 and 3."
+     ],
+     "examples": [
+      "*That's a good question, let me think.*",
+      "*Well, that's a tough one.*"
+     ]
+    },
+    {
+     "heading": "GIVING YOUR VIEW",
+     "bullets": [
+      "Use to share an opinion.",
+      "Start before your main point."
+     ],
+     "examples": [
+      "*To be honest*, I prefer trains.",
+      "*Personally speaking*, I enjoy hiking."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "WELL",
+     "bullets": [
+      "Gives a thinking pause.",
+      "Use at the start of an answer."
+     ],
+     "example": "*Well*, it's hard to say."
+    },
+    {
+     "heading": "ACTUALLY",
+     "bullets": [
+      "Adds a surprising or correct point.",
+      "Sounds natural in conversation."
+     ],
+     "example": "*Actually*, I've never tried sushi."
+    },
+    {
+     "heading": "I'D SAY",
+     "bullets": [
+      "Softens your opinion.",
+      "Use it for uncertain answers."
+     ],
+     "example": "*I'd say*, it depends on the person."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "THINKING PHRASES",
+   "items": [
+    {
+     "word": "Let me see",
+     "meaning": "a short phrase to think",
+     "example": "*Let me see*... I'd say yes."
+    },
+    {
+     "word": "I suppose",
+     "meaning": "a soft opinion",
+     "example": "*I suppose* it's useful."
+    },
+    {
+     "word": "To be fair",
+     "meaning": "a balanced point",
+     "example": "*To be fair*, it has advantages."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'I don't know'",
+   "tag": "SPEAK",
+   "rows": [
+    [
+     "I don't know",
+     "I'm not certain"
+    ],
+    [
+     "I guess",
+     "I'd imagine"
+    ],
+    [
+     "It's fine",
+     "It's acceptable"
+    ],
+    [
+     "A lot of people",
+     "Many people"
+    ],
+    [
+     "Things like that",
+     "Such matters"
+    ],
+    [
+     "Sort of",
+     "Somewhat"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "ACADEMIC",
+   "rows": [
+    [
+     "super",
+     "extremely"
+    ],
+    [
+     "go down",
+     "decline"
+    ],
+    [
+     "hang out",
+     "socialise"
+    ],
+    [
+     "fed up",
+     "frustrated"
+    ],
+    [
+     "get along",
+     "cooperate"
+    ],
+    [
+     "sort out",
+     "resolve"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which answer sounds more natural in Speaking?",
+   "options": [
+    "a) I don't know.",
+    "b) I'm not entirely sure."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

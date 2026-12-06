@@ -1,0 +1,151 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Museums and heritage",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "HERITAGE",
+     "bullets": [
+      "Things passed down from the past.",
+      "Often used with *cultural*."
+     ],
+     "examples": [
+      "The city protects its *cultural heritage*.",
+      "The old fort is a *heritage* site."
+     ]
+    },
+    {
+     "heading": "PRESERVATION",
+     "bullets": [
+      "Keeping something safe for the future.",
+      "Use *preserve* as a verb."
+     ],
+     "examples": [
+      "Museums help *preserve* old artefacts.",
+      "The *preservation* of monuments matters."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "MUSEUM WORDS",
+   "items": [
+    {
+     "word": "Artefact",
+     "meaning": "an object made in the past",
+     "example": "The museum displays ancient *artefacts*."
+    },
+    {
+     "word": "Exhibit",
+     "meaning": "an object shown to the public",
+     "example": "The best *exhibit* is the old map."
+    },
+    {
+     "word": "Curator",
+     "meaning": "the person in charge of a collection",
+     "example": "The *curator* explained the history."
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "DATE BACK TO",
+     "bullets": [
+      "Shows when something began.",
+      "Followed by a time or year."
+     ],
+     "example": "The temple *dates back to* the 12th century."
+    },
+    {
+     "heading": "DATES FROM",
+     "bullets": [
+      "Shows an origin in a period.",
+      "Often used with a year."
+     ],
+     "example": "The painting *dates from* 1820."
+    },
+    {
+     "heading": "ORIGINATE IN",
+     "bullets": [
+      "Shows where something began.",
+      "Used with places or periods."
+     ],
+     "example": "The custom *originated in* ancient India."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'old'",
+   "tag": "SAY",
+   "rows": [
+    [
+     "old building",
+     "historic building"
+    ],
+    [
+     "old things",
+     "antiques"
+    ],
+    [
+     "old ideas",
+     "outdated"
+    ],
+    [
+     "old tradition",
+     "longstanding"
+    ],
+    [
+     "old friend",
+     "longtime friend"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SIMPLE",
+   "right": "ACADEMIC",
+   "rows": [
+    [
+     "old",
+     "historic"
+    ],
+    [
+     "fix",
+     "restore"
+    ],
+    [
+     "keep",
+     "preserve"
+    ],
+    [
+     "show",
+     "display"
+    ],
+    [
+     "old stuff",
+     "artefacts"
+    ],
+    [
+     "learn about",
+     "explore"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'keep something in good condition for the future'?",
+   "options": [
+    "a) preserve",
+    "b) reserve"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

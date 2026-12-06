@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Hedging in Writing",
+ "pages": [
+  {
+   "type": "list",
+   "title": "Hedging words",
+   "tag": "WRITING",
+   "rows": [
+    [
+     "always",
+     "usually"
+    ],
+    [
+     "certain",
+     "likely"
+    ],
+    [
+     "proves",
+     "suggests"
+    ],
+    [
+     "causes",
+     "can cause"
+    ],
+    [
+     "best",
+     "arguably best"
+    ],
+    [
+     "must",
+     "should"
+    ],
+    [
+     "everyone",
+     "most people"
+    ],
+    [
+     "solves",
+     "helps solve"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "HEDGING",
+     "bullets": [
+      "Softens a claim to sound academic.",
+      "Avoid overusing it."
+     ],
+     "examples": [
+      "This *may* reduce traffic.",
+      "It *could* help reduce waste."
+     ]
+    },
+    {
+     "heading": "BOOSTERS",
+     "bullets": [
+      "Shows strong certainty.",
+      "Use only with evidence."
+     ],
+     "examples": [
+      "This *clearly* shows the problem.",
+      "The data *undoubtedly* supports it."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "CLAIM WORDS",
+   "items": [
+    {
+     "word": "Suggest",
+     "meaning": "show something is likely",
+     "example": "The results *suggest* a link."
+    },
+    {
+     "word": "Demonstrate",
+     "meaning": "clearly prove with evidence",
+     "example": "The study *demonstrates* the risk."
+    },
+    {
+     "word": "Imply",
+     "meaning": "hint at without saying directly",
+     "example": "His silence *implies* agreement."
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "PERHAPS",
+     "bullets": [
+      "Softens a guess.",
+      "Often starts a sentence."
+     ],
+     "example": "*Perhaps*, schools should teach budgeting."
+    },
+    {
+     "heading": "ARGUABLY",
+     "bullets": [
+      "Shows a debatable point.",
+      "Placed before the adjective."
+     ],
+     "example": "It is *arguably* the best solution."
+    },
+    {
+     "heading": "IN MY VIEW",
+     "bullets": [
+      "Shows your opinion clearly.",
+      "Common at the start of a paragraph."
+     ],
+     "example": "*In my view*, cities need more parks."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "ACADEMIC",
+   "rows": [
+    [
+     "sure",
+     "confident"
+    ],
+    [
+     "always",
+     "invariably"
+    ],
+    [
+     "maybe",
+     "possibly"
+    ],
+    [
+     "probably",
+     "likely"
+    ],
+    [
+     "a lot",
+     "substantially"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence is more academic?",
+   "options": [
+    "a) This is always true.",
+    "b) This is generally true."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

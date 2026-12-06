@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Directions",
+ "slides": [
+  {
+   "hindi": "Sidha jaiye, phir left mudiye",
+   "english": "Go straight, then turn left."
+  },
+  {
+   "hindi": "Bank kahan hai?",
+   "english": "Where is the bank?"
+  },
+  {
+   "hindi": "Yeh road kahan jaati hai?",
+   "english": "Where does this road go?"
+  },
+  {
+   "hindi": "Hum ghar ka rasta bhool gaye",
+   "english": "We've lost our way home."
+  },
+  {
+   "hindi": "Metro station yahan se kitni door hai?",
+   "english": "How far is the metro station from here?"
+  }
+ ],
+ "question": {
+  "hindi": "Mall kidhar hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Privacy and data",
+ "pages": [
+  {
+   "type": "list",
+   "title": "PRIVACY WORDS",
+   "tag": "IELTS",
+   "rows": [
+    [
+     "private information",
+     "personal data"
+    ],
+    [
+     "secret code",
+     "password"
+    ],
+    [
+     "keep safe",
+     "protect"
+    ],
+    [
+     "break into",
+     "breach"
+    ],
+    [
+     "watch people",
+     "monitor"
+    ],
+    [
+     "share online",
+     "disclose"
+    ],
+    [
+     "agree to terms",
+     "consent"
+    ],
+    [
+     "break in",
+     "hack"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "DATA",
+     "bullets": [
+      "Information stored on computers.",
+      "Often used as *personal data*."
+     ],
+     "examples": [
+      "Companies collect *personal data*.",
+      "Protect your *data* from hackers."
+     ]
+    },
+    {
+     "heading": "SECURITY",
+     "bullets": [
+      "Protection from danger or theft.",
+      "Often used as *cyber security*."
+     ],
+     "examples": [
+      "*Cyber security* is important for banks.",
+      "Our *security* depends on strong passwords."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "hacked",
+     "compromised"
+    ],
+    [
+     "spy on",
+     "surveil"
+    ],
+    [
+     "fake",
+     "fraudulent"
+    ],
+    [
+     "be careful",
+     "exercise caution"
+    ],
+    [
+     "get info",
+     "obtain data"
+    ],
+    [
+     "know who",
+     "identify"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "ACCESS / ASSESS / ASSURE",
+   "items": [
+    {
+     "word": "Access",
+     "meaning": "the ability to use or enter",
+     "example": "Students need *access* to the library."
+    },
+    {
+     "word": "Assess",
+     "meaning": "judge the quality of",
+     "example": "Teachers *assess* student progress."
+    },
+    {
+     "word": "Assure",
+     "meaning": "to promise or confirm",
+     "example": "The app *assures* your privacy."
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "UNAUTHORISED",
+     "bullets": [
+      "Without permission.",
+      "Often used with access."
+     ],
+     "example": "*Unauthorised* users cannot log in."
+    },
+    {
+     "heading": "ENCRYPTED",
+     "bullets": [
+      "Scrambled for safety.",
+      "Used for messages and files."
+     ],
+     "example": "The messages are *encrypted*."
+    },
+    {
+     "heading": "VERIFY",
+     "bullets": [
+      "Check that something is true.",
+      "Used for identity or passwords."
+     ],
+     "example": "Please *verify* your identity first."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word fits best? You need ___ to the lab.",
+   "options": [
+    "a) access",
+    "b) assess"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

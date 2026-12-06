@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Social media",
+ "slides": [
+  {
+   "hindi": "Maine tumhari post dekhi",
+   "english": "I saw your post."
+  },
+  {
+   "hindi": "Usne mujhe follow back kiya",
+   "english": "He followed me back."
+  },
+  {
+   "hindi": "Is photo ko like karo",
+   "english": "Please like this photo."
+  },
+  {
+   "hindi": "Mera account hack ho gaya",
+   "english": "My account got hacked."
+  },
+  {
+   "hindi": "Meri reel bahut viral ho gayi",
+   "english": "My reel went viral."
+  }
+ ],
+ "question": {
+  "hindi": "Kya tumne meri story dekhi?",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "At the doctor",
+ "slides": [
+  {
+   "hindi": "Mujhe bukhar aa raha hai",
+   "english": "I have a fever."
+  },
+  {
+   "hindi": "Mera gala bahut dard kar raha hai",
+   "english": "My throat is hurting a lot."
+  },
+  {
+   "hindi": "Kya mujhe dawai leni chahiye?",
+   "english": "Should I take some medicine?"
+  },
+  {
+   "hindi": "Mujhe kuch dawaiyon se allergy hai",
+   "english": "I'm allergic to some medicines."
+  },
+  {
+   "hindi": "Doctor sahab, kal tak theek ho jaunga?",
+   "english": "Will I be better by tomorrow, doctor?"
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe do din ki chhutti chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

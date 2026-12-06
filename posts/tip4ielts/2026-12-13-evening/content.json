@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Video games",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "PLAYING",
+     "bullets": [
+      "Use *addictive* for hard-to-stop games.",
+      "Use *immersive* for realistic worlds."
+     ],
+     "examples": [
+      "Some games are *addictive*.",
+      "The game feels *immersive*."
+     ]
+    },
+    {
+     "heading": "TIME",
+     "bullets": [
+      "Use *spend time on* for hobbies.",
+      "Use *waste time on* for negatives."
+     ],
+     "examples": [
+      "Teenagers *spend time on* games.",
+      "Don't *waste time on* pointless games."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "ADDICTIVE",
+     "bullets": [
+      "Hard to stop doing.",
+      "Often a negative word."
+     ],
+     "example": "Mobile games can be *addictive*."
+    },
+    {
+     "heading": "ENGAGING",
+     "bullets": [
+      "Holds your attention.",
+      "Usually a positive word."
+     ],
+     "example": "The story is *engaging* from the start."
+    },
+    {
+     "heading": "CHALLENGING",
+     "bullets": [
+      "Difficult but rewarding.",
+      "Positive in reviews."
+     ],
+     "example": "Level five is *challenging*."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "GAME WORDS",
+   "items": [
+    {
+     "word": "Multiplayer",
+     "meaning": "played by many people together",
+     "example": "Try a *multiplayer* game with friends."
+    },
+    {
+     "word": "Level",
+     "meaning": "one stage of a game",
+     "example": "I finished the last *level* today."
+    },
+    {
+     "word": "Console",
+     "meaning": "a device used to play games",
+     "example": "The *console* needs an update."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'cool'",
+   "tag": "SAY",
+   "rows": [
+    [
+     "very cool",
+     "impressive"
+    ],
+    [
+     "really fun",
+     "entertaining"
+    ],
+    [
+     "so good",
+     "captivating"
+    ],
+    [
+     "really boring",
+     "dull"
+    ],
+    [
+     "very hard",
+     "demanding"
+    ],
+    [
+     "very easy",
+     "straightforward"
+    ],
+    [
+     "very long",
+     "time-consuming"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "INFORMAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "gamer",
+     "player"
+    ],
+    [
+     "beat",
+     "defeat"
+    ],
+    [
+     "stuff",
+     "material"
+    ],
+    [
+     "get better at",
+     "improve"
+    ],
+    [
+     "big update",
+     "major update"
+    ],
+    [
+     "hang out",
+     "socialise"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence is more natural in Writing?",
+   "options": [
+    "a) Games are really fun.",
+    "b) Games are highly engaging."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

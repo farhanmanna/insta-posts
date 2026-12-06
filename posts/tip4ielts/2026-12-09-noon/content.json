@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Hotels and accommodation",
+ "pages": [
+  {
+   "type": "boxes",
+   "title": "HOTEL WORDS",
+   "items": [
+    {
+     "word": "Check-in",
+     "meaning": "the process of arriving at a hotel",
+     "example": "Check-in starts at 2 p.m."
+    },
+    {
+     "word": "Vacancy",
+     "meaning": "a room that is free",
+     "example": "There are no *vacancies* tonight."
+    },
+    {
+     "word": "Amenities",
+     "meaning": "facilities a place offers",
+     "example": "The hotel has excellent *amenities*."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "BOOK IN ADVANCE",
+     "bullets": [
+      "Reserve a room before you travel.",
+      "Common in formal writing."
+     ],
+     "examples": [
+      "I'd like to *book in advance*.",
+      "*Booking in advance* saves money."
+     ]
+    },
+    {
+     "heading": "ACCOMMODATION",
+     "bullets": [
+      "A general word for places to stay.",
+      "Usually uncountable."
+     ],
+     "examples": [
+      "Accommodation was expensive.",
+      "We found affordable *accommodation*."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'clean'",
+   "tag": "SAY",
+   "rows": [
+    [
+     "very clean",
+     "spotless"
+    ],
+    [
+     "dirty",
+     "unhygienic"
+    ],
+    [
+     "quiet",
+     "peaceful"
+    ],
+    [
+     "cheap",
+     "affordable"
+    ],
+    [
+     "big room",
+     "spacious"
+    ],
+    [
+     "old",
+     "dated"
+    ],
+    [
+     "busy",
+     "bustling"
+    ],
+    [
+     "tidy",
+     "immaculate"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "IN ADVANCE",
+     "bullets": [
+      "Means before the event.",
+      "Often used with book or pay."
+     ],
+     "example": "Please pay *in advance* for the room."
+    },
+    {
+     "heading": "ON ARRIVAL",
+     "bullets": [
+      "Means when you reach the hotel.",
+      "Used with check in or receive."
+     ],
+     "example": "We received a drink *on arrival*."
+    },
+    {
+     "heading": "AT CHECKOUT",
+     "bullets": [
+      "Means when you leave.",
+      "Used with pay or return keys."
+     ],
+     "example": "Return the keys *at checkout*."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "book",
+     "reserve"
+    ],
+    [
+     "ask for",
+     "request"
+    ],
+    [
+     "find",
+     "locate"
+    ],
+    [
+     "check out",
+     "depart"
+    ],
+    [
+     "look at",
+     "examine"
+    ],
+    [
+     "stop",
+     "cease"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence gets a higher band?",
+   "options": [
+    "a) We need to book the room early.",
+    "b) We need to reserve the room in advance."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

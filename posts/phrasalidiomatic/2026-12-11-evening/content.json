@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Health and fitness",
+ "pages": [
+  {
+   "title": "Warm up",
+   "meaning": "to prepare your body for exercise",
+   "synonym": "stretch",
+   "examples": [
+    "Always warm up before running.",
+    "Warm up for ten minutes first."
+   ],
+   "tip": [
+    "Warm up -> prepare for exercise"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "steps",
+   "title": "Tired vs Exhausted",
+   "intro": "Both mean low energy.",
+   "left": {
+    "label": "Tired",
+    "examples": [
+     "I'm tired after work.",
+     "Tired eyes after a long day."
+    ],
+    "note": "Needs rest"
+   },
+   "right": {
+    "label": "Exhausted",
+    "examples": [
+     "I'm exhausted after the marathon.",
+     "She was exhausted by noon."
+    ],
+    "note": "Completely drained"
+   },
+   "tip": [
+    "tired -> needs sleep",
+    "exhausted -> totally drained"
+   ]
+  },
+  {
+   "title": "Come down with",
+   "meaning": "to catch an illness",
+   "synonym": "catch",
+   "examples": [
+    "I came down with the flu.",
+    "She came down with a cold."
+   ],
+   "tip": [
+    "Come down with + illness"
+   ]
+  },
+  {
+   "title": "Lay off",
+   "meaning": "to stop eating or doing something harmful",
+   "synonym": "cut out",
+   "examples": [
+    "You should lay off the sweets.",
+    "Lay off the coffee after 4 p.m."
+   ],
+   "tip": [
+    "Lay off + harmful habit"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Sore / Painful / Aching",
+   "intro": "Describing pain",
+   "columns": [
+    {
+     "label": "Sore",
+     "examples": [
+      "My legs are sore after running.",
+      "My throat is sore."
+     ],
+     "note": "Tender when touched"
+    },
+    {
+     "label": "Painful",
+     "examples": [
+      "The cut is painful.",
+      "It was painful to walk."
+     ],
+     "note": "Sharp, strong pain"
+    },
+    {
+     "label": "Aching",
+     "examples": [
+      "I have an aching back.",
+      "My arms ache after lifting."
+     ],
+     "note": "Dull pain that lasts"
+    }
+   ],
+   "tip": [
+    "sore -> tender",
+    "aching -> dull and long"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I came down of the flu.",
+    "b) I came down with the flu."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Music and songs",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "PERFORMANCE",
+     "bullets": [
+      "Use *perform* for music on stage.",
+      "Use *gig* for a small concert."
+     ],
+     "examples": [
+      "The band will *perform* tonight.",
+      "We went to a *gig* last week."
+     ]
+    },
+    {
+     "heading": "TALENT",
+     "bullets": [
+      "A natural ability.",
+      "Use *talented* for a person."
+     ],
+     "examples": [
+      "She is a *talented* singer.",
+      "He has a *talent* for drums."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "MUSIC WORDS",
+   "items": [
+    {
+     "word": "Melody",
+     "meaning": "a tune you can remember",
+     "example": "The song has a catchy *melody*."
+    },
+    {
+     "word": "Rhythm",
+     "meaning": "the beat in music",
+     "example": "The *rhythm* makes me dance."
+    },
+    {
+     "word": "Lyrics",
+     "meaning": "the words of a song",
+     "example": "The *lyrics* are very moving."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Describing songs",
+   "tag": "SAY",
+   "rows": [
+    [
+     "nice song",
+     "catchy tune"
+    ],
+    [
+     "loud music",
+     "deafening"
+    ],
+    [
+     "sad song",
+     "melancholic"
+    ],
+    [
+     "happy song",
+     "upbeat"
+    ],
+    [
+     "slow song",
+     "soothing"
+    ],
+    [
+     "old songs",
+     "classics"
+    ],
+    [
+     "good singer",
+     "talented vocalist"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "HUM",
+     "bullets": [
+      "Sing softly with closed lips.",
+      "Used for a tune."
+     ],
+     "example": "I *hum* songs while cooking."
+    },
+    {
+     "heading": "STRUM",
+     "bullets": [
+      "Play a guitar with your fingers.",
+      "Used for string instruments."
+     ],
+     "example": "She *strums* the guitar slowly."
+    },
+    {
+     "heading": "COMPOSE",
+     "bullets": [
+      "Write music or a song.",
+      "Use with a piece of music."
+     ],
+     "example": "He *composed* the film score."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "gig",
+     "concert"
+    ],
+    [
+     "tune",
+     "melody"
+    ],
+    [
+     "band",
+     "ensemble"
+    ],
+    [
+     "sing along",
+     "join in"
+    ],
+    [
+     "big show",
+     "spectacle"
+    ],
+    [
+     "hit song",
+     "chart-topping song"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word fits? She is a ___ singer.",
+   "options": [
+    "a) talented",
+    "b) talent"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

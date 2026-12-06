@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Weather",
+ "slides": [
+  {
+   "hindi": "Aaj bahut garmi hai",
+   "english": "It's very hot today."
+  },
+  {
+   "hindi": "Lagta hai ab barish hogi",
+   "english": "I think it's going to pour soon."
+  },
+  {
+   "hindi": "Thand bahut badh gayi hai",
+   "english": "It's gotten really cold."
+  },
+  {
+   "hindi": "Chhata lekar jao",
+   "english": "Take an umbrella with you."
+  },
+  {
+   "hindi": "Aaj raat paala padega",
+   "english": "There will be frost tonight."
+  }
+ ],
+ "question": {
+  "hindi": "Kal mausam achha rahega",
+  "prompt": "How do you say this in English?"
+ }
+}

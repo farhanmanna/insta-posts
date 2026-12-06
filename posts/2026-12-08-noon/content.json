@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Morning routine",
+ "slides": [
+  {
+   "hindi": "Mujhe subah jaldi uthna hota hai",
+   "english": "I have to get up early in the morning."
+  },
+  {
+   "hindi": "Main pehle chai peeta hoon",
+   "english": "I have a cup of tea first thing."
+  },
+  {
+   "hindi": "Mera nahane ka time ho gaya",
+   "english": "It's time for my bath."
+  },
+  {
+   "hindi": "Jaldi nashta kar lo, bus aa rahi hai",
+   "english": "Have your breakfast quickly, the bus is coming."
+  },
+  {
+   "hindi": "Main roz 10 minute exercise karta hoon",
+   "english": "I do ten minutes of exercise every day."
+  }
+ ],
+ "question": {
+  "hindi": "Aaj mujhe der ho gayi",
+  "prompt": "How do you say this in English?"
+ }
+}

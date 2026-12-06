@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Family dinner",
+ "slides": [
+  {
+   "hindi": "Sab log dinner par aao",
+   "english": "Everyone, come for dinner."
+  },
+  {
+   "hindi": "Dadi ka khana bahut achha hai",
+   "english": "Grandma's cooking is wonderful."
+  },
+  {
+   "hindi": "Mummy, mujhe aur roti do",
+   "english": "Mom, please give me another roti."
+  },
+  {
+   "hindi": "Papa, aaj shaam ko bahar chalenge?",
+   "english": "Dad, shall we go out this evening?"
+  },
+  {
+   "hindi": "Ghar mein sab saath khaate hain",
+   "english": "Everyone at home eats together."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe thodi aur chai chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

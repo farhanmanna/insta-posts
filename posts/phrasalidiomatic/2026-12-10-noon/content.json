@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Study and exams",
+ "pages": [
+  {
+   "title": "Cram for",
+   "meaning": "to study hard in a short time before an exam",
+   "synonym": "study last-minute",
+   "examples": [
+    "I crammed for the test last night.",
+    "Don't cram, plan your revision."
+   ],
+   "tip": [
+    "Cram for + exam"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "steps",
+   "title": "Like vs Love",
+   "intro": "Both show liking, but the strength differs.",
+   "left": {
+    "label": "Like",
+    "examples": [
+     "I like pizza.",
+     "I like this book."
+    ],
+    "note": "Mild liking"
+   },
+   "right": {
+    "label": "Love",
+    "examples": [
+     "I love my family.",
+     "I love this song."
+    ],
+    "note": "Strong feeling"
+   },
+   "tip": [
+    "like -> mild",
+    "love -> strong"
+   ]
+  },
+  {
+   "title": "Brush up on",
+   "meaning": "to review and improve a skill or subject",
+   "synonym": "refresh",
+   "examples": [
+    "I need to brush up on my grammar.",
+    "Brush up on maths before the test."
+   ],
+   "tip": [
+    "Brush up on + subject"
+   ]
+  },
+  {
+   "title": "Pass up",
+   "meaning": "to refuse or miss a good chance",
+   "synonym": "miss out on",
+   "examples": [
+    "Don't pass up this chance.",
+    "She passed up the job offer."
+   ],
+   "tip": [
+    "Pass up -> skip a good chance"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Take / Pass / Fail",
+   "intro": "Verbs with exams",
+   "columns": [
+    {
+     "label": "Take",
+     "examples": [
+      "Take the test on Monday.",
+      "I take my exams in May."
+     ],
+     "note": "Do the exam"
+    },
+    {
+     "label": "Pass",
+     "examples": [
+      "I passed my driving test.",
+      "She passed with high marks."
+     ],
+     "note": "Get a good result"
+    },
+    {
+     "label": "Fail",
+     "examples": [
+      "He failed the maths paper.",
+      "I failed the first attempt."
+     ],
+     "note": "Not good enough"
+    }
+   ],
+   "tip": [
+    "take an exam",
+    "pass or fail it"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I need to brush up my grammar.",
+    "b) I need to brush up on my grammar."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

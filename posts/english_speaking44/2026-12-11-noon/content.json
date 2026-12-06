@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "College life",
+ "slides": [
+  {
+   "hindi": "Exam kal se shuru ho rahe hain",
+   "english": "The exams start from tomorrow."
+  },
+  {
+   "hindi": "Main library mein padh raha hoon",
+   "english": "I'm studying in the library."
+  },
+  {
+   "hindi": "Professor ne assignment di hai",
+   "english": "The professor has given us an assignment."
+  },
+  {
+   "hindi": "Mera result aa gaya",
+   "english": "My result is out."
+  },
+  {
+   "hindi": "Canteen mein chai peene chalein?",
+   "english": "Shall we have tea in the canteen?"
+  }
+ ],
+ "question": {
+  "hindi": "Main is subject mein kamzor hoon",
+  "prompt": "How do you say this in English?"
+ }
+}

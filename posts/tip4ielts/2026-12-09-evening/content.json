@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Emotions and feelings",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "POSITIVE FEELINGS",
+     "bullets": [
+      "Use *delighted* for strong happiness.",
+      "Avoid *happy* in Writing Task 2."
+     ],
+     "examples": [
+      "I was *delighted* with the results.",
+      "She felt *content* after the meal."
+     ]
+    },
+    {
+     "heading": "NEGATIVE FEELINGS",
+     "bullets": [
+      "Use *anxious* for worry about the future.",
+      "Use *frustrated* when plans fail."
+     ],
+     "examples": [
+      "Students feel *anxious* before exams.",
+      "He was *frustrated* by the delays."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'happy'",
+   "tag": "SAY",
+   "rows": [
+    [
+     "very happy",
+     "delighted"
+    ],
+    [
+     "fairly happy",
+     "content"
+    ],
+    [
+     "very excited",
+     "thrilled"
+    ],
+    [
+     "quite pleased",
+     "satisfied"
+    ],
+    [
+     "very sad",
+     "heartbroken"
+    ],
+    [
+     "a bit worried",
+     "uneasy"
+    ],
+    [
+     "very angry",
+     "furious"
+    ],
+    [
+     "very tired",
+     "drained"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "EMOTION VERBS",
+   "items": [
+    {
+     "word": "Overwhelm",
+     "meaning": "to affect someone very strongly",
+     "example": "The news *overwhelmed* her."
+    },
+    {
+     "word": "Unnerve",
+     "meaning": "to make someone feel nervous",
+     "example": "Loud noises *unnerve* the dog."
+    },
+    {
+     "word": "Reassure",
+     "meaning": "to make someone feel less worried",
+     "example": "The doctor *reassured* the patient."
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "RELIEVED",
+     "bullets": [
+      "A feeling after stress ends.",
+      "Often followed by *that*."
+     ],
+     "example": "I was *relieved* that the exam was over."
+    },
+    {
+     "heading": "PROUD",
+     "bullets": [
+      "Pleased with an achievement.",
+      "Often followed by *of*."
+     ],
+     "example": "Parents are *proud of* their children."
+    },
+    {
+     "heading": "NERVOUS",
+     "bullets": [
+      "Worried before an event.",
+      "Often followed by *about*."
+     ],
+     "example": "She was *nervous about* the speech."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "scared",
+     "apprehensive"
+    ],
+    [
+     "mad",
+     "furious"
+    ],
+    [
+     "fed up",
+     "exasperated"
+    ],
+    [
+     "worried",
+     "concerned"
+    ],
+    [
+     "cheerful",
+     "jubilant"
+    ],
+    [
+     "bored",
+     "indifferent"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence gets a higher band?",
+   "options": [
+    "a) I was really happy with the result.",
+    "b) I was delighted with the result."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

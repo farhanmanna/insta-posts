@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Weather and seasons",
+ "pages": [
+  {
+   "title": "Clear up",
+   "meaning": "to become clear or sunny after rain",
+   "synonym": "clear",
+   "examples": [
+    "The sky should clear up by noon.",
+    "The weather cleared up after lunch."
+   ],
+   "tip": [
+    "Clear up -> become sunny"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "steps",
+   "title": "Chilly vs Freezing",
+   "intro": "Both mean cold, but not equally.",
+   "left": {
+    "label": "Chilly",
+    "examples": [
+     "It's a bit chilly tonight.",
+     "Bring a jacket, it's chilly."
+    ],
+    "note": "A little cold"
+   },
+   "right": {
+    "label": "Freezing",
+    "examples": [
+     "It's freezing outside!",
+     "My hands are freezing."
+    ],
+    "note": "Extremely cold"
+   },
+   "tip": [
+    "chilly -> a bit cold",
+    "freezing -> very cold"
+   ]
+  },
+  {
+   "title": "Blow over",
+   "meaning": "to pass without serious harm",
+   "synonym": "pass",
+   "examples": [
+    "The storm will blow over soon.",
+    "Let the argument blow over."
+   ],
+   "tip": [
+    "Blow over -> pass without harm"
+   ]
+  },
+  {
+   "title": "Let up",
+   "meaning": "to become less strong (rain or wind)",
+   "synonym": "ease off",
+   "examples": [
+    "The rain finally let up.",
+    "Hopefully the wind will let up."
+   ],
+   "tip": [
+    "Let up -> become weaker"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Drizzle / Shower / Downpour",
+   "intro": "Types of rain",
+   "columns": [
+    {
+     "label": "Drizzle",
+     "examples": [
+      "It's just drizzling now.",
+      "A light drizzle all morning."
+     ],
+     "note": "Very light rain"
+    },
+    {
+     "label": "Shower",
+     "examples": [
+      "A quick shower this evening.",
+      "We got caught in a shower."
+     ],
+     "note": "Short rain"
+    },
+    {
+     "label": "Downpour",
+     "examples": [
+      "A heavy downpour flooded the road.",
+      "The downpour lasted an hour."
+     ],
+     "note": "Heavy rain"
+    }
+   ],
+   "tip": [
+    "drizzle -> light",
+    "downpour -> heavy"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which sentence is correct?",
+   "options": [
+    "a) The sky will clear up soon.",
+    "b) The sky will clear soon up."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

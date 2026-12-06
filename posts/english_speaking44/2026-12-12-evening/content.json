@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Salon visit",
+ "slides": [
+  {
+   "hindi": "Mujhe haircut karwana hai",
+   "english": "I want to get a haircut."
+  },
+  {
+   "hindi": "Thoda chhota kar dijiye",
+   "english": "Please cut it a little shorter."
+  },
+  {
+   "hindi": "Kya aap mere baal color kar sakte ho?",
+   "english": "Can you dye my hair?"
+  },
+  {
+   "hindi": "Ye style mujhe pasand hai",
+   "english": "I like this style."
+  },
+  {
+   "hindi": "Kal ke liye appointment le lo",
+   "english": "Please book an appointment for tomorrow."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe bas trim karwana hai",
+  "prompt": "How do you say this in English?"
+ }
+}

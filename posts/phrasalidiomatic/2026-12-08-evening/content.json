@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Money and shopping",
+ "pages": [
+  {
+   "title": "Pay off",
+   "meaning": "to repay a loan completely",
+   "synonym": "clear a debt",
+   "examples": [
+    "I finally paid off my car loan.",
+    "All that hard work paid off."
+   ],
+   "tip": [
+    "Pay off a loan -> repay it fully"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "steps",
+   "title": "Cheap vs Economical",
+   "intro": "Both mean low cost, but not the same.",
+   "left": {
+    "label": "Cheap",
+    "examples": [
+     "This shirt is cheap.",
+     "Cheap shoes wear out fast."
+    ],
+    "note": "Low price, maybe poor quality"
+   },
+   "right": {
+    "label": "Economical",
+    "examples": [
+     "This car is economical.",
+     "Economical cars save fuel."
+    ],
+    "note": "Saves money over time"
+   },
+   "tip": [
+    "cheap -> low price",
+    "economical -> saves money"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Pay in / Pay by / Pay for",
+   "intro": "Prepositions after pay",
+   "columns": [
+    {
+     "label": "Pay in",
+     "examples": [
+      "Pay in cash.",
+      "Pay in dollars."
+     ],
+     "note": "The currency or form of money"
+    },
+    {
+     "label": "Pay by",
+     "examples": [
+      "Pay by card.",
+      "Pay by bank transfer."
+     ],
+     "note": "The method of payment"
+    },
+    {
+     "label": "Pay for",
+     "examples": [
+      "I'll pay for lunch.",
+      "Pay for the tickets."
+     ],
+     "note": "The thing you buy"
+    }
+   ],
+   "tip": [
+    "pay in cash, pay by card",
+    "pay for the item"
+   ]
+  },
+  {
+   "title": "Break the bank",
+   "meaning": "to cost much more than you can afford",
+   "synonym": "cost a fortune",
+   "examples": [
+    "Dinner won't break the bank.",
+    "A new phone shouldn't break the bank."
+   ],
+   "tip": [
+    "Idiom: too expensive"
+   ]
+  },
+  {
+   "title": "Shop around",
+   "meaning": "to compare prices in different shops",
+   "synonym": "compare prices",
+   "examples": [
+    "Shop around before buying a TV.",
+    "I always shop around for deals."
+   ],
+   "tip": [
+    "Shop around -> compare first"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) This deal will save me a lot of money.",
+    "b) This deal will saves me a lot of money."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

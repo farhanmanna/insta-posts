@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Grammar traps",
+ "pages": [
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "IN ORDER TO",
+     "bullets": [
+      "Shows purpose.",
+      "Followed by a base verb."
+     ],
+     "example": "Save money *in order to* buy a car."
+    },
+    {
+     "heading": "SO AS TO",
+     "bullets": [
+      "Same purpose, more formal.",
+      "Followed by a base verb."
+     ],
+     "example": "Work hard *so as to* succeed."
+    },
+    {
+     "heading": "TO",
+     "bullets": [
+      "Shows purpose in a short form.",
+      "Good for simple sentences."
+     ],
+     "example": "Study hard *to* pass the exam."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "COMPARED TO",
+     "bullets": [
+      "Compares different things.",
+      "Common with life, cars or prices."
+     ],
+     "examples": [
+      "*Compared to* cars, bikes are cheaper.",
+      "Life was harder *compared to* today."
+     ]
+    },
+    {
+     "heading": "NEITHER... NOR",
+     "bullets": [
+      "Two negative options together.",
+      "The verb agrees with the second noun."
+     ],
+     "examples": [
+      "*Neither* the teacher *nor* the students agreed.",
+      "*Neither* tea *nor* coffee is ready."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Grammar slips to avoid",
+   "tag": "GRAMMAR",
+   "rows": [
+    [
+     "He don't know",
+     "He doesn't know"
+    ],
+    [
+     "more better",
+     "better"
+    ],
+    [
+     "discuss about",
+     "discuss"
+    ],
+    [
+     "in the nowadays",
+     "nowadays"
+    ],
+    [
+     "explain me",
+     "explain to me"
+    ],
+    [
+     "people is",
+     "people are"
+    ],
+    [
+     "very unique",
+     "unique"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "ABILITY / CAPACITY / CAPABILITY",
+   "items": [
+    {
+     "word": "Ability",
+     "meaning": "skill to do something",
+     "example": "She has the *ability* to learn fast."
+    },
+    {
+     "word": "Capacity",
+     "meaning": "the maximum it can hold",
+     "example": "The stadium's *capacity* is 50,000."
+    },
+    {
+     "word": "Capability",
+     "meaning": "power to do a task well",
+     "example": "The team has the *capability* to win."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SPOKEN",
+   "right": "WRITTEN",
+   "rows": [
+    [
+     "get rid of",
+     "eliminate"
+    ],
+    [
+     "also",
+     "additionally"
+    ],
+    [
+     "show",
+     "indicate"
+    ],
+    [
+     "a bit",
+     "slightly"
+    ],
+    [
+     "lots of",
+     "numerous"
+    ],
+    [
+     "think",
+     "believe"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence is correct?",
+   "options": [
+    "a) He don't know the answer.",
+    "b) He doesn't know the answer."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

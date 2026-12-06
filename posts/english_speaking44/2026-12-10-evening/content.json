@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Money",
+ "slides": [
+  {
+   "hindi": "Meri salary kal milegi",
+   "english": "I'll get my salary tomorrow."
+  },
+  {
+   "hindi": "Yeh bahut mehenga hai",
+   "english": "This is very expensive."
+  },
+  {
+   "hindi": "Main paise bachana chahta hoon",
+   "english": "I want to save money."
+  },
+  {
+   "hindi": "Kya aap mujhe paise udhaar de sakte ho?",
+   "english": "Can you lend me some money?"
+  },
+  {
+   "hindi": "Mera budget khatam ho gaya",
+   "english": "I've run out of my budget."
+  }
+ ],
+ "question": {
+  "hindi": "Main ye paise wapas karunga",
+  "prompt": "How do you say this in English?"
+ }
+}

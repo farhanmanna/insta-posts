@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Feelings and moods",
+ "pages": [
+  {
+   "title": "Lift someone's spirits",
+   "meaning": "to make someone feel happier",
+   "synonym": "cheer up",
+   "examples": [
+    "A walk lifted my spirits.",
+    "Her card lifted my spirits."
+   ],
+   "tip": [
+    "Lift spirits -> make happy"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Jealous vs Envious",
+   "intro": "Both show a wish about someone else.",
+   "left": {
+    "label": "Jealous",
+    "examples": [
+     "She's jealous of my best friend.",
+     "Don't be jealous of him."
+    ],
+    "note": "Afraid of losing what you have"
+   },
+   "right": {
+    "label": "Envious",
+    "examples": [
+     "I'm envious of your holiday.",
+     "He felt envious of her talent."
+    ],
+    "note": "Wishing you had what they have"
+   },
+   "tip": [
+    "jealous -> fear of losing it",
+    "envious -> wish you had it"
+   ]
+  },
+  {
+   "title": "Freak out",
+   "meaning": "to become very upset or panicked",
+   "synonym": "panic",
+   "examples": [
+    "Don't freak out, it's fine.",
+    "I freaked out when I lost my phone."
+   ],
+   "tip": [
+    "Informal: very scared or stressed"
+   ]
+  },
+  {
+   "title": "Blow off steam",
+   "meaning": "to release anger or stress through an activity",
+   "synonym": "let off steam",
+   "examples": [
+    "I go running to blow off steam.",
+    "He played football to blow off steam."
+   ],
+   "tip": [
+    "Blow off steam -> relax after stress"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Disappointed / Upset / Hurt",
+   "intro": "Three ways to feel bad",
+   "columns": [
+    {
+     "label": "Disappointed",
+     "examples": [
+      "I'm disappointed with the result.",
+      "I was disappointed to miss the trip."
+     ],
+     "note": "Didn't get what you hoped"
+    },
+    {
+     "label": "Upset",
+     "examples": [
+      "She was upset about the news.",
+      "Don't get upset over small things."
+     ],
+     "note": "Unhappy, often emotional"
+    },
+    {
+     "label": "Hurt",
+     "examples": [
+      "He felt hurt by her comment.",
+      "I'm hurt you forgot my birthday."
+     ],
+     "note": "Someone's words hurt you"
+    }
+   ],
+   "tip": [
+    "disappointed -> hopes not met",
+    "hurt -> someone hurt your feelings"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which sentence is correct?",
+   "options": [
+    "a) I'm envious for your holiday.",
+    "b) I'm envious of your holiday."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

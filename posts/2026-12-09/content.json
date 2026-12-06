@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Festivals",
+ "slides": [
+  {
+   "hindi": "Merry Christmas! Aapka din achha ho",
+   "english": "Merry Christmas! Have a great day."
+  },
+  {
+   "hindi": "Mujhe sweets bahut pasand hain",
+   "english": "I really like sweets."
+  },
+  {
+   "hindi": "Hum sab ek saath party karenge",
+   "english": "We'll all have a party together."
+  },
+  {
+   "hindi": "Kya aapne gift le liya?",
+   "english": "Have you bought the gift?"
+  },
+  {
+   "hindi": "Humne ghar ko roshni se sajaya hai",
+   "english": "We decorated the house with lights."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe kya gift dena chahiye?",
+  "prompt": "How do you say this in English?"
+ }
+}

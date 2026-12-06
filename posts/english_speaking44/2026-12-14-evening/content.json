@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Parking and traffic",
+ "slides": [
+  {
+   "hindi": "Yahan parking kahan hai?",
+   "english": "Where can I park?"
+  },
+  {
+   "hindi": "Yahan gaadi park nahi kar sakte",
+   "english": "You can't park the car here."
+  },
+  {
+   "hindi": "Traffic bahut jaam hai",
+   "english": "There's terrible traffic."
+  },
+  {
+   "hindi": "Meri gaadi ka tyre punctured ho gaya",
+   "english": "My car's tyre got punctured."
+  },
+  {
+   "hindi": "Aaj mujhe traffic fine mila",
+   "english": "I got a traffic fine today."
+  }
+ ],
+ "question": {
+  "hindi": "Parking ka paisa kitna hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

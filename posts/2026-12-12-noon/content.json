@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Kids and school",
+ "slides": [
+  {
+   "hindi": "Beta, homework khatam karo",
+   "english": "Finish your homework, son."
+  },
+  {
+   "hindi": "School ki bus nikal gayi",
+   "english": "The school bus has already left."
+  },
+  {
+   "hindi": "Teacher ne aaj chhutti di",
+   "english": "The teacher gave us a day off today."
+  },
+  {
+   "hindi": "Apna school bag pack kar lo",
+   "english": "Pack your school bag."
+  },
+  {
+   "hindi": "Exam mein kitne marks aaye?",
+   "english": "How many marks did you get in the exam?"
+  }
+ ],
+ "question": {
+  "hindi": "Beta, jaldi so jao",
+  "prompt": "How do you say this in English?"
+ }
+}

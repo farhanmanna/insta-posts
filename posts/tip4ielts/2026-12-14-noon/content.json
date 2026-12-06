@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Infrastructure",
+ "pages": [
+  {
+   "type": "boxes",
+   "title": "INFRASTRUCTURE",
+   "items": [
+    {
+     "word": "Infrastructure",
+     "meaning": "roads, bridges and buildings a country needs",
+     "example": "Good *infrastructure* attracts business."
+    },
+    {
+     "word": "Sewage",
+     "meaning": "waste water from homes",
+     "example": "The city upgraded its *sewage* system."
+    },
+    {
+     "word": "Shortage",
+     "meaning": "when there is not enough of something",
+     "example": "There is a *shortage* of housing."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "FUNDING",
+     "bullets": [
+      "Money given for a project.",
+      "Often from government budgets."
+     ],
+     "examples": [
+      "The bridge needed extra *funding*.",
+      "The council *allocated* funds for repairs."
+     ]
+    },
+    {
+     "heading": "DELAYS",
+     "bullets": [
+      "Work that takes longer than planned.",
+      "Use *overrun* for extra cost."
+     ],
+     "examples": [
+      "The project faced long *delays*.",
+      "The cost *overran* the budget."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Construction verbs",
+   "tag": "VERBS",
+   "rows": [
+    [
+     "build a road",
+     "construct a road"
+    ],
+    [
+     "fix a road",
+     "repair a road"
+    ],
+    [
+     "make bigger",
+     "expand"
+    ],
+    [
+     "make better",
+     "upgrade"
+    ],
+    [
+     "knock down",
+     "demolish"
+    ],
+    [
+     "join up",
+     "connect"
+    ],
+    [
+     "look after",
+     "maintain"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "CONGESTION",
+     "bullets": [
+      "Traffic that moves very slowly.",
+      "Common in big cities."
+     ],
+     "example": "*Congestion* costs the city millions."
+    },
+    {
+     "heading": "ACCESSIBLE",
+     "bullets": [
+      "Easy to reach or use.",
+      "Important for disabled users."
+     ],
+     "example": "The new station is *accessible*."
+    },
+    {
+     "heading": "SUSTAINABLE",
+     "bullets": [
+      "Can continue without harm.",
+      "Common in environmental essays."
+     ],
+     "example": "We need *sustainable* transport."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "EVERYDAY",
+   "right": "IELTS",
+   "rows": [
+    [
+     "broken",
+     "defective"
+    ],
+    [
+     "big",
+     "substantial"
+    ],
+    [
+     "cheap",
+     "inexpensive"
+    ],
+    [
+     "go on",
+     "continue"
+    ],
+    [
+     "plan",
+     "strategy"
+    ],
+    [
+     "spend",
+     "allocate"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word means 'traffic that moves very slowly'?",
+   "options": [
+    "a) congestion",
+    "b) construction"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

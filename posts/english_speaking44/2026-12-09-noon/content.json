@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Phone calls",
+ "slides": [
+  {
+   "hindi": "Hello, main Rahul bol raha hoon",
+   "english": "Hello, this is Rahul speaking."
+  },
+  {
+   "hindi": "Kya aap thoda zor se bol sakte ho?",
+   "english": "Could you speak a little louder?"
+  },
+  {
+   "hindi": "Network theek nahi hai",
+   "english": "The network isn't good."
+  },
+  {
+   "hindi": "Main aapko baad mein call karta hoon",
+   "english": "I'll call you back later."
+  },
+  {
+   "hindi": "Call beech mein cut ho gaya",
+   "english": "The call dropped in the middle."
+  }
+ ],
+ "question": {
+  "hindi": "Kya aap mujhe sun pa rahe ho?",
+  "prompt": "How do you say this in English?"
+ }
+}

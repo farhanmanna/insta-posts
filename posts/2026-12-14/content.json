@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Saying sorry",
+ "slides": [
+  {
+   "hindi": "Kripya mujhe maaf kar dijiye",
+   "english": "I hope you can forgive me."
+  },
+  {
+   "hindi": "Galti meri thi",
+   "english": "It was my mistake."
+  },
+  {
+   "hindi": "Mujhe bahut afsos hai",
+   "english": "I'm really sorry about that."
+  },
+  {
+   "hindi": "Yeh dobara nahi hoga",
+   "english": "This will never happen again."
+  },
+  {
+   "hindi": "Main ise theek kar dunga",
+   "english": "I'll fix this."
+  }
+ ],
+ "question": {
+  "hindi": "Sorry, mujhe der ho gayi",
+  "prompt": "How do you say this in English?"
+ }
+}

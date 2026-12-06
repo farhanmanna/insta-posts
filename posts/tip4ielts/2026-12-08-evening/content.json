@@ -1,0 +1,171 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Collocations for Writing",
+ "pages": [
+  {
+   "type": "list",
+   "title": "COMMON COLLOCATIONS",
+   "tag": "IELTS",
+   "rows": [
+    [
+     "make progress",
+     "advance"
+    ],
+    [
+     "reach a decision",
+     "conclude"
+    ],
+    [
+     "pose a threat",
+     "endanger"
+    ],
+    [
+     "play a role",
+     "contribute"
+    ],
+    [
+     "meet a deadline",
+     "finish on time"
+    ],
+    [
+     "raise awareness",
+     "educate people"
+    ],
+    [
+     "pay attention",
+     "focus"
+    ],
+    [
+     "achieve a goal",
+     "accomplish"
+    ]
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "RAISE AWARENESS",
+     "bullets": [
+      "Use *raise* with awareness, concern or money.",
+      "Do not use *make* here."
+     ],
+     "examples": [
+      "Campaigns *raise awareness* about recycling.",
+      "The event *raised* money for charity."
+     ]
+    },
+    {
+     "heading": "POSE A THREAT",
+     "bullets": [
+      "Use *pose* with a threat or problem.",
+      "Common in academic writing."
+     ],
+     "examples": [
+      "Climate change *poses a serious threat*.",
+      "This question *poses* a difficult problem."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "WEAK",
+   "right": "STRONG",
+   "rows": [
+    [
+     "big effect",
+     "significant impact"
+    ],
+    [
+     "make a change",
+     "bring about change"
+    ],
+    [
+     "help a lot",
+     "contribute significantly"
+    ],
+    [
+     "get worse",
+     "deteriorate"
+    ],
+    [
+     "get better",
+     "improve"
+    ],
+    [
+     "take place",
+     "occur"
+    ],
+    [
+     "come up",
+     "arise"
+    ],
+    [
+     "hard to see",
+     "invisible"
+    ]
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "HEAVY / STRONG / DEEP",
+   "items": [
+    {
+     "word": "Heavy",
+     "meaning": "large in weight or amount",
+     "example": "There was *heavy* rain all night."
+    },
+    {
+     "word": "Strong",
+     "meaning": "powerful or intense",
+     "example": "She has a *strong* opinion."
+    },
+    {
+     "word": "Deep",
+     "meaning": "far down or intense",
+     "example": "He felt *deep* sadness."
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "ARGUE THAT",
+     "bullets": [
+      "Use to state your position.",
+      "Followed by a full clause."
+     ],
+     "example": "Some *argue that* homework helps learning."
+    },
+    {
+     "heading": "CLAIM THAT",
+     "bullets": [
+      "Shows a belief not yet proven.",
+      "Common in Task 2."
+     ],
+     "example": "Many *claim that* cars cause pollution."
+    },
+    {
+     "heading": "SUGGEST THAT",
+     "bullets": [
+      "Softer than prove.",
+      "Good for cautious opinions."
+     ],
+     "example": "Research *suggests that* sleep improves memory."
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which verb fits best? Smoking can ___ serious harm to your lungs.",
+   "options": [
+    "a) make",
+    "b) do"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

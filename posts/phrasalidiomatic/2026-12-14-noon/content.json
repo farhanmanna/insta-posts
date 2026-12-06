@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Sleep and daily routine",
+ "pages": [
+  {
+   "title": "Doze off",
+   "meaning": "to fall asleep briefly without meaning to",
+   "synonym": "nod off",
+   "examples": [
+    "I dozed off during the film.",
+    "Don't doze off while driving."
+   ],
+   "tip": [
+    "Doze off -> sleep a little"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Sleepy vs Asleep",
+   "intro": "Both describe sleep.",
+   "left": {
+    "label": "Sleepy",
+    "examples": [
+     "I'm sleepy after lunch.",
+     "Sleepy kids at bedtime."
+    ],
+    "note": "Tired, wanting to sleep"
+   },
+   "right": {
+    "label": "Asleep",
+    "examples": [
+     "The baby is asleep.",
+     "I fell asleep on the couch."
+    ],
+    "note": "Already sleeping"
+   },
+   "tip": [
+    "sleepy -> want to sleep",
+    "asleep -> already sleeping"
+   ]
+  },
+  {
+   "title": "Have a lie-in",
+   "meaning": "to stay in bed later than usual",
+   "synonym": "sleep in",
+   "examples": [
+    "I'm having a lie-in on Sunday.",
+    "We had a lie-in after the party."
+   ],
+   "tip": [
+    "Have a lie-in -> sleep late, British"
+   ]
+  },
+  {
+   "title": "Snap out of",
+   "meaning": "to stop feeling a bad mood suddenly",
+   "synonym": "recover",
+   "examples": [
+    "Snap out of it, you're fine!",
+    "I couldn't snap out of my bad mood."
+   ],
+   "tip": [
+    "Snap out of + mood"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "At night / In the morning / Before bed",
+   "intro": "Times of day",
+   "columns": [
+    {
+     "label": "At night",
+     "examples": [
+      "I read at night.",
+      "The shop closes at night."
+     ],
+     "note": "During the dark hours"
+    },
+    {
+     "label": "In the morning",
+     "examples": [
+      "I wake up in the morning.",
+      "Breakfast is in the morning."
+     ],
+     "note": "Early part of the day"
+    },
+    {
+     "label": "Before bed",
+     "examples": [
+      "I brush my teeth before bed.",
+      "Drink water before bed."
+     ],
+     "note": "Just before sleeping"
+    }
+   ],
+   "tip": [
+    "at night",
+    "in the morning",
+    "before bed"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which sentence is correct?",
+   "options": [
+    "a) I fell asleep in the couch.",
+    "b) I fell asleep on the couch."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

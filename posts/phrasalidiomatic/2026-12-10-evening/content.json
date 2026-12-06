@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Daily life",
+ "pages": [
+  {
+   "title": "Hang up",
+   "meaning": "to end a phone call",
+   "synonym": "end the call",
+   "examples": [
+    "Please don't hang up yet.",
+    "She hung up on me."
+   ],
+   "tip": [
+    "Hang up -> end a call"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Lose vs Loss",
+   "intro": "Spelling and meaning are different.",
+   "left": {
+    "label": "Lose",
+    "examples": [
+     "Don't lose your keys.",
+     "I always lose track of time."
+    ],
+    "note": "Verb: misplace or fail"
+   },
+   "right": {
+    "label": "Loss",
+    "examples": [
+     "It was a big loss.",
+     "The loss hurt the team."
+    ],
+    "note": "Noun: something gone"
+   },
+   "tip": [
+    "lose -> verb",
+    "loss -> noun"
+   ]
+  },
+  {
+   "title": "Wind up",
+   "meaning": "to end up in a place or situation",
+   "synonym": "end up",
+   "examples": [
+    "We wound up at a café.",
+    "I wound up paying twice."
+   ],
+   "tip": [
+    "Wind up + place or state"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Ask about / Ask for / Ask out",
+   "intro": "Three meanings of ask",
+   "columns": [
+    {
+     "label": "Ask about",
+     "examples": [
+      "Ask about the bus times.",
+      "Ask about the fees."
+     ],
+     "note": "Get information"
+    },
+    {
+     "label": "Ask for",
+     "examples": [
+      "Ask for the bill.",
+      "Ask for a glass of water."
+     ],
+     "note": "Request something"
+    },
+    {
+     "label": "Ask out",
+     "examples": [
+      "He asked her out.",
+      "Ask me out for coffee."
+     ],
+     "note": "Invite on a date"
+    }
+   ],
+   "tip": [
+    "about = information",
+    "for = request",
+    "out = date"
+   ]
+  },
+  {
+   "title": "Clean up",
+   "meaning": "to tidy and clean a place",
+   "synonym": "tidy up",
+   "examples": [
+    "Please clean up your room.",
+    "We cleaned up after the party."
+   ],
+   "tip": [
+    "Clean up -> make tidy"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I hung up the phone on him.",
+    "b) I hung up on him."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

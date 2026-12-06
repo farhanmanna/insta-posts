@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Office",
+ "slides": [
+  {
+   "hindi": "Meeting aadhe ghante mein shuru hogi",
+   "english": "The meeting will start in half an hour."
+  },
+  {
+   "hindi": "Main report kal tak khatam kar dungi",
+   "english": "I'll finish the report by tomorrow."
+  },
+  {
+   "hindi": "Boss ne mujhe bulaya hai",
+   "english": "The boss has called me."
+  },
+  {
+   "hindi": "Kya aap ye file check kar sakte ho?",
+   "english": "Can you check this file?"
+  },
+  {
+   "hindi": "Aaj office mein bahut kaam hai",
+   "english": "There's a lot of work at the office today."
+  }
+ ],
+ "question": {
+  "hindi": "Main late nahi aaunga",
+  "prompt": "How do you say this in English?"
+ }
+}

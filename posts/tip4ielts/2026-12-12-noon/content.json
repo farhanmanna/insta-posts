@@ -1,0 +1,159 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Film and cinema",
+ "pages": [
+  {
+   "type": "boxes",
+   "title": "FILM WORDS",
+   "items": [
+    {
+     "word": "Plot",
+     "meaning": "the main story of a film",
+     "example": "The *plot* was hard to follow."
+    },
+    {
+     "word": "Sequel",
+     "meaning": "a film that continues a story",
+     "example": "A *sequel* was released last year."
+    },
+    {
+     "word": "Blockbuster",
+     "meaning": "a very successful film",
+     "example": "It became a *blockbuster* hit."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "TALKING ABOUT FILMS",
+     "bullets": [
+      "Use *gripping* for exciting stories.",
+      "Use *dull* for boring ones."
+     ],
+     "examples": [
+      "The thriller was *gripping* from start to end.",
+      "The sequel felt *dull* and slow."
+     ]
+    },
+    {
+     "heading": "CRITICS",
+     "bullets": [
+      "Critics review films in public.",
+      "Use *acclaimed* for well-praised films."
+     ],
+     "examples": [
+      "The film was *critically acclaimed*.",
+      "Critics praised the lead's performance."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Film review words",
+   "tag": "REVIEW",
+   "rows": [
+    [
+     "very funny",
+     "hilarious"
+    ],
+    [
+     "very scary",
+     "terrifying"
+    ],
+    [
+     "very long",
+     "lengthy"
+    ],
+    [
+     "boring",
+     "tedious"
+    ],
+    [
+     "good story",
+     "compelling plot"
+    ],
+    [
+     "great acting",
+     "outstanding performance"
+    ],
+    [
+     "good film",
+     "masterpiece"
+    ]
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "CAST",
+     "bullets": [
+      "Actors in a film.",
+      "Often used as a group noun."
+     ],
+     "example": "The *cast* worked really well together."
+    },
+    {
+     "heading": "DIRECTOR",
+     "bullets": [
+      "The person who guides the film.",
+      "Use *direct* as a verb."
+     ],
+     "example": "The *director* took bold risks."
+    },
+    {
+     "heading": "SCRIPT",
+     "bullets": [
+      "The written words of a film.",
+      "Also called the screenplay."
+     ],
+     "example": "The *script* was witty and clever."
+    }
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "INFORMAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "watch",
+     "view"
+    ],
+    [
+     "funny",
+     "amusing"
+    ],
+    [
+     "big hit",
+     "box-office success"
+    ],
+    [
+     "fans",
+     "audience"
+    ],
+    [
+     "ending",
+     "conclusion"
+    ],
+    [
+     "actor",
+     "performer"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more academic?",
+   "options": [
+    "a) The film was really good.",
+    "b) The film was critically acclaimed."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

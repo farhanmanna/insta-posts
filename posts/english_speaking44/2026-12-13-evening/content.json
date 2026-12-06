@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Health",
+ "slides": [
+  {
+   "hindi": "Mere sir mein bahut dard hai",
+   "english": "My head is pounding."
+  },
+  {
+   "hindi": "Main roz paani peeta hoon",
+   "english": "I drink water every day."
+  },
+  {
+   "hindi": "Mujhe neend nahi aa rahi",
+   "english": "I'm having trouble sleeping."
+  },
+  {
+   "hindi": "Doctor ne rest karne ko kaha",
+   "english": "The doctor told me to rest."
+  },
+  {
+   "hindi": "Aaj mera pet kharab hai",
+   "english": "I have an upset stomach today."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe thodi kamzori lag rahi hai",
+  "prompt": "How do you say this in English?"
+ }
+}

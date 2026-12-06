@@ -1,0 +1,113 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Relationships and friends",
+ "pages": [
+  {
+   "title": "Fall out with",
+   "meaning": "to have an argument and stop being friends",
+   "synonym": "quarrel with",
+   "examples": [
+    "I fell out with my best friend.",
+    "They fell out over money."
+   ],
+   "tip": [
+    "Fall out with + person"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Meet vs Meet with",
+   "intro": "Both mean see someone, but the tone differs.",
+   "left": {
+    "label": "Meet",
+    "examples": [
+     "I met Sam at school.",
+     "Let's meet at six."
+    ],
+    "note": "Casual, any encounter"
+   },
+   "right": {
+    "label": "Meet with",
+    "examples": [
+     "I met with the manager.",
+     "She'll meet with the client."
+    ],
+    "note": "Formal, for a discussion"
+   },
+   "tip": [
+    "meet -> casual",
+    "meet with -> formal"
+   ]
+  },
+  {
+   "title": "Get together",
+   "meaning": "to meet for a social event",
+   "synonym": "meet up",
+   "examples": [
+    "Let's get together this weekend.",
+    "We get together every month."
+   ],
+   "tip": [
+    "Get together -> meet socially"
+   ]
+  },
+  {
+   "title": "Look up to",
+   "meaning": "to admire and respect someone",
+   "synonym": "admire",
+   "examples": [
+    "I look up to my grandfather.",
+    "Many kids look up to athletes."
+   ],
+   "tip": [
+    "Look up to -> admire"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Mate / Buddy / Acquaintance",
+   "intro": "Types of people you know",
+   "columns": [
+    {
+     "label": "Mate",
+     "examples": [
+      "He's my mate from school.",
+      "Cheers, mate!"
+     ],
+     "note": "Informal friend, British"
+    },
+    {
+     "label": "Buddy",
+     "examples": [
+      "He's my old buddy.",
+      "Hey buddy, how are you?"
+     ],
+     "note": "A close, friendly pal"
+    },
+    {
+     "label": "Acquaintance",
+     "examples": [
+      "She's just an acquaintance.",
+      "I know him as an acquaintance."
+     ],
+     "note": "Someone you know a little"
+    }
+   ],
+   "tip": [
+    "mate and buddy = friends",
+    "acquaintance = not a close friend"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I fell with my friend out.",
+    "b) I fell out with my friend."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

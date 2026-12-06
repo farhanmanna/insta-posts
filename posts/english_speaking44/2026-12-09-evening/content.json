@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Restaurant",
+ "slides": [
+  {
+   "hindi": "Hum do logon ke liye table chahte hain",
+   "english": "We'd like a table for two."
+  },
+  {
+   "hindi": "Menu card dekh sakte hain?",
+   "english": "Can we see the menu?"
+  },
+  {
+   "hindi": "Mujhe bina pyaaz ka khana chahiye",
+   "english": "I'd like the food without onions."
+  },
+  {
+   "hindi": "Hum bill split karna chahte hain",
+   "english": "We'd like to split the bill."
+  },
+  {
+   "hindi": "Khana bahut tasty tha",
+   "english": "The food was really tasty."
+  }
+ ],
+ "question": {
+  "hindi": "Pani ki bottle laa do",
+  "prompt": "How do you say this in English?"
+ }
+}

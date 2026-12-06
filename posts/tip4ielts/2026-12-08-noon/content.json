@@ -1,0 +1,171 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Linking words: adding ideas",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "APART FROM",
+     "bullets": [
+      "Means except, or as well as.",
+      "Can start a sentence."
+     ],
+     "examples": [
+      "*Apart from* cost, the plan is good.",
+      "*Apart from* the bus, we walked."
+     ]
+    },
+    {
+     "heading": "BESIDES",
+     "bullets": [
+      "Adds a strong extra reason.",
+      "Often starts a sentence."
+     ],
+     "examples": [
+      "*Besides*, it is cheaper to run.",
+      "The park is pretty. *Besides*, it is free."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "SIMILARLY",
+     "bullets": [
+      "Shows two things are alike.",
+      "Use a comma after it."
+     ],
+     "example": "Cities are noisy. *Similarly*, towns can be busy."
+    },
+    {
+     "heading": "LIKEWISE",
+     "bullets": [
+      "Same meaning as similarly.",
+      "Sounds formal in Writing."
+     ],
+     "example": "Schools must act. *Likewise*, families should help."
+    },
+    {
+     "heading": "EQUALLY",
+     "bullets": [
+      "Shows two points are equally true.",
+      "Common in Task 2 essays."
+     ],
+     "example": "Parents matter. *Equally*, teachers shape children."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "DISCREET / DISCRETE / PRESCRIBE",
+   "items": [
+    {
+     "word": "Discreet",
+     "meaning": "careful not to attract attention",
+     "example": "Please be *discreet* about the news."
+    },
+    {
+     "word": "Discrete",
+     "meaning": "separate and distinct",
+     "example": "Divide the task into *discrete* parts."
+    },
+    {
+     "word": "Prescribe",
+     "meaning": "officially recommend a medicine",
+     "example": "The doctor will *prescribe* antibiotics."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'really'",
+   "tag": "SAY",
+   "rows": [
+    [
+     "really helpful",
+     "beneficial"
+    ],
+    [
+     "really interesting",
+     "fascinating"
+    ],
+    [
+     "really strange",
+     "bizarre"
+    ],
+    [
+     "really hard",
+     "demanding"
+    ],
+    [
+     "really tasty",
+     "delicious"
+    ],
+    [
+     "really quick",
+     "swift"
+    ],
+    [
+     "really clean",
+     "spotless"
+    ],
+    [
+     "really important",
+     "essential"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SPOKEN",
+   "right": "WRITTEN",
+   "rows": [
+    [
+     "stop",
+     "cease"
+    ],
+    [
+     "keep",
+     "retain"
+    ],
+    [
+     "tell",
+     "inform"
+    ],
+    [
+     "sort out",
+     "resolve"
+    ],
+    [
+     "wrong",
+     "incorrect"
+    ],
+    [
+     "try",
+     "attempt"
+    ],
+    [
+     "end",
+     "conclude"
+    ],
+    [
+     "give",
+     "provide"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence gets a higher band?",
+   "options": [
+    "a) The project was really good.",
+    "b) The project was highly beneficial."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

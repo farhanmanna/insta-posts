@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Wedding",
+ "slides": [
+  {
+   "hindi": "Shaadi ki taiyaari shuru ho gayi",
+   "english": "The wedding preparations have started."
+  },
+  {
+   "hindi": "Mehndi function kal hai",
+   "english": "The mehndi function is tomorrow."
+  },
+  {
+   "hindi": "Hum baraat mein naachenge",
+   "english": "We'll dance in the wedding procession."
+  },
+  {
+   "hindi": "Dulhan bahut sundar lag rahi thi",
+   "english": "The bride looked very beautiful."
+  },
+  {
+   "hindi": "Shaadi ka card mil gaya?",
+   "english": "Did you get the wedding card?"
+  }
+ ],
+ "question": {
+  "hindi": "Hum kal shaadi mein jaa rahe hain",
+  "prompt": "How do you say this in English?"
+ }
+}

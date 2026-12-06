@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Neighbours",
+ "slides": [
+  {
+   "hindi": "Padosi bahut achhe hain",
+   "english": "Our neighbours are very nice."
+  },
+  {
+   "hindi": "Kya aap ye parcel le sakte ho?",
+   "english": "Could you take this parcel for me?"
+  },
+  {
+   "hindi": "Hum aksar saath mein chai peete hain",
+   "english": "We often have tea together."
+  },
+  {
+   "hindi": "Unhone humein dinner par bulaya",
+   "english": "They invited us over for dinner."
+  },
+  {
+   "hindi": "Thoda shor kam kar dijiye",
+   "english": "Please keep the noise down."
+  }
+ ],
+ "question": {
+  "hindi": "Mera ghar bagal mein hai",
+  "prompt": "How do you say this in English?"
+ }
+}

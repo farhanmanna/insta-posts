@@ -1,0 +1,108 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Travel and holidays",
+ "pages": [
+  {
+   "title": "Check out",
+   "meaning": "to leave a hotel after your stay",
+   "synonym": "leave",
+   "examples": "We check out at 11 a.m.",
+   "tip": "Check out -> leave a hotel"
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Anyone vs Any one",
+   "intro": "Both sound similar.",
+   "left": {
+    "label": "Anyone",
+    "examples": [
+     "Anyone can join the tour.",
+     "Is anyone there?"
+    ],
+    "note": "A person, any person"
+   },
+   "right": {
+    "label": "Any one",
+    "examples": [
+     "Take any one of the maps.",
+     "Any one of us can drive."
+    ],
+    "note": "One item from a group"
+   },
+   "tip": [
+    "anyone -> people",
+    "any one -> a single thing"
+   ]
+  },
+  {
+   "title": "Get away with",
+   "meaning": "to avoid punishment for doing something wrong",
+   "synonym": "escape punishment",
+   "examples": [
+    "He got away with cheating.",
+    "You can't get away with lying forever."
+   ],
+   "tip": [
+    "Get away with + wrong action"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Across / Through / Along",
+   "intro": "Direction words for travel",
+   "columns": [
+    {
+     "label": "Across",
+     "examples": [
+      "We walked across the bridge.",
+      "Swim across the lake."
+     ],
+     "note": "From one side to the other"
+    },
+    {
+     "label": "Through",
+     "examples": [
+      "We walked through the forest.",
+      "The train goes through a tunnel."
+     ],
+     "note": "Inside, from end to end"
+    },
+    {
+     "label": "Along",
+     "examples": [
+      "We walked along the beach.",
+      "Drive along this road."
+     ],
+     "note": "Following a long line"
+    }
+   ],
+   "tip": [
+    "across -> one side to the other",
+    "along -> following a line"
+   ]
+  },
+  {
+   "title": "Head out",
+   "meaning": "to leave a place to go somewhere",
+   "synonym": "set out",
+   "examples": [
+    "Let's head out before it gets dark.",
+    "We headed out at dawn."
+   ],
+   "tip": [
+    "Head out -> leave for a trip"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) Anyone of us can drive.",
+    "b) Any one of us can drive."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

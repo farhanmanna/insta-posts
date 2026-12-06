@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Friendship",
+ "slides": [
+  {
+   "hindi": "Tum mere sabse achhe dost ho",
+   "english": "You're my closest friend."
+  },
+  {
+   "hindi": "Hum school se saath hain",
+   "english": "We've been together since school."
+  },
+  {
+   "hindi": "Mujhe tumhari yaad aati hai",
+   "english": "I miss you."
+  },
+  {
+   "hindi": "Tumhare saath time achha guzarta hai",
+   "english": "I really enjoy spending time with you."
+  },
+  {
+   "hindi": "Kabhi saath mein ghoomne chalenge",
+   "english": "Let's travel together sometime."
+  }
+ ],
+ "question": {
+  "hindi": "Tum kab free ho?",
+  "prompt": "How do you say this in English?"
+ }
+}

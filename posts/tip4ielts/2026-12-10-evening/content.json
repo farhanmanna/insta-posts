@@ -1,0 +1,163 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Environment and recycling",
+ "pages": [
+  {
+   "type": "boxes",
+   "title": "RECYCLING WORDS",
+   "items": [
+    {
+     "word": "Landfill",
+     "meaning": "a site where waste is buried",
+     "example": "Plastic often ends up in *landfill*."
+    },
+    {
+     "word": "Biodegradable",
+     "meaning": "breaks down naturally",
+     "example": "Paper is *biodegradable*."
+    },
+    {
+     "word": "Emissions",
+     "meaning": "gases released into the air",
+     "example": "Car *emissions* harm the air."
+    }
+   ]
+  },
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "REDUCE",
+     "bullets": [
+      "Means use less of something.",
+      "Often used with waste or energy."
+     ],
+     "examples": [
+      "We should *reduce* plastic use.",
+      "*Reduce* energy by switching lights off."
+     ]
+    },
+    {
+     "heading": "REUSE",
+     "bullets": [
+      "Means use again without processing.",
+      "Good for bags and bottles."
+     ],
+     "examples": [
+      "Please *reuse* shopping bags.",
+      "*Reusing* glass jars saves money."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "PROMOTE",
+     "bullets": [
+      "Means support or advertise.",
+      "Used in formal writing."
+     ],
+     "example": "Governments *promote* public transport."
+    },
+    {
+     "heading": "ENCOURAGE",
+     "bullets": [
+      "Means persuade people to act.",
+      "Often followed by *to* and a verb."
+     ],
+     "example": "Schools *encourage* students *to recycle*."
+    },
+    {
+     "heading": "ENFORCE",
+     "bullets": [
+      "Means make people obey a rule.",
+      "Used with laws and rules."
+     ],
+     "example": "Police *enforce* the new ban."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Harmful to nature",
+   "tag": "SAY",
+   "rows": [
+    [
+     "bad for nature",
+     "harmful"
+    ],
+    [
+     "dirty air",
+     "polluted"
+    ],
+    [
+     "too much waste",
+     "excessive waste"
+    ],
+    [
+     "bad water",
+     "contaminated"
+    ],
+    [
+     "cut down",
+     "reduce"
+    ],
+    [
+     "use up",
+     "deplete"
+    ],
+    [
+     "stop using",
+     "discontinue"
+    ],
+    [
+     "make better",
+     "restore"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SIMPLE",
+   "right": "ACADEMIC",
+   "rows": [
+    [
+     "big",
+     "substantial"
+    ],
+    [
+     "in the end",
+     "ultimately"
+    ],
+    [
+     "help",
+     "mitigate"
+    ],
+    [
+     "stop",
+     "halt"
+    ],
+    [
+     "use up",
+     "consume"
+    ],
+    [
+     "spread",
+     "disseminate"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which word is best? Plastic waste can ___ marine life.",
+   "options": [
+    "a) harm",
+    "b) harmonise"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

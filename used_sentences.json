@@ -2700,6 +2700,790 @@
     "ETHICS WORDS"
    ],
    "question": "Which word means 'strong moral principles'? a) integrity b) corruption"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-08",
+   "slot": "noon",
+   "theme": "Morning routine",
+   "english": [
+    "I have to get up early in the morning.",
+    "I have a cup of tea first thing.",
+    "It's time for my bath.",
+    "Have your breakfast quickly, the bus is coming.",
+    "I do ten minutes of exercise every day."
+   ],
+   "question": "Aaj mujhe der ho gayi"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-08",
+   "slot": "evening",
+   "theme": "Cooking",
+   "english": [
+    "I'm going to make dal today.",
+    "Please add a little less salt.",
+    "There's too much chilli in the vegetables.",
+    "The food is ready now.",
+    "The water is boiling. Please keep an eye on it."
+   ],
+   "question": "Kya aap mujhe recipe bhej sakte ho?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-09",
+   "slot": "noon",
+   "theme": "At the doctor",
+   "english": [
+    "I have a fever.",
+    "My throat is hurting a lot.",
+    "Should I take some medicine?",
+    "I'm allergic to some medicines.",
+    "Will I be better by tomorrow, doctor?"
+   ],
+   "question": "Mujhe do din ki chhutti chahiye"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-09",
+   "slot": "evening",
+   "theme": "Festivals",
+   "english": [
+    "Merry Christmas! Have a great day.",
+    "I really like sweets.",
+    "We'll all have a party together.",
+    "Have you bought the gift?",
+    "We decorated the house with lights."
+   ],
+   "question": "Mujhe kya gift dena chahiye?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-10",
+   "slot": "noon",
+   "theme": "At the gym",
+   "english": [
+    "The gym is very crowded today.",
+    "Please add a little more weight.",
+    "I work out for one hour.",
+    "Drink some water and take a short break.",
+    "I'll start my diet from tomorrow."
+   ],
+   "question": "Main roz subah jogging karti hoon"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-10",
+   "slot": "evening",
+   "theme": "Hotel stay",
+   "english": [
+    "Where is my room?",
+    "What time is breakfast served?",
+    "Could I get one more towel?",
+    "What's the Wi-Fi password?",
+    "I check out tomorrow morning."
+   ],
+   "question": "Mujhe late checkout chahiye"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-11",
+   "slot": "noon",
+   "theme": "Job interview",
+   "english": [
+    "Please tell me a little about yourself.",
+    "I'm interested in this job.",
+    "I have two years of experience.",
+    "May I ask a question?",
+    "Thank you for this opportunity."
+   ],
+   "question": "Main is kaam ke liye ready hoon"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-11",
+   "slot": "evening",
+   "theme": "Cricket",
+   "english": [
+    "Today's match was really exciting.",
+    "Which team is winning?",
+    "My favourite player got out.",
+    "Let's watch one more over.",
+    "Our team won the match!"
+   ],
+   "question": "Yeh catch kisne pakda?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-12",
+   "slot": "noon",
+   "theme": "Kids and school",
+   "english": [
+    "Finish your homework, son.",
+    "The school bus has already left.",
+    "The teacher gave us a day off today.",
+    "Pack your school bag.",
+    "How many marks did you get in the exam?"
+   ],
+   "question": "Beta, jaldi so jao"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-12",
+   "slot": "evening",
+   "theme": "Movie night",
+   "english": [
+    "Let's go and watch a movie.",
+    "What time are the tickets for?",
+    "This movie is really long.",
+    "Let's get a large popcorn.",
+    "The ending was really good."
+   ],
+   "question": "Yeh movie kaisi lagi?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-13",
+   "slot": "noon",
+   "theme": "Social media",
+   "english": [
+    "I saw your post.",
+    "He followed me back.",
+    "Please like this photo.",
+    "My account got hacked.",
+    "My reel went viral."
+   ],
+   "question": "Kya tumne meri story dekhi?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-13",
+   "slot": "evening",
+   "theme": "Directions",
+   "english": [
+    "Go straight, then turn left.",
+    "Where is the bank?",
+    "Where does this road go?",
+    "We've lost our way home.",
+    "How far is the metro station from here?"
+   ],
+   "question": "Mall kidhar hai?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-14",
+   "slot": "noon",
+   "theme": "Weather",
+   "english": [
+    "It's very hot today.",
+    "I think it's going to pour soon.",
+    "It's gotten really cold.",
+    "Take an umbrella with you.",
+    "There will be frost tonight."
+   ],
+   "question": "Kal mausam achha rahega"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-14",
+   "slot": "evening",
+   "theme": "Saying sorry",
+   "english": [
+    "I hope you can forgive me.",
+    "It was my mistake.",
+    "I'm really sorry about that.",
+    "This will never happen again.",
+    "I'll fix this."
+   ],
+   "question": "Sorry, mujhe der ho gayi"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-08",
+   "slot": "noon",
+   "theme": "Office",
+   "english": [
+    "The meeting will start in half an hour.",
+    "I'll finish the report by tomorrow.",
+    "The boss has called me.",
+    "Can you check this file?",
+    "There's a lot of work at the office today."
+   ],
+   "question": "Main late nahi aaunga"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-08",
+   "slot": "evening",
+   "theme": "Travel",
+   "english": [
+    "The flight is at 6 in the morning.",
+    "Where is my passport?",
+    "Check the weight of your bags.",
+    "The train will leave from platform 3.",
+    "The hotel booking is confirmed."
+   ],
+   "question": "Mujhe window seat chahiye"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-09",
+   "slot": "noon",
+   "theme": "Phone calls",
+   "english": [
+    "Hello, this is Rahul speaking.",
+    "Could you speak a little louder?",
+    "The network isn't good.",
+    "I'll call you back later.",
+    "The call dropped in the middle."
+   ],
+   "question": "Kya aap mujhe sun pa rahe ho?"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-09",
+   "slot": "evening",
+   "theme": "Restaurant",
+   "english": [
+    "We'd like a table for two.",
+    "Can we see the menu?",
+    "I'd like the food without onions.",
+    "We'd like to split the bill.",
+    "The food was really tasty."
+   ],
+   "question": "Pani ki bottle laa do"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-10",
+   "slot": "noon",
+   "theme": "Friendship",
+   "english": [
+    "You're my closest friend.",
+    "We've been together since school.",
+    "I miss you.",
+    "I really enjoy spending time with you.",
+    "Let's travel together sometime."
+   ],
+   "question": "Tum kab free ho?"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-10",
+   "slot": "evening",
+   "theme": "Money",
+   "english": [
+    "I'll get my salary tomorrow.",
+    "This is very expensive.",
+    "I want to save money.",
+    "Can you lend me some money?",
+    "I've run out of my budget."
+   ],
+   "question": "Main ye paise wapas karunga"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-11",
+   "slot": "noon",
+   "theme": "College life",
+   "english": [
+    "The exams start from tomorrow.",
+    "I'm studying in the library.",
+    "The professor has given us an assignment.",
+    "My result is out.",
+    "Shall we have tea in the canteen?"
+   ],
+   "question": "Main is subject mein kamzor hoon"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-11",
+   "slot": "evening",
+   "theme": "Online shopping",
+   "english": [
+    "I ordered a new phone online.",
+    "The delivery will arrive by tomorrow.",
+    "Do you offer cash on delivery?",
+    "This item is too small.",
+    "What is the return policy?"
+   ],
+   "question": "Mujhe refund chahiye"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-12",
+   "slot": "noon",
+   "theme": "Family dinner",
+   "english": [
+    "Everyone, come for dinner.",
+    "Grandma's cooking is wonderful.",
+    "Mom, please give me another roti.",
+    "Dad, shall we go out this evening?",
+    "Everyone at home eats together."
+   ],
+   "question": "Mujhe thodi aur chai chahiye"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-12",
+   "slot": "evening",
+   "theme": "Salon visit",
+   "english": [
+    "I want to get a haircut.",
+    "Please cut it a little shorter.",
+    "Can you dye my hair?",
+    "I like this style.",
+    "Please book an appointment for tomorrow."
+   ],
+   "question": "Mujhe bas trim karwana hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-13",
+   "slot": "noon",
+   "theme": "Wedding",
+   "english": [
+    "The wedding preparations have started.",
+    "The mehndi function is tomorrow.",
+    "We'll dance in the wedding procession.",
+    "The bride looked very beautiful.",
+    "Did you get the wedding card?"
+   ],
+   "question": "Hum kal shaadi mein jaa rahe hain"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-13",
+   "slot": "evening",
+   "theme": "Health",
+   "english": [
+    "My head is pounding.",
+    "I drink water every day.",
+    "I'm having trouble sleeping.",
+    "The doctor told me to rest.",
+    "I have an upset stomach today."
+   ],
+   "question": "Mujhe thodi kamzori lag rahi hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-14",
+   "slot": "noon",
+   "theme": "Neighbours",
+   "english": [
+    "Our neighbours are very nice.",
+    "Could you take this parcel for me?",
+    "We often have tea together.",
+    "They invited us over for dinner.",
+    "Please keep the noise down."
+   ],
+   "question": "Mera ghar bagal mein hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-14",
+   "slot": "evening",
+   "theme": "Parking and traffic",
+   "english": [
+    "Where can I park?",
+    "You can't park the car here.",
+    "There's terrible traffic.",
+    "My car's tyre got punctured.",
+    "I got a traffic fine today."
+   ],
+   "question": "Parking ka paisa kitna hai?"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-08",
+   "slot": "noon",
+   "theme": "Travel and holidays",
+   "english": [
+    "Check out",
+    "Anyone vs Any one",
+    "Get away with",
+    "Across / Through / Along",
+    "Head out"
+   ],
+   "question": "Which one is correct? a) Anyone of us can drive. / b) Any one of us can drive."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-08",
+   "slot": "evening",
+   "theme": "Money and shopping",
+   "english": [
+    "Pay off",
+    "Cheap vs Economical",
+    "Pay in / Pay by / Pay for",
+    "Break the bank",
+    "Shop around"
+   ],
+   "question": "Which one is correct? a) This deal will save me a lot of money. / b) This deal will saves me a lot of money."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-09",
+   "slot": "noon",
+   "theme": "Work and the office",
+   "english": [
+    "Touch base",
+    "Sit vs Set",
+    "Hand over",
+    "Take on",
+    "Quit / Resign / Retire"
+   ],
+   "question": "Which one is correct? a) Please sit the file on my desk. / b) Please set the file on my desk."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-09",
+   "slot": "evening",
+   "theme": "Feelings and moods",
+   "english": [
+    "Lift someone's spirits",
+    "Jealous vs Envious",
+    "Freak out",
+    "Blow off steam",
+    "Disappointed / Upset / Hurt"
+   ],
+   "question": "Which sentence is correct? a) I'm envious for your holiday. / b) I'm envious of your holiday."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-10",
+   "slot": "noon",
+   "theme": "Study and exams",
+   "english": [
+    "Cram for",
+    "Like vs Love",
+    "Brush up on",
+    "Pass up",
+    "Take / Pass / Fail"
+   ],
+   "question": "Which one is correct? a) I need to brush up my grammar. / b) I need to brush up on my grammar."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-10",
+   "slot": "evening",
+   "theme": "Daily life",
+   "english": [
+    "Hang up",
+    "Lose vs Loss",
+    "Wind up",
+    "Ask about / Ask for / Ask out",
+    "Clean up"
+   ],
+   "question": "Which one is correct? a) I hung up the phone on him. / b) I hung up on him."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-11",
+   "slot": "noon",
+   "theme": "Food and cooking",
+   "english": [
+    "Whip up",
+    "Cloth vs Clothes",
+    "Eat out",
+    "Go off",
+    "Boil / Simmer / Fry"
+   ],
+   "question": "Which word means 'cook gently in liquid, just below boiling'? a) Fry / b) Simmer"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-11",
+   "slot": "evening",
+   "theme": "Health and fitness",
+   "english": [
+    "Warm up",
+    "Tired vs Exhausted",
+    "Come down with",
+    "Lay off",
+    "Sore / Painful / Aching"
+   ],
+   "question": "Which one is correct? a) I came down of the flu. / b) I came down with the flu."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-12",
+   "slot": "noon",
+   "theme": "Relationships and friends",
+   "english": [
+    "Fall out with",
+    "Meet vs Meet with",
+    "Get together",
+    "Look up to",
+    "Mate / Buddy / Acquaintance"
+   ],
+   "question": "Which one is correct? a) I fell with my friend out. / b) I fell out with my friend."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-12",
+   "slot": "evening",
+   "theme": "Home and household",
+   "english": [
+    "Put up",
+    "Flat vs Apartment",
+    "Knock over",
+    "Clear out",
+    "On / Under / Behind"
+   ],
+   "question": "Which one is correct? a) Put on the shelves up. / b) Put up the shelves."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-13",
+   "slot": "noon",
+   "theme": "Technology and the internet",
+   "english": [
+    "Shut down",
+    "Download vs Upload",
+    "Scroll through",
+    "Cut off",
+    "Online / Offline / Off the grid"
+   ],
+   "question": "Which word means 'send a file from your computer to the internet'? a) Download / b) Upload"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-13",
+   "slot": "evening",
+   "theme": "Weather and seasons",
+   "english": [
+    "Clear up",
+    "Chilly vs Freezing",
+    "Blow over",
+    "Let up",
+    "Drizzle / Shower / Downpour"
+   ],
+   "question": "Which sentence is correct? a) The sky will clear up soon. / b) The sky will clear soon up."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-14",
+   "slot": "noon",
+   "theme": "Sleep and daily routine",
+   "english": [
+    "Doze off",
+    "Sleepy vs Asleep",
+    "Have a lie-in",
+    "Snap out of",
+    "At night / In the morning / Before bed"
+   ],
+   "question": "Which sentence is correct? a) I fell asleep in the couch. / b) I fell asleep on the couch."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-14",
+   "slot": "evening",
+   "theme": "Sports and games",
+   "english": [
+    "Bounce back",
+    "Draw vs Tie",
+    "Come from behind",
+    "Psych up",
+    "Play in / Play for / Play against"
+   ],
+   "question": "Which one is correct? a) We played against the best team. / b) We played with the best team."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-08",
+   "slot": "noon",
+   "theme": "Linking words: adding ideas",
+   "english": [
+    "APART FROM / BESIDES",
+    "SIMILARLY",
+    "DISCREET / DISCRETE / PRESCRIBE",
+    "Instead of 'really'",
+    "SPOKEN glossary"
+   ],
+   "question": "Which sentence gets a higher band? a) The project was really good. / b) The project was highly beneficial."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-08",
+   "slot": "evening",
+   "theme": "Collocations for Writing",
+   "english": [
+    "COMMON COLLOCATIONS",
+    "RAISE AWARENESS / POSE A THREAT",
+    "WEAK",
+    "HEAVY / STRONG / DEEP",
+    "ARGUE THAT"
+   ],
+   "question": "Which verb fits best? Smoking can ___ serious harm to your lungs. a) make / b) do"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-09",
+   "slot": "noon",
+   "theme": "Hotels and accommodation",
+   "english": [
+    "HOTEL WORDS",
+    "BOOK IN ADVANCE / ACCOMMODATION",
+    "Instead of 'clean'",
+    "IN ADVANCE",
+    "CASUAL glossary"
+   ],
+   "question": "Which sentence gets a higher band? a) We need to book the room early. / b) We need to reserve the room in advance."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-09",
+   "slot": "evening",
+   "theme": "Emotions and feelings",
+   "english": [
+    "POSITIVE FEELINGS / NEGATIVE FEELINGS",
+    "Instead of 'happy'",
+    "EMOTION VERBS",
+    "RELIEVED",
+    "CASUAL glossary"
+   ],
+   "question": "Which sentence gets a higher band? a) I was really happy with the result. / b) I was delighted with the result."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-10",
+   "slot": "noon",
+   "theme": "Grammar traps",
+   "english": [
+    "IN ORDER TO",
+    "COMPARED TO / NEITHER... NOR",
+    "Grammar slips to avoid",
+    "ABILITY / CAPACITY / CAPABILITY",
+    "SPOKEN glossary"
+   ],
+   "question": "Which sentence is correct? a) He don't know the answer. / b) He doesn't know the answer."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-10",
+   "slot": "evening",
+   "theme": "Environment and recycling",
+   "english": [
+    "RECYCLING WORDS",
+    "REDUCE / REUSE",
+    "PROMOTE",
+    "Harmful to nature",
+    "SIMPLE glossary"
+   ],
+   "question": "Which word is best? Plastic waste can ___ marine life. a) harm / b) harmonise"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-11",
+   "slot": "noon",
+   "theme": "Speaking: starting your answer",
+   "english": [
+    "BUYING TIME / GIVING YOUR VIEW",
+    "WELL",
+    "THINKING PHRASES",
+    "Instead of 'I don't know'",
+    "CASUAL glossary"
+   ],
+   "question": "Which answer sounds more natural in Speaking? a) I don't know. / b) I'm not entirely sure."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-11",
+   "slot": "evening",
+   "theme": "Hedging in Writing",
+   "english": [
+    "Hedging words",
+    "HEDGING / BOOSTERS",
+    "CLAIM WORDS",
+    "PERHAPS",
+    "CASUAL glossary"
+   ],
+   "question": "Which sentence is more academic? a) This is always true. / b) This is generally true."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-12",
+   "slot": "noon",
+   "theme": "Film and cinema",
+   "english": [
+    "FILM WORDS",
+    "TALKING ABOUT FILMS / CRITICS",
+    "Film review words",
+    "CAST",
+    "INFORMAL glossary"
+   ],
+   "question": "Which sentence sounds more academic? a) The film was really good. / b) The film was critically acclaimed."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-12",
+   "slot": "evening",
+   "theme": "Museums and heritage",
+   "english": [
+    "HERITAGE / PRESERVATION",
+    "MUSEUM WORDS",
+    "DATE BACK TO",
+    "Instead of 'old'",
+    "SIMPLE glossary"
+   ],
+   "question": "Which word means 'keep something in good condition for the future'? a) preserve / b) reserve"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-13",
+   "slot": "noon",
+   "theme": "Privacy and data",
+   "english": [
+    "PRIVACY WORDS",
+    "DATA / SECURITY",
+    "CASUAL glossary",
+    "ACCESS / ASSESS / ASSURE",
+    "UNAUTHORISED"
+   ],
+   "question": "Which word fits best? You need ___ to the lab. a) access / b) assess"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-13",
+   "slot": "evening",
+   "theme": "Video games",
+   "english": [
+    "PLAYING / TIME",
+    "ADDICTIVE",
+    "GAME WORDS",
+    "Instead of 'cool'",
+    "INFORMAL glossary"
+   ],
+   "question": "Which sentence is more natural in Writing? a) Games are really fun. / b) Games are highly engaging."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-14",
+   "slot": "noon",
+   "theme": "Infrastructure",
+   "english": [
+    "INFRASTRUCTURE",
+    "FUNDING / DELAYS",
+    "Construction verbs",
+    "CONGESTION",
+    "EVERYDAY glossary"
+   ],
+   "question": "Which word means 'traffic that moves very slowly'? a) congestion / b) construction"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-14",
+   "slot": "evening",
+   "theme": "Music and songs",
+   "english": [
+    "PERFORMANCE / TALENT",
+    "MUSIC WORDS",
+    "Describing songs",
+    "HUM",
+    "CASUAL glossary"
+   ],
+   "question": "Which word fits? She is a ___ singer. a) talented / b) talent"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Travel",
+ "slides": [
+  {
+   "hindi": "Flight subah 6 baje hai",
+   "english": "The flight is at 6 in the morning."
+  },
+  {
+   "hindi": "Mera passport kahan hai?",
+   "english": "Where is my passport?"
+  },
+  {
+   "hindi": "Bags ka weight check karo",
+   "english": "Check the weight of your bags."
+  },
+  {
+   "hindi": "Train platform number 3 se jaayegi",
+   "english": "The train will leave from platform 3."
+  },
+  {
+   "hindi": "Hotel ki booking confirm ho gayi",
+   "english": "The hotel booking is confirmed."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe window seat chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

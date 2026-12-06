@@ -1,0 +1,114 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Home and household",
+ "pages": [
+  {
+   "title": "Put up",
+   "meaning": "to fix or build something in place",
+   "synonym": "install",
+   "examples": [
+    "Let's put up the shelves today.",
+    "We put up a tent in the garden."
+   ],
+   "tip": [
+    "Put up -> fix in place"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Flat vs Apartment",
+   "intro": "Both mean a home inside a building.",
+   "left": {
+    "label": "Flat",
+    "examples": [
+     "We live in a flat in London.",
+     "Our flat has two bedrooms."
+    ],
+    "note": "Mainly British English"
+   },
+   "right": {
+    "label": "Apartment",
+    "examples": [
+     "They rent an apartment downtown.",
+     "An apartment near the park."
+    ],
+    "note": "Common in American English"
+   },
+   "tip": [
+    "flat -> British",
+    "apartment -> American"
+   ]
+  },
+  {
+   "title": "Knock over",
+   "meaning": "to hit something so it falls",
+   "synonym": "tip over",
+   "examples": [
+    "The cat knocked over my glass.",
+    "Careful, don't knock over the lamp."
+   ],
+   "tip": [
+    "Knock over -> make something fall"
+   ]
+  },
+  {
+   "title": "Clear out",
+   "meaning": "to remove unwanted things from a place",
+   "synonym": "declutter",
+   "examples": [
+    "Let's clear out the garage.",
+    "I cleared out my wardrobe."
+   ],
+   "tip": [
+    "Clear out -> remove clutter"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "On / Under / Behind",
+   "intro": "Where things are at home",
+   "columns": [
+    {
+     "label": "On",
+     "examples": [
+      "Put the keys on the table.",
+      "The cat is on the sofa."
+     ],
+     "note": "Touching the top"
+    },
+    {
+     "label": "Under",
+     "examples": [
+      "Your slippers are under the bed.",
+      "The cat hid under the table."
+     ],
+     "note": "Below or covered"
+    },
+    {
+     "label": "Behind",
+     "examples": [
+      "Hang the coat behind the door.",
+      "The broom is behind the fridge."
+     ],
+     "note": "At the back, hidden"
+    }
+   ],
+   "tip": [
+    "on = on top",
+    "under = below",
+    "behind = at the back"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) Put on the shelves up.",
+    "b) Put up the shelves."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}
