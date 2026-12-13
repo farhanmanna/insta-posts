@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Friends and family",
+ "pages": [
+  {
+   "title": "Let down",
+   "meaning": "to disappoint someone who relied on you",
+   "synonym": "disappoint, fail",
+   "examples": [
+    "Sorry, I let you down yesterday.",
+    "Don't let your parents down."
+   ],
+   "tip": [
+    "let down + person",
+    "Let down ≠ drop down"
+   ]
+  },
+  {
+   "title": "Stick to",
+   "meaning": "to keep doing something you planned",
+   "synonym": "keep to, follow",
+   "examples": [
+    "Let's stick to the plan.",
+    "She sticks to her diet."
+   ],
+   "tip": [
+    "Stick to a plan -> keep it",
+    "Stick to the point -> stay focused"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "steps",
+   "title": "Look down on vs Look up to",
+   "intro": "Opposite attitudes towards people.",
+   "left": {
+    "label": "Look down on",
+    "examples": [
+     "Don't look down on beginners.",
+     "He looks down on quiet people."
+    ],
+    "note": "Feel superior"
+   },
+   "right": {
+    "label": "Look up to",
+    "examples": [
+     "I look up to my teacher.",
+     "Kids look up to heroes."
+    ],
+    "note": "Admire and respect"
+   },
+   "tip": [
+    "Look down on -> disrespect",
+    "Look up to -> admire"
+   ]
+  },
+  {
+   "title": "Make out",
+   "meaning": "to see, hear or understand with difficulty",
+   "synonym": "understand, see",
+   "examples": [
+    "I can't make out the words.",
+    "I could just make out the sign."
+   ],
+   "tip": [
+    "Make out words / signs",
+    "Make out = informal for understand"
+   ]
+  },
+  {
+   "title": "Cut someone some slack",
+   "meaning": "to be less strict with someone",
+   "synonym": "go easy on, ease up",
+   "examples": [
+    "Cut him some slack, he's new.",
+    "Please cut me some slack today."
+   ],
+   "tip": [
+    "Cut someone some slack -> forgive",
+    "Informal, used with 'some'"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) Please cut me some slack today.",
+    "b) Please cut me some slacks today."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

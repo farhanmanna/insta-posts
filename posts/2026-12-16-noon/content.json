@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Ticket booking",
+ "slides": [
+  {
+   "hindi": "Mujhe do tickets chahiye",
+   "english": "I need two tickets."
+  },
+  {
+   "hindi": "Kal ki train full hai",
+   "english": "Tomorrow's train is full."
+  },
+  {
+   "hindi": "Waiting list mein number kya hai?",
+   "english": "What is my waiting list number?"
+  },
+  {
+   "hindi": "Ticket cancel karna hai",
+   "english": "I want to cancel my ticket."
+  },
+  {
+   "hindi": "Refund kab milega?",
+   "english": "When will I get the refund?"
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe window seat chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

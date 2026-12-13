@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Fuel station",
+ "slides": [
+  {
+   "hindi": "Petrol bharwana hai",
+   "english": "I need to fill some petrol."
+  },
+  {
+   "hindi": "Tank full kar dijiye",
+   "english": "Please fill up the tank."
+  },
+  {
+   "hindi": "Diesel hai ya petrol?",
+   "english": "Is it diesel or petrol?"
+  },
+  {
+   "hindi": "Yeh card chalega?",
+   "english": "Will this card work?"
+  },
+  {
+   "hindi": "Tyre mein hawa kam hai",
+   "english": "The tyre is low on air."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe receipt chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

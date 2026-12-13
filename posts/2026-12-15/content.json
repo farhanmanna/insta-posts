@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Hostel life",
+ "slides": [
+  {
+   "hindi": "Hostel ka khana achha nahi hai",
+   "english": "The hostel food isn't very good."
+  },
+  {
+   "hindi": "Roommate bahut shor karta hai",
+   "english": "My roommate makes a lot of noise."
+  },
+  {
+   "hindi": "Warden ne curfew ka time bataya",
+   "english": "The warden told us the curfew time."
+  },
+  {
+   "hindi": "Wifi bahut slow chal raha hai",
+   "english": "The wifi is really slow today."
+  },
+  {
+   "hindi": "Main ghar bahut miss karta hoon",
+   "english": "I really miss my home."
+  }
+ ],
+ "question": {
+  "hindi": "Kal exam ki taiyari karni hai",
+  "prompt": "How do you say this in English?"
+ }
+}

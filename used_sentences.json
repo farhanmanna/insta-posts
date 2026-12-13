@@ -3484,6 +3484,230 @@
     "CASUAL glossary"
    ],
    "question": "Which word fits? She is a ___ singer. a) talented / b) talent"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-15",
+   "slot": "noon",
+   "theme": "Laundry day",
+   "english": [
+    "The clothes need to be washed.",
+    "There's a stain on this shirt.",
+    "I forgot to iron my clothes.",
+    "Dry the clothes in the sunlight.",
+    "The clothes will dry by tomorrow."
+   ],
+   "question": "Kapde dhul gaye hain"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "theme": "Hostel life",
+   "english": [
+    "The hostel food isn't very good.",
+    "My roommate makes a lot of noise.",
+    "The warden told us the curfew time.",
+    "The wifi is really slow today.",
+    "I really miss my home."
+   ],
+   "question": "Kal exam ki taiyari karni hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-15",
+   "slot": "noon",
+   "theme": "Bank loan",
+   "english": [
+    "I need a home loan.",
+    "What is the interest rate?",
+    "How many years will the EMI be?",
+    "I have to submit the documents by tomorrow.",
+    "When will the loan be approved?"
+   ],
+   "question": "Mujhe account band karna hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "theme": "Introductions",
+   "english": [
+    "My name is Priya.",
+    "It's nice to meet you.",
+    "I'm from Delhi.",
+    "What do you do for a living?",
+    "We have met before."
+   ],
+   "question": "Mujhe yeh kaam pasand hai"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-15",
+   "slot": "noon",
+   "theme": "Mess-ups and recovery",
+   "english": [
+    "Mess up",
+    "Principal vs Principle",
+    "Fond of / Keen on / Into",
+    "Tune in",
+    "Pull through"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "theme": "Friends and family",
+   "english": [
+    "Let down",
+    "Stick to",
+    "Look down on vs Look up to",
+    "Make out",
+    "Cut someone some slack"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-15",
+   "slot": "noon",
+   "theme": "Banking and loans",
+   "english": [
+    "LOAN / CREDIT",
+    "SAVE / SPEND / INVEST",
+    "BANK WORDS",
+    "Band 8 money phrases",
+    "SPOKEN / WRITTEN money"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "theme": "Cycling and cities",
+   "english": [
+    "CYCLE LANE / COMMUTE",
+    "Adjectives for transport",
+    "CYCLING WORDS",
+    "Instead of 'go by bike'",
+    "SPOKEN / WRITTEN cycling"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-16",
+   "slot": "noon",
+   "theme": "Ticket booking",
+   "english": [
+    "I need two tickets.",
+    "Tomorrow's train is full.",
+    "What is my waiting list number?",
+    "I want to cancel my ticket.",
+    "When will I get the refund?"
+   ],
+   "question": "Mujhe window seat chahiye"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-16",
+   "slot": "evening",
+   "theme": "Ice cream and snacks",
+   "english": [
+    "I'd like one cone, please.",
+    "Do you have chocolate flavour?",
+    "Please add one extra scoop.",
+    "This is very sweet.",
+    "Where is the packet of chips?"
+   ],
+   "question": "Mujhe thoda aur paani do"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-16",
+   "slot": "noon",
+   "theme": "Rental flat",
+   "english": [
+    "I'm looking for a flat.",
+    "What is the rent?",
+    "How much deposit do I have to pay?",
+    "Are pets allowed here?",
+    "How many years is the agreement for?"
+   ],
+   "question": "Flat kab khaali hoga?"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-16",
+   "slot": "evening",
+   "theme": "Fuel station",
+   "english": [
+    "I need to fill some petrol.",
+    "Please fill up the tank.",
+    "Is it diesel or petrol?",
+    "Will this card work?",
+    "The tyre is low on air."
+   ],
+   "question": "Mujhe receipt chahiye"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-16",
+   "slot": "noon",
+   "theme": "Tough days at work",
+   "english": [
+    "Brush off",
+    "Go over",
+    "Fine vs Well",
+    "Sink or swim",
+    "Hold back"
+   ],
+   "question": "Fill the gap: She sings very ___."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-16",
+   "slot": "evening",
+   "theme": "Everyday mix-ups",
+   "english": [
+    "Mix up",
+    "Pop in",
+    "Win vs Earn",
+    "Lose your head",
+    "Let go of"
+   ],
+   "question": "Fill the gap: Don't ___ the two files."
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-16",
+   "slot": "noon",
+   "theme": "Air travel",
+   "english": [
+    "CHECK IN / BOARD",
+    "Flight problems",
+    "AIRPORT WORDS",
+    "Instead of 'get on'",
+    "CASUAL / FORMAL travel"
+   ],
+   "question": "Which sentence is more formal for Writing Task 2?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-16",
+   "slot": "evening",
+   "theme": "Artificial intelligence",
+   "english": [
+    "AI / ALGORITHM",
+    "Automate, misuse and accuracy",
+    "AI WORDS",
+    "Instead of 'smart'",
+    "CASUAL / FORMAL AI"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
   }
  ]
 }

@@ -1,0 +1,116 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Mess-ups and recovery",
+ "pages": [
+  {
+   "title": "Mess up",
+   "meaning": "to make an error or spoil something",
+   "synonym": "ruin, botch",
+   "examples": [
+    "I messed up the presentation.",
+    "Don't mess up this chance."
+   ],
+   "tip": [
+    "mess up -> make a mistake",
+    "Mess up something, not someone"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Principal vs Principle",
+   "intro": "Sound alike, very different meanings.",
+   "left": {
+    "label": "Principal",
+    "examples": [
+     "Our principal is strict.",
+     "The principal spoke today."
+    ],
+    "note": "Head of a school"
+   },
+   "right": {
+    "label": "Principle",
+    "examples": [
+     "It's against my principles.",
+     "A matter of principle."
+    ],
+    "note": "A belief or rule"
+   },
+   "tip": [
+    "Principal -> person (pal)",
+    "Principle -> rule (ends in -le)"
+   ]
+  },
+  {
+   "type": "three",
+   "title": "Fond of / Keen on / Into",
+   "intro": "All show interest in something.",
+   "columns": [
+    {
+     "label": "Fond of",
+     "examples": [
+      "I'm fond of music.",
+      "She is fond of cats."
+     ],
+     "note": "Likes something"
+    },
+    {
+     "label": "Keen on",
+     "examples": [
+      "He's keen on tennis.",
+      "Are you keen on it?"
+     ],
+     "note": "Eager about it"
+    },
+    {
+     "label": "Into",
+     "examples": [
+      "I'm into cooking.",
+      "She's into yoga."
+     ],
+     "note": "Very interested"
+    }
+   ],
+   "tip": [
+    "Fond of -> warm feeling",
+    "Into -> informal, very interested"
+   ]
+  },
+  {
+   "title": "Tune in",
+   "meaning": "to listen to or watch a programme",
+   "synonym": "watch, listen to",
+   "examples": [
+    "Tune in to the match tonight.",
+    "We tuned in to the news at nine."
+   ],
+   "tip": [
+    "Tune in to + programme",
+    "Tune out -> stop paying attention"
+   ]
+  },
+  {
+   "title": "Pull through",
+   "meaning": "to survive a serious illness or difficulty",
+   "synonym": "recover, get better",
+   "examples": [
+    "She pulled through after the surgery.",
+    "We'll pull through this tough year."
+   ],
+   "tip": [
+    "Pull through -> recover",
+    "Pull through something hard"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) The principle of our school is kind.",
+    "b) The principal of our school is kind."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

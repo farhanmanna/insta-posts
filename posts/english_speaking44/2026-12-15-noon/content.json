@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Bank loan",
+ "slides": [
+  {
+   "hindi": "Mujhe home loan chahiye",
+   "english": "I need a home loan."
+  },
+  {
+   "hindi": "Interest rate kya hai?",
+   "english": "What is the interest rate?"
+  },
+  {
+   "hindi": "Kitne saal ki EMI hogi?",
+   "english": "How many years will the EMI be?"
+  },
+  {
+   "hindi": "Documents kal tak jama karne hain",
+   "english": "I have to submit the documents by tomorrow."
+  },
+  {
+   "hindi": "Loan kab approve hoga?",
+   "english": "When will the loan be approved?"
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe account band karna hai",
+  "prompt": "How do you say this in English?"
+ }
+}

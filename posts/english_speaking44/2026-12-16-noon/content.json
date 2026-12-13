@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Rental flat",
+ "slides": [
+  {
+   "hindi": "Ek flat dhoond raha hoon",
+   "english": "I'm looking for a flat."
+  },
+  {
+   "hindi": "Kiraya kitna hai?",
+   "english": "What is the rent?"
+  },
+  {
+   "hindi": "Deposit kitna dena hoga?",
+   "english": "How much deposit do I have to pay?"
+  },
+  {
+   "hindi": "Kya pet allowed hai?",
+   "english": "Are pets allowed here?"
+  },
+  {
+   "hindi": "Agreement kitne saal ka hai?",
+   "english": "How many years is the agreement for?"
+  }
+ ],
+ "question": {
+  "hindi": "Flat kab khaali hoga?",
+  "prompt": "How do you say this in English?"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Introductions",
+ "slides": [
+  {
+   "hindi": "Mera naam Priya hai",
+   "english": "My name is Priya."
+  },
+  {
+   "hindi": "Aap se milkar khushi hui",
+   "english": "It's nice to meet you."
+  },
+  {
+   "hindi": "Main Delhi se hoon",
+   "english": "I'm from Delhi."
+  },
+  {
+   "hindi": "Aap kya kaam karte ho?",
+   "english": "What do you do for a living?"
+  },
+  {
+   "hindi": "Hum pehle bhi mil chuke hain",
+   "english": "We have met before."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe yeh kaam pasand hai",
+  "prompt": "How do you say this in English?"
+ }
+}

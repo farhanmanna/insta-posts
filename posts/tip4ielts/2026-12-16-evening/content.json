@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Artificial intelligence",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "AI",
+     "bullets": [
+      "Short for artificial intelligence.",
+      "Machines that carry out tasks."
+     ],
+     "examples": [
+      "*AI* can help doctors read scans."
+     ]
+    },
+    {
+     "heading": "ALGORITHM",
+     "bullets": [
+      "A set of rules for a computer.",
+      "Pronounced AL-go-rith-um."
+     ],
+     "examples": [
+      "The app uses a new *algorithm*."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "AUTOMATE",
+     "bullets": [
+      "Make a task run by machine.",
+      "Use with *tasks* or *jobs*."
+     ],
+     "example": "AI can *automate* simple tasks."
+    },
+    {
+     "heading": "MISUSE",
+     "bullets": [
+      "Use something in a wrong way.",
+      "Often used with *technology*."
+     ],
+     "example": "Powerful tools can be *misused* by criminals."
+    },
+    {
+     "heading": "ACCURACY",
+     "bullets": [
+      "How correct something is.",
+      "Often used with *high* or *low*."
+     ],
+     "example": "The system has high *accuracy*."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "AI WORDS",
+   "items": [
+    {
+     "word": "Chatbot",
+     "meaning": "a program that talks to users online",
+     "example": "The *chatbot* answers my questions."
+    },
+    {
+     "word": "Data",
+     "meaning": "information that computers process",
+     "example": "AI learns from large amounts of *data*."
+    },
+    {
+     "word": "Training",
+     "meaning": "teaching a system with examples",
+     "example": "The model needs more *training* first."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'smart'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "smart machine",
+     "intelligent system"
+    ],
+    [
+     "fix bugs",
+     "debug software"
+    ],
+    [
+     "make a copy",
+     "replicate"
+    ],
+    [
+     "learn fast",
+     "learn rapidly"
+    ],
+    [
+     "super fast",
+     "high-speed"
+    ],
+    [
+     "get better",
+     "improve"
+    ],
+    [
+     "big data",
+     "large datasets"
+    ],
+    [
+     "help people",
+     "assist users"
+    ],
+    [
+     "new idea",
+     "innovation"
+    ],
+    [
+     "clear rules",
+     "explicit guidelines"
+    ],
+    [
+     "check work",
+     "verify output"
+    ],
+    [
+     "mistake",
+     "error"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "robot",
+     "automated machine"
+    ],
+    [
+     "fake news",
+     "misinformation"
+    ],
+    [
+     "copy it",
+     "replicate it"
+    ],
+    [
+     "fix it",
+     "rectify it"
+    ],
+    [
+     "make it up",
+     "generate content"
+    ],
+    [
+     "check it",
+     "verify it"
+    ],
+    [
+     "good at it",
+     "proficient"
+    ],
+    [
+     "tons of data",
+     "vast amounts of data"
+    ],
+    [
+     "easy to use",
+     "user-friendly"
+    ],
+    [
+     "stealing ideas",
+     "plagiarism"
+    ],
+    [
+     "super",
+     "extremely"
+    ],
+    [
+     "a lot",
+     "considerable"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) AI is kinda useful and it's super fast.",
+    "b) AI is useful and can process information rapidly."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Laundry day",
+ "slides": [
+  {
+   "hindi": "Kapde dhone hain",
+   "english": "The clothes need to be washed."
+  },
+  {
+   "hindi": "Is shirt par daag hai",
+   "english": "There's a stain on this shirt."
+  },
+  {
+   "hindi": "Iron karna bhool gaya",
+   "english": "I forgot to iron my clothes."
+  },
+  {
+   "hindi": "Kapde dhoop mein sukha do",
+   "english": "Dry the clothes in the sunlight."
+  },
+  {
+   "hindi": "Kapde kal tak sookh jayenge",
+   "english": "The clothes will dry by tomorrow."
+  }
+ ],
+ "question": {
+  "hindi": "Kapde dhul gaye hain",
+  "prompt": "How do you say this in English?"
+ }
+}

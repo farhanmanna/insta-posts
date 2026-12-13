@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Cycling and cities",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "CYCLE LANE",
+     "bullets": [
+      "A *cycle lane* is a road space for bikes.",
+      "Many cities are building more of them."
+     ],
+     "examples": [
+      "The council added new *cycle lanes*."
+     ]
+    },
+    {
+     "heading": "COMMUTE",
+     "bullets": [
+      "*Commute* means travel to work or school.",
+      "It is a noun and a verb."
+     ],
+     "examples": [
+      "I *commute* by bike every day."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "RELIABLE",
+     "bullets": [
+      "Describes something you can trust.",
+      "Use with *service* or *transport*."
+     ],
+     "example": "Cycling is a *reliable* way to commute."
+    },
+    {
+     "heading": "AFFORDABLE",
+     "bullets": [
+      "Costs an amount people can pay.",
+      "Often used with *housing*."
+     ],
+     "example": "Bikes are *affordable* for students."
+    },
+    {
+     "heading": "HEALTHY",
+     "bullets": [
+      "Good for your body.",
+      "Often used with *lifestyle*."
+     ],
+     "example": "Cycling supports a *healthy* lifestyle."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "CYCLING WORDS",
+   "items": [
+    {
+     "word": "Gridlock",
+     "meaning": "traffic that cannot move at all",
+     "example": "Morning *gridlock* slows the whole city."
+    },
+    {
+     "word": "Pedestrian",
+     "meaning": "a person who is walking",
+     "example": "Bike lanes protect *pedestrians* too."
+    },
+    {
+     "word": "Commuter",
+     "meaning": "someone who travels to work daily",
+     "example": "Many *commuters* now cycle to the office."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'go by bike'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "go by bike",
+     "cycle to work"
+    ],
+    [
+     "get stuck",
+     "be held up"
+    ],
+    [
+     "lots of cars",
+     "heavy traffic"
+    ],
+    [
+     "a lot of people",
+     "a large number of commuters"
+    ],
+    [
+     "very quick",
+     "rapid"
+    ],
+    [
+     "very safe",
+     "secure"
+    ],
+    [
+     "lots of bikes",
+     "a fleet of bicycles"
+    ],
+    [
+     "bad roads",
+     "poorly maintained roads"
+    ],
+    [
+     "big road",
+     "major thoroughfare"
+    ],
+    [
+     "fix the road",
+     "maintain the infrastructure"
+    ],
+    [
+     "fast trip",
+     "short journey"
+    ],
+    [
+     "build more",
+     "expand"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "SPOKEN",
+   "right": "WRITTEN",
+   "rows": [
+    [
+     "bike",
+     "bicycle"
+    ],
+    [
+     "ride a bike",
+     "cycle"
+    ],
+    [
+     "bike lane",
+     "cycle lane"
+    ],
+    [
+     "cheap",
+     "affordable"
+    ],
+    [
+     "get around",
+     "travel"
+    ],
+    [
+     "way to work",
+     "commute"
+    ],
+    [
+     "jam",
+     "congestion"
+    ],
+    [
+     "walk",
+     "travel on foot"
+    ],
+    [
+     "busy road",
+     "heavy traffic route"
+    ],
+    [
+     "fix a bike",
+     "repair a bicycle"
+    ],
+    [
+     "lots of people",
+     "large numbers"
+    ],
+    [
+     "easy to ride",
+     "accessible"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) Biking is a good way to get to work.",
+    "b) Cycling is a reliable and affordable means of commuting."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

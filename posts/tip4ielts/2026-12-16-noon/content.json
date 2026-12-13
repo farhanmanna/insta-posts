@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Air travel",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "CHECK IN",
+     "bullets": [
+      "Show your ticket at the desk.",
+      "It is a phrasal verb."
+     ],
+     "examples": [
+      "Please *check in* two hours early."
+     ]
+    },
+    {
+     "heading": "BOARD",
+     "bullets": [
+      "Get on the plane.",
+      "Also a noun: *boarding*."
+     ],
+     "examples": [
+      "Passengers *board* from gate four."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "DELAYED",
+     "bullets": [
+      "Happens later than planned.",
+      "Use with *flight* or *train*."
+     ],
+     "example": "Our flight was *delayed* by two hours."
+    },
+    {
+     "heading": "CANCELLED",
+     "bullets": [
+      "Will not happen at all.",
+      "British spelling has two Ls."
+     ],
+     "example": "The flight was *cancelled* because of fog."
+    },
+    {
+     "heading": "DIVERTED",
+     "bullets": [
+      "Sent to another airport.",
+      "Used for planes, not people."
+     ],
+     "example": "The plane was *diverted* to Mumbai."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "AIRPORT WORDS",
+   "items": [
+    {
+     "word": "Boarding pass",
+     "meaning": "card that lets you onto the plane",
+     "example": "Keep your *boarding pass* ready."
+    },
+    {
+     "word": "Layover",
+     "meaning": "a short stop before the final flight",
+     "example": "We had a *layover* in Dubai."
+    },
+    {
+     "word": "Baggage",
+     "meaning": "the bags you carry on a trip",
+     "example": "My *baggage* was lost in transit."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'get on'",
+   "tag": "SAY",
+   "rows": [
+    [
+     "get on the plane",
+     "board the aircraft"
+    ],
+    [
+     "get off the plane",
+     "disembark"
+    ],
+    [
+     "take off",
+     "depart"
+    ],
+    [
+     "land",
+     "touch down"
+    ],
+    [
+     "very late",
+     "significantly delayed"
+    ],
+    [
+     "lots of bags",
+     "numerous pieces of luggage"
+    ],
+    [
+     "wait a long time",
+     "experience a lengthy wait"
+    ],
+    [
+     "quick trip",
+     "brief journey"
+    ],
+    [
+     "find a seat",
+     "locate a seat"
+    ],
+    [
+     "get stuck",
+     "be held up"
+    ],
+    [
+     "plane goes",
+     "departs"
+    ],
+    [
+     "short stop",
+     "brief stopover"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "plane",
+     "aircraft"
+    ],
+    [
+     "get there early",
+     "arrive ahead of schedule"
+    ],
+    [
+     "lost my stuff",
+     "lost my belongings"
+    ],
+    [
+     "grab a bite",
+     "have a light meal"
+    ],
+    [
+     "big bag",
+     "large suitcase"
+    ],
+    [
+     "pay extra",
+     "pay a surcharge"
+    ],
+    [
+     "sort it out",
+     "resolve the issue"
+    ],
+    [
+     "get a seat",
+     "secure a seat"
+    ],
+    [
+     "cheap ticket",
+     "budget fare"
+    ],
+    [
+     "don't worry",
+     "please do not be concerned"
+    ],
+    [
+     "going to Delhi",
+     "travelling to Delhi"
+    ],
+    [
+     "the trip was rubbish",
+     "the journey was unsatisfactory"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence is more formal for Writing Task 2?",
+   "options": [
+    "a) The plane got cancelled, so we're stuck.",
+    "b) The flight was cancelled, leaving passengers stranded."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Banking and loans",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "LOAN",
+     "bullets": [
+      "A *loan* is money you borrow.",
+      "You must *repay* it later."
+     ],
+     "examples": [
+      "She took out a *loan* for a car."
+     ]
+    },
+    {
+     "heading": "CREDIT",
+     "bullets": [
+      "*Credit* means trust to pay later.",
+      "Often used with cards."
+     ],
+     "examples": [
+      "He has a good *credit* history."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "SAVE",
+     "bullets": [
+      "Keep money for later.",
+      "Use *for* before the goal."
+     ],
+     "example": "I *save* ten per cent of my salary."
+    },
+    {
+     "heading": "SPEND",
+     "bullets": [
+      "Pay money for things.",
+      "Use *on* before the item."
+     ],
+     "example": "We *spent* a lot on the wedding."
+    },
+    {
+     "heading": "INVEST",
+     "bullets": [
+      "Put money in to grow it.",
+      "Use *in* before the thing."
+     ],
+     "example": "They *invested* in local property."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "BANK WORDS",
+   "items": [
+    {
+     "word": "Deposit",
+     "meaning": "money put into an account",
+     "example": "I made a *deposit* this morning."
+    },
+    {
+     "word": "Withdraw",
+     "meaning": "take money out of an account",
+     "example": "She *withdrew* cash from the ATM."
+    },
+    {
+     "word": "Balance",
+     "meaning": "the amount left in an account",
+     "example": "Check your *balance* before shopping."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Band 8 money phrases",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "pay back",
+     "repay"
+    ],
+    [
+     "borrow money",
+     "take out a loan"
+    ],
+    [
+     "run out of money",
+     "exhaust savings"
+    ],
+    [
+     "extra money",
+     "surplus"
+    ],
+    [
+     "expensive",
+     "costly"
+    ],
+    [
+     "cheap",
+     "affordable"
+    ],
+    [
+     "money for later",
+     "savings"
+    ],
+    [
+     "make money",
+     "generate income"
+    ],
+    [
+     "lots of debt",
+     "substantial debt"
+    ],
+    [
+     "ask for money",
+     "request funding"
+    ],
+    [
+     "pay for",
+     "finance"
+    ],
+    [
+     "earn a lot",
+     "earn a substantial income"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "broke",
+     "short of funds"
+    ],
+    [
+     "loads of money",
+     "substantial wealth"
+    ],
+    [
+     "pay up",
+     "settle the account"
+    ],
+    [
+     "sort out the bill",
+     "settle the bill"
+    ],
+    [
+     "cash in hand",
+     "liquid assets"
+    ],
+    [
+     "big bill",
+     "large expense"
+    ],
+    [
+     "ask for a loan",
+     "apply for credit"
+    ],
+    [
+     "get rich",
+     "accumulate wealth"
+    ],
+    [
+     "money worries",
+     "financial difficulties"
+    ],
+    [
+     "spend loads",
+     "spend heavily"
+    ],
+    [
+     "tight budget",
+     "limited budget"
+    ],
+    [
+     "dodgy deal",
+     "questionable transaction"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) People are broke, so they borrow money.",
+    "b) Many people are short of funds and rely on loans."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

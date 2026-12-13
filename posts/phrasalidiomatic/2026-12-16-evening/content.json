@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Everyday mix-ups",
+ "pages": [
+  {
+   "title": "Mix up",
+   "meaning": "to confuse two things or people",
+   "synonym": "confuse",
+   "examples": [
+    "I always mix up their names.",
+    "Don't mix up the two files."
+   ],
+   "tip": [
+    "mix up A and B",
+    "mixed-up = confused"
+   ]
+  },
+  {
+   "title": "Pop in",
+   "meaning": "to visit someone briefly",
+   "synonym": "drop in, stop by",
+   "examples": [
+    "I'll pop in after work.",
+    "She popped in to say hello."
+   ],
+   "tip": [
+    "pop in -> short visit",
+    "pop in on someone -> visit them"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Win vs Earn",
+   "intro": "Both are about getting something good.",
+   "left": {
+    "label": "Win",
+    "examples": [
+     "We won the match.",
+     "She won a prize."
+    ],
+    "note": "Get a victory or prize"
+   },
+   "right": {
+    "label": "Earn",
+    "examples": [
+     "He earns a good salary.",
+     "I earn money online."
+    ],
+    "note": "Get money for work"
+   },
+   "tip": [
+    "win -> prize, game",
+    "earn -> salary, money"
+   ]
+  },
+  {
+   "title": "Lose your head",
+   "meaning": "to panic and act without thinking",
+   "synonym": "panic",
+   "examples": [
+    "Don't lose your head in an emergency.",
+    "He lost his head at the news."
+   ],
+   "tip": [
+    "Idiom: panic",
+    "Keep your head = stay calm"
+   ]
+  },
+  {
+   "title": "Let go of",
+   "meaning": "to release something or stop holding on",
+   "synonym": "release, drop",
+   "examples": [
+    "Let go of the rope now.",
+    "It's time to let go of old anger."
+   ],
+   "tip": [
+    "let go of + thing",
+    "let go -> move on"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: Don't ___ the two files.",
+   "options": [
+    "a) mix up",
+    "b) mix about"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

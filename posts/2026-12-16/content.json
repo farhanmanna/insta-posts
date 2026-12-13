@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Ice cream and snacks",
+ "slides": [
+  {
+   "hindi": "Mujhe ek cone chahiye",
+   "english": "I'd like one cone, please."
+  },
+  {
+   "hindi": "Chocolate flavour hai kya?",
+   "english": "Do you have chocolate flavour?"
+  },
+  {
+   "hindi": "Ek scoop extra daal do",
+   "english": "Please add one extra scoop."
+  },
+  {
+   "hindi": "Yeh bahut meetha hai",
+   "english": "This is very sweet."
+  },
+  {
+   "hindi": "Chips ka packet kahan hai?",
+   "english": "Where is the packet of chips?"
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe thoda aur paani do",
+  "prompt": "How do you say this in English?"
+ }
+}

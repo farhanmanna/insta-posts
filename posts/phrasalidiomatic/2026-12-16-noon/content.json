@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Tough days at work",
+ "pages": [
+  {
+   "title": "Brush off",
+   "meaning": "to ignore criticism or a problem",
+   "synonym": "dismiss, shrug off",
+   "examples": [
+    "She brushed off the criticism.",
+    "Don't brush off my advice."
+   ],
+   "tip": [
+    "brush off -> ignore",
+    "Used for criticism or worries"
+   ]
+  },
+  {
+   "title": "Go over",
+   "meaning": "to check or review something carefully",
+   "synonym": "review, check",
+   "examples": [
+    "Let's go over the plan again.",
+    "I went over my notes before the exam."
+   ],
+   "tip": [
+    "go over -> review",
+    "go over the bill -> check it"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Fine vs Well",
+   "intro": "Both can describe how things are.",
+   "left": {
+    "label": "Fine",
+    "examples": [
+     "I'm fine, thanks.",
+     "The results look fine."
+    ],
+    "note": "Adjective: acceptable"
+   },
+   "right": {
+    "label": "Well",
+    "examples": [
+     "She sings well.",
+     "I slept well last night."
+    ],
+    "note": "Adverb: in a good way"
+   },
+   "tip": [
+    "Fine -> adjective ('I'm fine')",
+    "Well -> adverb ('He plays well')"
+   ]
+  },
+  {
+   "title": "Sink or swim",
+   "meaning": "to succeed or fail on your own",
+   "synonym": "fend for yourself",
+   "examples": [
+    "New staff learn fast: sink or swim.",
+    "They threw him in: sink or swim."
+   ],
+   "tip": [
+    "Idiom: sink or swim",
+    "Used when no one helps you"
+   ]
+  },
+  {
+   "title": "Hold back",
+   "meaning": "to stop yourself from doing or showing something",
+   "synonym": "restrain, hold in",
+   "examples": [
+    "I held back my tears.",
+    "Hold back your opinion for now."
+   ],
+   "tip": [
+    "hold back + feeling",
+    "hold back = restrain"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: She sings very ___.",
+   "options": [
+    "a) well",
+    "b) good"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}
