@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Everyday ups and downs",
+ "pages": [
+  {
+   "title": "Fall apart",
+   "meaning": "to break into pieces or fail",
+   "synonym": "collapse, break down",
+   "examples": [
+    "The old chair fell apart.",
+    "Their plan fell apart at the last minute."
+   ],
+   "tip": [
+    "fall apart -> break",
+    "Also used for plans and people"
+   ]
+  },
+  {
+   "title": "Give off",
+   "meaning": "to release a smell, light or heat",
+   "synonym": "emit, release",
+   "examples": [
+    "The flowers give off a lovely scent.",
+    "The lamp gives off a warm light."
+   ],
+   "tip": [
+    "give off + smell / light / heat",
+    "give off = produce"
+   ]
+  },
+  {
+   "title": "Stick out",
+   "meaning": "to be very noticeable",
+   "synonym": "stand out",
+   "examples": [
+    "Her red coat really sticks out.",
+    "I didn't want to stick out at the party."
+   ],
+   "tip": [
+    "stick out -> be noticeable",
+    "Stick out like a sore thumb"
+   ]
+  },
+  {
+   "title": "Take to",
+   "meaning": "to start liking someone or something",
+   "synonym": "warm to",
+   "examples": [
+    "The kids took to the new teacher.",
+    "I took to cooking after the course."
+   ],
+   "tip": [
+    "take to + person or hobby",
+    "take to = start to like"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Ever vs Never",
+   "intro": "Both talk about time, but differ.",
+   "left": {
+    "label": "Ever",
+    "examples": [
+     "Have you ever been to Goa?",
+     "If you ever need help, call me."
+    ],
+    "note": "At any time"
+   },
+   "right": {
+    "label": "Never",
+    "examples": [
+     "I have never seen snow.",
+     "She never eats meat."
+    ],
+    "note": "At no time"
+   },
+   "tip": [
+    "ever -> questions and 'if'",
+    "never -> a negative meaning"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I have ever seen such a beautiful view.",
+    "b) I have never seen such a beautiful view."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -4156,6 +4156,118 @@
     "CASUAL / FORMAL weddings"
    ],
    "question": "Which sentence sounds more formal?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-21",
+   "slot": "noon",
+   "theme": "Train delay",
+   "english": [
+    "The train is two hours late.",
+    "Which platform is it?",
+    "What is my seat number?",
+    "Call a porter.",
+    "How long will it stop at the station?"
+   ],
+   "question": "Train kitni late hai?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-21",
+   "slot": "evening",
+   "theme": "Thank you notes",
+   "english": [
+    "Thank you so much.",
+    "I really appreciate your help.",
+    "You are a very kind person.",
+    "It was lovely working with you.",
+    "Let's definitely meet again."
+   ],
+   "question": "Aapne mera kaafi saath diya"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-21",
+   "slot": "noon",
+   "theme": "Achievements",
+   "english": [
+    "I got a promotion.",
+    "We're all very proud.",
+    "I won a gold medal for the first time.",
+    "My hard work paid off.",
+    "We should celebrate today."
+   ],
+   "question": "Maine exam pass kar liya"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-21",
+   "slot": "evening",
+   "theme": "Hiring a driver",
+   "english": [
+    "I need a driver.",
+    "Is the work daily or occasional?",
+    "Will the car be yours or mine?",
+    "Please show a copy of your licence.",
+    "What will the salary be?"
+   ],
+   "question": "Kitne ghante ka kaam hai?"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-21",
+   "slot": "noon",
+   "theme": "New jobs and fresh starts",
+   "english": [
+    "Hit the ground running",
+    "Sit tight",
+    "Later vs Latter",
+    "Get your act together",
+    "Pull your weight"
+   ],
+   "question": "Fill the gap: Of the two films, I enjoyed the ___ more."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-21",
+   "slot": "evening",
+   "theme": "Everyday ups and downs",
+   "english": [
+    "Fall apart",
+    "Give off",
+    "Stick out",
+    "Take to",
+    "Ever vs Never"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-21",
+   "slot": "noon",
+   "theme": "Factories and manufacturing",
+   "english": [
+    "FACTORY / MANUFACTURE",
+    "PRODUCE / PRODUCTION / OUTPUT",
+    "ASSEMBLE / EQUIP / DESIGN",
+    "Instead of 'make'",
+    "CASUAL / FORMAL factories"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-21",
+   "slot": "evening",
+   "theme": "Oceans and marine life",
+   "english": [
+    "OCEAN / MARINE",
+    "POLLUTE / CONTAMINATE / DEPLETE",
+    "OCEAN WORDS",
+    "Instead of 'help'",
+    "CASUAL / FORMAL oceans"
+   ],
+   "question": "Which sentence sounds more formal?"
   }
  ]
 }

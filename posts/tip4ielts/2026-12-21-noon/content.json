@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Factories and manufacturing",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "FACTORY",
+     "bullets": [
+      "A building where goods are made.",
+      "Often used with *plant*."
+     ],
+     "examples": [
+      "The *factory* employs two thousand people."
+     ]
+    },
+    {
+     "heading": "MANUFACTURE",
+     "bullets": [
+      "To make goods, often on a large scale.",
+      "Also a noun for the process."
+     ],
+     "examples": [
+      "The company *manufactures* electric motors."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "PRODUCE",
+     "bullets": [
+      "Make or create something.",
+      "Often used with *goods*."
+     ],
+     "example": "The farm *produces* fresh vegetables."
+    },
+    {
+     "heading": "PRODUCTION",
+     "bullets": [
+      "The process of making goods.",
+      "Often used with *costs* or *line*."
+     ],
+     "example": "Production costs rose sharply last year."
+    },
+    {
+     "heading": "OUTPUT",
+     "bullets": [
+      "The amount that is produced.",
+      "Often used with *increase*."
+     ],
+     "example": "Factory output rose by ten per cent."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "FACTORY WORDS",
+   "items": [
+    {
+     "word": "Assemble",
+     "meaning": "to put parts together",
+     "example": "Workers *assemble* the engines by hand."
+    },
+    {
+     "word": "Equip",
+     "meaning": "to provide tools for a task",
+     "example": "The plant was *equipped* with new machines."
+    },
+    {
+     "word": "Design",
+     "meaning": "to plan how something will look or work",
+     "example": "Engineers *design* the new model."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'make'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "make things",
+     "manufacture goods"
+    ],
+    [
+     "make more",
+     "increase output"
+    ],
+    [
+     "make a plan",
+     "devise a strategy"
+    ],
+    [
+     "make a car",
+     "assemble a vehicle"
+    ],
+    [
+     "make food",
+     "produce food"
+    ],
+    [
+     "make it better",
+     "improve it"
+    ],
+    [
+     "make a copy",
+     "replicate"
+    ],
+    [
+     "make a decision",
+     "reach a decision"
+    ],
+    [
+     "make money",
+     "generate revenue"
+    ],
+    [
+     "make a mistake",
+     "commit an error"
+    ],
+    [
+     "make it quicker",
+     "accelerate it"
+    ],
+    [
+     "make sure",
+     "ensure"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "factory job",
+     "manufacturing role"
+    ],
+    [
+     "lots of stuff",
+     "a large volume of goods"
+    ],
+    [
+     "cheap stuff",
+     "low-cost products"
+    ],
+    [
+     "made in China",
+     "manufactured overseas"
+    ],
+    [
+     "the boss",
+     "the manager"
+    ],
+    [
+     "machines break",
+     "equipment malfunctions"
+    ],
+    [
+     "fix it fast",
+     "repair it promptly"
+    ],
+    [
+     "ship it out",
+     "dispatch the goods"
+    ],
+    [
+     "workers quit",
+     "staff leave"
+    ],
+    [
+     "sell loads",
+     "sell extensively"
+    ],
+    [
+     "super quick",
+     "highly efficient"
+    ],
+    [
+     "bits and pieces",
+     "components"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) The factory makes loads of stuff, and it's super quick.",
+    "b) The factory produces large volumes of goods with high efficiency."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

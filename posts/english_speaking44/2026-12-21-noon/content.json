@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Achievements",
+ "slides": [
+  {
+   "hindi": "Mujhe promotion mil gaya",
+   "english": "I got a promotion."
+  },
+  {
+   "hindi": "Hum sabko bahut garv hai",
+   "english": "We're all very proud."
+  },
+  {
+   "hindi": "Pehli baar gold medal jeeta",
+   "english": "I won a gold medal for the first time."
+  },
+  {
+   "hindi": "Mehnat ka phal mil gaya",
+   "english": "My hard work paid off."
+  },
+  {
+   "hindi": "Aaj celebration banta hai",
+   "english": "We should celebrate today."
+  }
+ ],
+ "question": {
+  "hindi": "Maine exam pass kar liya",
+  "prompt": "How do you say this in English?"
+ }
+}

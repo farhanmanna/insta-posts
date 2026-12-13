@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Hiring a driver",
+ "slides": [
+  {
+   "hindi": "Mujhe ek driver chahiye",
+   "english": "I need a driver."
+  },
+  {
+   "hindi": "Kaam roz ka hai ya kabhi kabhi?",
+   "english": "Is the work daily or occasional?"
+  },
+  {
+   "hindi": "Gaadi aapki hogi ya meri?",
+   "english": "Will the car be yours or mine?"
+  },
+  {
+   "hindi": "Licence ki copy dikhaiye",
+   "english": "Please show a copy of your licence."
+  },
+  {
+   "hindi": "Salary kitni hogi?",
+   "english": "What will the salary be?"
+  }
+ ],
+ "question": {
+  "hindi": "Kitne ghante ka kaam hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

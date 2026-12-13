@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "New jobs and fresh starts",
+ "pages": [
+  {
+   "title": "Hit the ground running",
+   "meaning": "to start a job quickly and well",
+   "synonym": "start fast",
+   "examples": [
+    "She hit the ground running on day one.",
+    "We need to hit the ground running."
+   ],
+   "tip": [
+    "hit the ground running -> start well",
+    "Used for new jobs"
+   ]
+  },
+  {
+   "title": "Sit tight",
+   "meaning": "to wait patiently without acting",
+   "synonym": "stay put, wait",
+   "examples": [
+    "Sit tight, help is on the way.",
+    "We'll sit tight until the rain stops."
+   ],
+   "tip": [
+    "sit tight -> wait",
+    "Good advice in a crisis"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Later vs Latter",
+   "intro": "Easily confused, different meanings.",
+   "left": {
+    "label": "Later",
+    "examples": [
+     "See you later.",
+     "Let's talk later."
+    ],
+    "note": "After now"
+   },
+   "right": {
+    "label": "Latter",
+    "examples": [
+     "Of the two, I prefer the latter.",
+     "The latter option is cheaper."
+    ],
+    "note": "The second of two"
+   },
+   "tip": [
+    "later -> a time after now",
+    "latter -> the second of two"
+   ]
+  },
+  {
+   "title": "Get your act together",
+   "meaning": "to organise yourself and behave properly",
+   "synonym": "sort yourself out",
+   "examples": [
+    "You need to get your act together.",
+    "Get your act together before the exam."
+   ],
+   "tip": [
+    "get your act together -> organise",
+    "Informal and a bit firm"
+   ]
+  },
+  {
+   "title": "Pull your weight",
+   "meaning": "to do your fair share of the work",
+   "synonym": "carry your share",
+   "examples": [
+    "Everyone must pull their weight in the team.",
+    "He doesn't pull his weight at home."
+   ],
+   "tip": [
+    "pull your weight -> do your share",
+    "Used for teams"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: Of the two films, I enjoyed the ___ more.",
+   "options": [
+    "a) latter",
+    "b) later"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Oceans and marine life",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "OCEAN",
+     "bullets": [
+      "A huge body of salt water.",
+      "Often used with *floor* or *life*."
+     ],
+     "examples": [
+      "Scientists study the deep *ocean* floor."
+     ]
+    },
+    {
+     "heading": "MARINE",
+     "bullets": [
+      "Relating to the sea.",
+      "Often used with *life* or *species*."
+     ],
+     "examples": [
+      "*Marine* life faces many threats."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "POLLUTE",
+     "bullets": [
+      "Make water or air dirty and harmful.",
+      "Often used with *plastic*."
+     ],
+     "example": "Plastic waste can *pollute* the ocean."
+    },
+    {
+     "heading": "CONTAMINATE",
+     "bullets": [
+      "Make something impure with harmful substances.",
+      "Often used with *water*."
+     ],
+     "example": "Chemicals *contaminated* the local water supply."
+    },
+    {
+     "heading": "DEPLETE",
+     "bullets": [
+      "Reduce something until little remains.",
+      "Often used with *stocks*."
+     ],
+     "example": "Overfishing has *depleted* many fish stocks."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "OCEAN WORDS",
+   "items": [
+    {
+     "word": "Coral reef",
+     "meaning": "a structure built by tiny sea animals",
+     "example": "The *coral reef* is home to many fish."
+    },
+    {
+     "word": "Habitat",
+     "meaning": "the natural home of an animal",
+     "example": "The sea is a *habitat* for many species."
+    },
+    {
+     "word": "Erosion",
+     "meaning": "gradual wearing away of land by water",
+     "example": "Storms cause *erosion* along the coast."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'help'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "help the ocean",
+     "protect marine ecosystems"
+    ],
+    [
+     "clean up",
+     "remove debris"
+    ],
+    [
+     "stop harm",
+     "prevent damage"
+    ],
+    [
+     "save fish",
+     "preserve fish stocks"
+    ],
+    [
+     "make better",
+     "restore"
+    ],
+    [
+     "keep safe",
+     "safeguard"
+    ],
+    [
+     "check it",
+     "monitor"
+    ],
+    [
+     "stop it",
+     "prevent it"
+    ],
+    [
+     "think about",
+     "consider"
+    ],
+    [
+     "make rules",
+     "enact regulations"
+    ],
+    [
+     "get rid of",
+     "eliminate"
+    ],
+    [
+     "use less",
+     "reduce consumption"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "dirty sea",
+     "polluted waters"
+    ],
+    [
+     "lots of rubbish",
+     "marine litter"
+    ],
+    [
+     "big waves",
+     "powerful swells"
+    ],
+    [
+     "fish dying",
+     "marine mortality"
+    ],
+    [
+     "sea animals",
+     "marine species"
+    ],
+    [
+     "bad for fish",
+     "harmful to marine life"
+    ],
+    [
+     "cool reefs",
+     "vibrant reef systems"
+    ],
+    [
+     "clean beach",
+     "well-maintained coastline"
+    ],
+    [
+     "ban plastic",
+     "restrict plastic usage"
+    ],
+    [
+     "go to the sea",
+     "visit the coast"
+    ],
+    [
+     "super deep",
+     "profound"
+    ],
+    [
+     "lots of fish",
+     "abundant fish stocks"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal?",
+   "options": [
+    "a) The sea is super dirty because of loads of plastic.",
+    "b) Marine ecosystems are severely polluted by excessive plastic waste."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

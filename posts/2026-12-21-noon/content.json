@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Train delay",
+ "slides": [
+  {
+   "hindi": "Train do ghante late hai",
+   "english": "The train is two hours late."
+  },
+  {
+   "hindi": "Platform kaun sa hai?",
+   "english": "Which platform is it?"
+  },
+  {
+   "hindi": "Mera seat number kya hai?",
+   "english": "What is my seat number?"
+  },
+  {
+   "hindi": "Coolie ko bulao",
+   "english": "Call a porter."
+  },
+  {
+   "hindi": "Station par kitni der rukegi?",
+   "english": "How long will it stop at the station?"
+  }
+ ],
+ "question": {
+  "hindi": "Train kitni late hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

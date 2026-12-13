@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Thank you notes",
+ "slides": [
+  {
+   "hindi": "Aapka bahut shukriya",
+   "english": "Thank you so much."
+  },
+  {
+   "hindi": "Aapki madad ke liye dhanyavaad",
+   "english": "I really appreciate your help."
+  },
+  {
+   "hindi": "Aap bahut achhe insaan ho",
+   "english": "You are a very kind person."
+  },
+  {
+   "hindi": "Aapke saath kaam karke accha laga",
+   "english": "It was lovely working with you."
+  },
+  {
+   "hindi": "Phir se milenge zaroor",
+   "english": "Let's definitely meet again."
+  }
+ ],
+ "question": {
+  "hindi": "Aapne mera kaafi saath diya",
+  "prompt": "How do you say this in English?"
+ }
+}
