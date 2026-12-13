@@ -3820,6 +3820,118 @@
     "CASUAL / FORMAL cafe"
    ],
    "question": "Which sentence sounds more formal?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-18",
+   "slot": "noon",
+   "theme": "Plant nursery",
+   "english": [
+    "I need a plant.",
+    "How much is this plant?",
+    "When will it bloom?",
+    "Should I keep it in sunlight or shade?",
+    "I need a bigger pot."
+   ],
+   "question": "Paani kitni der mein dein?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-18",
+   "slot": "evening",
+   "theme": "Bike puncture",
+   "english": [
+    "My bicycle tyre got a puncture.",
+    "Where can I find a puncture repair shop?",
+    "How much will it cost?",
+    "Please fill some air in it.",
+    "The chain is loose too."
+   ],
+   "question": "Pump kahan hai?"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-18",
+   "slot": "noon",
+   "theme": "Tea time",
+   "english": [
+    "Can I get a cup of tea?",
+    "Please use less sugar.",
+    "Make ginger tea.",
+    "Bring some biscuits too.",
+    "The tea has gone cold."
+   ],
+   "question": "Chai garam kar do"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-18",
+   "slot": "evening",
+   "theme": "Car washing",
+   "english": [
+    "The car has become very dirty.",
+    "Where is a good car wash?",
+    "The inside also needs cleaning.",
+    "The water pressure is low.",
+    "I want to get it waxed."
+   ],
+   "question": "Gaadi ka shisha saaf karo"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-18",
+   "slot": "noon",
+   "theme": "Work and calm",
+   "english": [
+    "Take it easy",
+    "Show someone the ropes",
+    "Mind your own business",
+    "Lead vs Led",
+    "Keep it down"
+   ],
+   "question": "Fill the gap: Please ___ it down, the baby is sleeping."
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-18",
+   "slot": "evening",
+   "theme": "Money and business",
+   "english": [
+    "Break even",
+    "Hold up",
+    "Each other vs One another",
+    "Turn into",
+    "Take apart"
+   ],
+   "question": "Which one is correct for three friends?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-18",
+   "slot": "noon",
+   "theme": "Parks and green spaces",
+   "english": [
+    "GREEN SPACE / PARK",
+    "PLANT / GROW / BLOOM",
+    "LUSH / BARREN / BLEAK",
+    "Instead of 'pretty'",
+    "CASUAL / FORMAL parks"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-18",
+   "slot": "evening",
+   "theme": "Online learning",
+   "english": [
+    "VIRTUAL / DIGITAL",
+    "FLEXIBLE / CONVENIENT / ISOLATED",
+    "LECTURE / TUTORIAL / SEMINAR",
+    "Study verbs upgrade",
+    "CASUAL / FORMAL classes"
+   ],
+   "question": "Which sentence sounds more formal?"
   }
  ]
 }

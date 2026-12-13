@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Car washing",
+ "slides": [
+  {
+   "hindi": "Gaadi bahut ganda ho gayi hai",
+   "english": "The car has become very dirty."
+  },
+  {
+   "hindi": "Ek achhi car wash kahan hai?",
+   "english": "Where is a good car wash?"
+  },
+  {
+   "hindi": "Andar ki safai bhi karni hai",
+   "english": "The inside also needs cleaning."
+  },
+  {
+   "hindi": "Paani ka pressure kam hai",
+   "english": "The water pressure is low."
+  },
+  {
+   "hindi": "Wax lagwana hai",
+   "english": "I want to get it waxed."
+  }
+ ],
+ "question": {
+  "hindi": "Gaadi ka shisha saaf karo",
+  "prompt": "How do you say this in English?"
+ }
+}

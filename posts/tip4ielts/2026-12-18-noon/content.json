@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Parks and green spaces",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "GREEN SPACE",
+     "bullets": [
+      "An area with grass or trees in a city.",
+      "Common in IELTS Writing about cities."
+     ],
+     "examples": [
+      "The city needs more *green space*."
+     ]
+    },
+    {
+     "heading": "PARK",
+     "bullets": [
+      "A public area for leisure.",
+      "Also a verb: to park a car."
+     ],
+     "examples": [
+      "The *park* is popular with families."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "PLANT",
+     "bullets": [
+      "Put seeds or trees into soil.",
+      "Use with *trees* or *flowers*."
+     ],
+     "example": "Volunteers *planted* trees along the river."
+    },
+    {
+     "heading": "GROW",
+     "bullets": [
+      "Get bigger over time.",
+      "Use with *plants* or *crops*."
+     ],
+     "example": "Many trees *grow* faster in warm climates."
+    },
+    {
+     "heading": "BLOOM",
+     "bullets": [
+      "Produce flowers.",
+      "Often used with *in spring*."
+     ],
+     "example": "The roses *bloom* in late spring."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "LAND WORDS",
+   "items": [
+    {
+     "word": "Lush",
+     "meaning": "thick, green and healthy",
+     "example": "The garden looked *lush* after the rain."
+    },
+    {
+     "word": "Barren",
+     "meaning": "with no plants growing",
+     "example": "The land became *barren* during the drought."
+    },
+    {
+     "word": "Bleak",
+     "meaning": "grey, empty and depressing",
+     "example": "The park looked *bleak* in winter."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'pretty'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "very pretty",
+     "picturesque"
+    ],
+    [
+     "very green",
+     "verdant"
+    ],
+    [
+     "very nice",
+     "delightful"
+    ],
+    [
+     "very big",
+     "expansive"
+    ],
+    [
+     "very calm",
+     "serene"
+    ],
+    [
+     "very old",
+     "mature"
+    ],
+    [
+     "very tidy",
+     "well-kept"
+    ],
+    [
+     "very dirty",
+     "neglected"
+    ],
+    [
+     "very dry",
+     "arid"
+    ],
+    [
+     "very wet",
+     "waterlogged"
+    ],
+    [
+     "very bright",
+     "vibrant"
+    ],
+    [
+     "very quiet",
+     "tranquil"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "the park's nice",
+     "the park is pleasant"
+    ],
+    [
+     "lots of trees",
+     "abundant vegetation"
+    ],
+    [
+     "a green bit",
+     "a green area"
+    ],
+    [
+     "clean it up",
+     "improve maintenance"
+    ],
+    [
+     "cut the grass",
+     "mow the lawn"
+    ],
+    [
+     "get rid of rubbish",
+     "remove litter"
+    ],
+    [
+     "a walk",
+     "a stroll"
+    ],
+    [
+     "the plants die",
+     "vegetation perishes"
+    ],
+    [
+     "a bit of land",
+     "a plot of land"
+    ],
+    [
+     "kids play there",
+     "children use the space"
+    ],
+    [
+     "a lot of plants",
+     "a wide variety of plants"
+    ],
+    [
+     "stuff in the park",
+     "amenities"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) The park is nice and it's got loads of trees.",
+    "b) The park is pleasant and offers abundant vegetation."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Tea time",
+ "slides": [
+  {
+   "hindi": "Ek cup chai milegi?",
+   "english": "Can I get a cup of tea?"
+  },
+  {
+   "hindi": "Chini thodi kam daalna",
+   "english": "Please use less sugar."
+  },
+  {
+   "hindi": "Adrak wali chai banao",
+   "english": "Make ginger tea."
+  },
+  {
+   "hindi": "Biscuit bhi le aao",
+   "english": "Bring some biscuits too."
+  },
+  {
+   "hindi": "Chai thandi ho gayi hai",
+   "english": "The tea has gone cold."
+  }
+ ],
+ "question": {
+  "hindi": "Chai garam kar do",
+  "prompt": "How do you say this in English?"
+ }
+}

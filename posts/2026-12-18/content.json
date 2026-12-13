@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Bike puncture",
+ "slides": [
+  {
+   "hindi": "Meri cycle ka tyre puncture ho gaya",
+   "english": "My bicycle tyre got a puncture."
+  },
+  {
+   "hindi": "Puncture wala kahan milega?",
+   "english": "Where can I find a puncture repair shop?"
+  },
+  {
+   "hindi": "Kitne paise lagenge?",
+   "english": "How much will it cost?"
+  },
+  {
+   "hindi": "Hawa bhar do",
+   "english": "Please fill some air in it."
+  },
+  {
+   "hindi": "Chain bhi dheela hai",
+   "english": "The chain is loose too."
+  }
+ ],
+ "question": {
+  "hindi": "Pump kahan hai?",
+  "prompt": "How do you say this in English?"
+ }
+}

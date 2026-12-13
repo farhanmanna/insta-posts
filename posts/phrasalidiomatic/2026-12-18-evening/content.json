@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Money and business",
+ "pages": [
+  {
+   "title": "Break even",
+   "meaning": "to earn the same amount as you spend",
+   "synonym": "cover costs",
+   "examples": [
+    "The shop finally broke even.",
+    "We need to break even this year."
+   ],
+   "tip": [
+    "break even -> no profit, no loss",
+    "Used in business"
+   ]
+  },
+  {
+   "title": "Hold up",
+   "meaning": "to cause a delay",
+   "synonym": "delay, slow down",
+   "examples": [
+    "Roadworks held up the traffic.",
+    "Sorry I'm late, the train was held up."
+   ],
+   "tip": [
+    "hold up + traffic / train",
+    "Passive: be held up"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Each other vs One another",
+   "intro": "Both show a shared action.",
+   "left": {
+    "label": "Each other",
+    "examples": [
+     "They love each other.",
+     "We helped each other."
+    ],
+    "note": "Two people"
+   },
+   "right": {
+    "label": "One another",
+    "examples": [
+     "The team trusts one another.",
+     "They respect one another."
+    ],
+    "note": "Three or more"
+   },
+   "tip": [
+    "each other -> two people",
+    "one another -> three or more"
+   ]
+  },
+  {
+   "title": "Turn into",
+   "meaning": "to change into something else",
+   "synonym": "become",
+   "examples": [
+    "The caterpillar turned into a butterfly.",
+    "The meeting turned into a party."
+   ],
+   "tip": [
+    "turn into + noun",
+    "turn into = change form"
+   ]
+  },
+  {
+   "title": "Take apart",
+   "meaning": "to separate something into its parts",
+   "synonym": "disassemble",
+   "examples": [
+    "I took the old fan apart.",
+    "She took apart the argument."
+   ],
+   "tip": [
+    "take apart = split up",
+    "Can also mean to criticise"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct for three friends?",
+   "options": [
+    "a) The three friends helped each other.",
+    "b) The three friends helped one another."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

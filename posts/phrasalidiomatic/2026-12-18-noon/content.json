@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Work and calm",
+ "pages": [
+  {
+   "title": "Take it easy",
+   "meaning": "to relax and not stress",
+   "synonym": "chill out, slow down",
+   "examples": [
+    "Take it easy after the exam.",
+    "You should take it easy this week."
+   ],
+   "tip": [
+    "take it easy -> relax",
+    "Also used to say goodbye"
+   ]
+  },
+  {
+   "title": "Show someone the ropes",
+   "meaning": "to teach someone how to do a job",
+   "synonym": "train, guide",
+   "examples": [
+    "My manager showed me the ropes.",
+    "Can you show the new intern the ropes?"
+   ],
+   "tip": [
+    "show someone the ropes",
+    "Used at work"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Lead vs Led",
+   "intro": "Same sound, different tenses.",
+   "left": {
+    "label": "Lead",
+    "examples": [
+     "She will lead the team.",
+     "Lead the way, please."
+    ],
+    "note": "Present: guide, go first"
+   },
+   "right": {
+    "label": "Led",
+    "examples": [
+     "He led the team last year.",
+     "It led to big changes."
+    ],
+    "note": "Past: guided, went first"
+   },
+   "tip": [
+    "Lead (present) -> guide",
+    "Led (past) -> guided before"
+   ]
+  },
+  {
+   "title": "Mind your own business",
+   "meaning": "do not interfere in other people's affairs",
+   "synonym": "stay out of it",
+   "examples": [
+    "Mind your own business, please.",
+    "He told me to mind my own business."
+   ],
+   "tip": [
+    "Rude if said to someone",
+    "Use it with care"
+   ]
+  },
+  {
+   "title": "Keep it down",
+   "meaning": "to speak or play more quietly",
+   "synonym": "lower your voice",
+   "examples": [
+    "Please keep it down, the baby is sleeping.",
+    "Keep it down, neighbours are home."
+   ],
+   "tip": [
+    "keep it down -> be quiet",
+    "Common at home"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Fill the gap: Please ___ it down, the baby is sleeping.",
+   "options": [
+    "a) keep",
+    "b) take"
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

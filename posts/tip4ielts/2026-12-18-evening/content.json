@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Online learning",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "VIRTUAL",
+     "bullets": [
+      "Existing online, not in a classroom.",
+      "Often used with *classes* or *lessons*."
+     ],
+     "examples": [
+      "Many students took *virtual* classes."
+     ]
+    },
+    {
+     "heading": "DIGITAL",
+     "bullets": [
+      "Using computer or electronic technology.",
+      "Often used with *resources*."
+     ],
+     "examples": [
+      "Schools now offer *digital* resources."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "FLEXIBLE",
+     "bullets": [
+      "Can change to suit different needs.",
+      "Often used with *schedule*."
+     ],
+     "example": "Online courses offer a *flexible* schedule."
+    },
+    {
+     "heading": "CONVENIENT",
+     "bullets": [
+      "Easy to use or to access.",
+      "Often used with *option*."
+     ],
+     "example": "Online study is a *convenient* option."
+    },
+    {
+     "heading": "ISOLATED",
+     "bullets": [
+      "Alone, with little contact.",
+      "Used for people, not places."
+     ],
+     "example": "Some students feel *isolated* online."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "CLASS TYPES",
+   "items": [
+    {
+     "word": "Lecture",
+     "meaning": "a talk given to a large group",
+     "example": "The *lecture* was recorded for students."
+    },
+    {
+     "word": "Tutorial",
+     "meaning": "a small session for discussion",
+     "example": "We attend a *tutorial* each week."
+    },
+    {
+     "word": "Seminar",
+     "meaning": "a meeting for detailed discussion",
+     "example": "The *seminar* covered climate policy."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Study verbs upgrade",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "study hard",
+     "devote time to study"
+    ],
+    [
+     "learn a lot",
+     "gain considerable knowledge"
+    ],
+    [
+     "look at",
+     "examine"
+    ],
+    [
+     "go over",
+     "review"
+    ],
+    [
+     "find out",
+     "determine"
+    ],
+    [
+     "do well",
+     "achieve good results"
+    ],
+    [
+     "get better",
+     "improve"
+    ],
+    [
+     "try hard",
+     "make every effort"
+    ],
+    [
+     "keep going",
+     "persevere"
+    ],
+    [
+     "check it",
+     "verify"
+    ],
+    [
+     "get ready",
+     "prepare"
+    ],
+    [
+     "think about",
+     "consider"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "online class",
+     "virtual course"
+    ],
+    [
+     "get the notes",
+     "access the materials"
+    ],
+    [
+     "sit the test",
+     "take the examination"
+    ],
+    [
+     "pass the course",
+     "complete the module"
+    ],
+    [
+     "mess up",
+     "make errors"
+    ],
+    [
+     "catch up",
+     "keep pace"
+    ],
+    [
+     "Zoom call",
+     "video conference"
+    ],
+    [
+     "ask a question",
+     "raise a query"
+    ],
+    [
+     "lots of work",
+     "heavy workload"
+    ],
+    [
+     "hard stuff",
+     "complex material"
+    ],
+    [
+     "do the homework",
+     "complete the assignment"
+    ],
+    [
+     "drop out",
+     "withdraw from study"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal?",
+   "options": [
+    "a) Online courses are kinda handy for busy people.",
+    "b) Online courses offer a convenient option for busy learners."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

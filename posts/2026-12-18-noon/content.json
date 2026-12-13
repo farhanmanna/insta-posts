@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Plant nursery",
+ "slides": [
+  {
+   "hindi": "Mujhe ek paudha chahiye",
+   "english": "I need a plant."
+  },
+  {
+   "hindi": "Ye paudha kitne ka hai?",
+   "english": "How much is this plant?"
+  },
+  {
+   "hindi": "Isme phool kab aayenge?",
+   "english": "When will it bloom?"
+  },
+  {
+   "hindi": "Dhoop mein rakhna hai ya chhaon mein?",
+   "english": "Should I keep it in sunlight or shade?"
+  },
+  {
+   "hindi": "Gamla bada chahiye",
+   "english": "I need a bigger pot."
+  }
+ ],
+ "question": {
+  "hindi": "Paani kitni der mein dein?",
+  "prompt": "How do you say this in English?"
+ }
+}
