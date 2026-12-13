@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Sick leave",
+ "slides": [
+  {
+   "hindi": "Mujhe bukhar hai",
+   "english": "I've got a high temperature."
+  },
+  {
+   "hindi": "Mera sar bahut dard kar raha hai",
+   "english": "My head is aching a lot."
+  },
+  {
+   "hindi": "Sick leave ka application likh do",
+   "english": "Please write a sick leave application."
+  },
+  {
+   "hindi": "Dawai le li hai",
+   "english": "I've already taken the medicine."
+  },
+  {
+   "hindi": "Kal tak theek ho jaunga",
+   "english": "I'll be better by tomorrow."
+  }
+ ],
+ "question": {
+  "hindi": "Doctor ne aaram karne ko kaha",
+  "prompt": "How do you say this in English?"
+ }
+}

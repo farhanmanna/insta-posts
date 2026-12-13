@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Language class",
+ "slides": [
+  {
+   "hindi": "English sikhne ki class kahan hai?",
+   "english": "Where is the English class?"
+  },
+  {
+   "hindi": "Pronunciation par dhyaan do",
+   "english": "Focus on your pronunciation."
+  },
+  {
+   "hindi": "Roz ek naya shabd yaad karo",
+   "english": "Learn one new word every day."
+  },
+  {
+   "hindi": "Grammar mein galti ho gayi",
+   "english": "I made a mistake in grammar."
+  },
+  {
+   "hindi": "Homework kal tak karna hai",
+   "english": "The homework is due tomorrow."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe bhi seekhna hai",
+  "prompt": "How do you say this in English?"
+ }
+}

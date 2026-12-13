@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Work and home",
+ "pages": [
+  {
+   "title": "Write off",
+   "meaning": "to treat something as lost or useless",
+   "synonym": "give up on",
+   "examples": [
+    "The insurer wrote off the car.",
+    "Don't write off your chances yet."
+   ],
+   "tip": [
+    "write off = consider lost",
+    "Also: write off a debt"
+   ]
+  },
+  {
+   "title": "Lay low",
+   "meaning": "to stay out of sight or avoid attention",
+   "synonym": "hide, stay out of sight",
+   "examples": [
+    "I'll lay low until the storm passes.",
+    "He laid low after the scandal."
+   ],
+   "tip": [
+    "lay low -> hide",
+    "Informal idiom"
+   ]
+  },
+  {
+   "title": "Keep track of",
+   "meaning": "to monitor or follow the progress of something",
+   "synonym": "monitor, follow",
+   "examples": [
+    "Keep track of your expenses.",
+    "I can't keep track of all these names."
+   ],
+   "tip": [
+    "keep track of + thing",
+    "Keep track -> stay informed"
+   ]
+  },
+  {
+   "title": "Make sense of",
+   "meaning": "to understand something confusing",
+   "synonym": "figure out, decode",
+   "examples": [
+    "I can't make sense of this map.",
+    "Try to make sense of the instructions."
+   ],
+   "tip": [
+    "make sense of -> understand",
+    "Often for confusing things"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Wear vs Dress",
+   "intro": "Both are about clothes.",
+   "left": {
+    "label": "Wear",
+    "examples": [
+     "She wears a red dress.",
+     "Wear a helmet, please."
+    ],
+    "note": "Have clothes on"
+   },
+   "right": {
+    "label": "Dress",
+    "examples": [
+     "Dress the baby in blue.",
+     "I dressed quickly for work."
+    ],
+    "note": "Put clothes on someone"
+   },
+   "tip": [
+    "wear -> be wearing",
+    "dress -> put clothes on"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I need to dress a warm coat today.",
+    "b) I need to wear a warm coat today."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

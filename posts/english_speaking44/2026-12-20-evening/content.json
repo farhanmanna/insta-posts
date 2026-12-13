@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Morning jog",
+ "slides": [
+  {
+   "hindi": "Subah ki jog ke liye nikalo",
+   "english": "Let's go out for a morning jog."
+  },
+  {
+   "hindi": "Park ke chakkar lagayenge",
+   "english": "We'll go round the park."
+  },
+  {
+   "hindi": "Thodi der stretching kar lo",
+   "english": "Do some stretching first."
+  },
+  {
+   "hindi": "Paani ki bottle saath le lo",
+   "english": "Take a water bottle with you."
+  },
+  {
+   "hindi": "Aaj bahut thand hai",
+   "english": "It's very cold today."
+  }
+ ],
+ "question": {
+  "hindi": "Kal subah jaldi uthna hai",
+  "prompt": "How do you say this in English?"
+ }
+}

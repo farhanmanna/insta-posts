@@ -4044,6 +4044,118 @@
     "CASUAL / FORMAL hiking"
    ],
    "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-20",
+   "slot": "noon",
+   "theme": "Driving test",
+   "english": [
+    "My driving test is tomorrow.",
+    "I need to learn reverse gear.",
+    "You must signal first.",
+    "Press the brake gently.",
+    "My instructor is very strict."
+   ],
+   "question": "Mera license ban gaya"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-20",
+   "slot": "evening",
+   "theme": "Sick leave",
+   "english": [
+    "I've got a high temperature.",
+    "My head is aching a lot.",
+    "Please write a sick leave application.",
+    "I've already taken the medicine.",
+    "I'll be better by tomorrow."
+   ],
+   "question": "Doctor ne aaram karne ko kaha"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-20",
+   "slot": "noon",
+   "theme": "Language class",
+   "english": [
+    "Where is the English class?",
+    "Focus on your pronunciation.",
+    "Learn one new word every day.",
+    "I made a mistake in grammar.",
+    "The homework is due tomorrow."
+   ],
+   "question": "Mujhe bhi seekhna hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-20",
+   "slot": "evening",
+   "theme": "Morning jog",
+   "english": [
+    "Let's go out for a morning jog.",
+    "We'll go round the park.",
+    "Do some stretching first.",
+    "Take a water bottle with you.",
+    "It's very cold today."
+   ],
+   "question": "Kal subah jaldi uthna hai"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-20",
+   "slot": "noon",
+   "theme": "Teamwork and calm moments",
+   "english": [
+    "Pitch in",
+    "Play it safe",
+    "Miss vs Lose",
+    "Go with the flow",
+    "Keep a low profile"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-20",
+   "slot": "evening",
+   "theme": "Work and home",
+   "english": [
+    "Write off",
+    "Lay low",
+    "Keep track of",
+    "Make sense of",
+    "Wear vs Dress"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-20",
+   "slot": "noon",
+   "theme": "Driving and road safety",
+   "english": [
+    "ROAD SAFETY / SPEED",
+    "ACCIDENT / COLLISION / INJURY",
+    "LICENCE / LEARNER / INSTRUCTOR",
+    "Instead of 'crash'",
+    "CASUAL / FORMAL driving"
+   ],
+   "question": "Which sentence sounds more formal?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-20",
+   "slot": "evening",
+   "theme": "Weddings and traditions",
+   "english": [
+    "CEREMONY / RITUAL",
+    "ELABORATE / LAVISH / MODEST",
+    "GUESTS / INVITE / ATTEND",
+    "Wedding adjectives",
+    "CASUAL / FORMAL weddings"
+   ],
+   "question": "Which sentence sounds more formal?"
   }
  ]
 }

@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Weddings and traditions",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "CEREMONY",
+     "bullets": [
+      "A formal event with set traditions.",
+      "Often used with *religious* or *traditional*."
+     ],
+     "examples": [
+      "The *ceremony* lasted most of the afternoon."
+     ]
+    },
+    {
+     "heading": "RITUAL",
+     "bullets": [
+      "A set action done in a tradition.",
+      "Often used with *cultural*."
+     ],
+     "examples": [
+      "Many *rituals* are passed down through families."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "ELABORATE",
+     "bullets": [
+      "Detailed and complicated.",
+      "Often used with *decoration* or *plans*."
+     ],
+     "example": "The couple planned an *elaborate* ceremony."
+    },
+    {
+     "heading": "LAVISH",
+     "bullets": [
+      "Very rich and expensive.",
+      "Often used with *party* or *feast*."
+     ],
+     "example": "They hosted a *lavish* reception."
+    },
+    {
+     "heading": "MODEST",
+     "bullets": [
+      "Small and simple.",
+      "Often used with *budget* or *celebration*."
+     ],
+     "example": "They held a *modest* celebration at home."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "WEDDING WORDS",
+   "items": [
+    {
+     "word": "Guest",
+     "meaning": "a person invited to an event",
+     "example": "Over three hundred *guests* attended."
+    },
+    {
+     "word": "Invite",
+     "meaning": "to ask someone to attend",
+     "example": "We will *invite* our closest friends."
+    },
+    {
+     "word": "Attend",
+     "meaning": "to be present at an event",
+     "example": "Many relatives will *attend* the wedding."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Wedding adjectives",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "very big",
+     "grand"
+    ],
+    [
+     "very beautiful",
+     "stunning"
+    ],
+    [
+     "very happy",
+     "overjoyed"
+    ],
+    [
+     "very expensive",
+     "costly"
+    ],
+    [
+     "very simple",
+     "plain"
+    ],
+    [
+     "very old",
+     "traditional"
+    ],
+    [
+     "very tasty",
+     "delicious"
+    ],
+    [
+     "very loud",
+     "raucous"
+    ],
+    [
+     "very nice",
+     "charming"
+    ],
+    [
+     "very busy",
+     "hectic"
+    ],
+    [
+     "very colourful",
+     "vibrant"
+    ],
+    [
+     "very long",
+     "lengthy"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "big party",
+     "grand celebration"
+    ],
+    [
+     "fancy",
+     "elaborate"
+    ],
+    [
+     "a lot of food",
+     "an abundant buffet"
+    ],
+    [
+     "get dressed",
+     "dress formally"
+    ],
+    [
+     "the bride's family",
+     "the bride's relatives"
+    ],
+    [
+     "lots of people",
+     "a large gathering"
+    ],
+    [
+     "gift",
+     "present"
+    ],
+    [
+     "the big day",
+     "the wedding day"
+    ],
+    [
+     "hang out",
+     "socialise"
+    ],
+    [
+     "party time",
+     "festivities"
+    ],
+    [
+     "cool outfit",
+     "attire"
+    ],
+    [
+     "put on a show",
+     "stage a performance"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal?",
+   "options": [
+    "a) The wedding was super fancy and everyone had loads of fun.",
+    "b) The wedding was lavish, and the guests enjoyed the festivities greatly."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

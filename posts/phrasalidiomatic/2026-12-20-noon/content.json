@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Teamwork and calm moments",
+ "pages": [
+  {
+   "title": "Pitch in",
+   "meaning": "to help with a shared task",
+   "synonym": "chip in, help out",
+   "examples": [
+    "Everyone pitched in to clean the kitchen.",
+    "Please pitch in with the costs."
+   ],
+   "tip": [
+    "pitch in -> help together",
+    "Used for shared work"
+   ]
+  },
+  {
+   "title": "Play it safe",
+   "meaning": "to avoid taking risks",
+   "synonym": "be careful",
+   "examples": [
+    "I'll play it safe and take an umbrella.",
+    "Play it safe with your savings."
+   ],
+   "tip": [
+    "play it safe -> avoid risk",
+    "Idiom: be cautious"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Miss vs Lose",
+   "intro": "Both can describe losing something.",
+   "left": {
+    "label": "Miss",
+    "examples": [
+     "I missed the bus.",
+     "I miss my family."
+    ],
+    "note": "Not catch it / feel absence"
+   },
+   "right": {
+    "label": "Lose",
+    "examples": [
+     "I lost my keys.",
+     "We lost the game."
+    ],
+    "note": "No longer have it / not win"
+   },
+   "tip": [
+    "miss -> not catch, or feel absence",
+    "lose -> no longer have, or not win"
+   ]
+  },
+  {
+   "title": "Go with the flow",
+   "meaning": "to accept things as they happen",
+   "synonym": "be easy-going",
+   "examples": [
+    "Let's just go with the flow today.",
+    "She goes with the flow at work."
+   ],
+   "tip": [
+    "go with the flow -> relax",
+    "Idiom: relaxed attitude"
+   ]
+  },
+  {
+   "title": "Keep a low profile",
+   "meaning": "to avoid attracting attention",
+   "synonym": "stay quiet",
+   "examples": [
+    "He kept a low profile after the news.",
+    "Keep a low profile until things settle."
+   ],
+   "tip": [
+    "keep a low profile -> stay quiet",
+    "Used for people in the news"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I lost the bus this morning.",
+    "b) I missed the bus this morning."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

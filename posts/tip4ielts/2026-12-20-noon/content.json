@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Driving and road safety",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "ROAD SAFETY",
+     "bullets": [
+      "Measures that protect drivers and walkers.",
+      "Often used with *campaign*."
+     ],
+     "examples": [
+      "The government launched a *road safety* campaign."
+     ]
+    },
+    {
+     "heading": "SPEED",
+     "bullets": [
+      "How fast a vehicle moves.",
+      "Often used with *limit*."
+     ],
+     "examples": [
+      "Strict *speed limits* reduce accidents."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "ACCIDENT",
+     "bullets": [
+      "An unplanned event causing harm.",
+      "Often used with *cause*."
+     ],
+     "example": "Most *accidents* happen through distraction."
+    },
+    {
+     "heading": "COLLISION",
+     "bullets": [
+      "A crash between two vehicles.",
+      "More formal than crash."
+     ],
+     "example": "The *collision* blocked the highway for hours."
+    },
+    {
+     "heading": "INJURY",
+     "bullets": [
+      "Physical harm to a person.",
+      "Often used with *serious*."
+     ],
+     "example": "Some drivers suffer serious *injuries*."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "LICENCE WORDS",
+   "items": [
+    {
+     "word": "Licence",
+     "meaning": "an official document allowing you to drive",
+     "example": "She passed her driving *licence* last month."
+    },
+    {
+     "word": "Learner",
+     "meaning": "a person who is learning to drive",
+     "example": "A *learner* must display a sign."
+    },
+    {
+     "word": "Instructor",
+     "meaning": "a person who teaches driving",
+     "example": "My *instructor* was very patient."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'crash'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "crash into",
+     "collide with"
+    ],
+    [
+     "bad crash",
+     "serious collision"
+    ],
+    [
+     "go fast",
+     "exceed the speed limit"
+    ],
+    [
+     "stop suddenly",
+     "brake abruptly"
+    ],
+    [
+     "get hurt",
+     "sustain injuries"
+    ],
+    [
+     "car broke down",
+     "vehicle malfunctioned"
+    ],
+    [
+     "get a ticket",
+     "receive a fine"
+    ],
+    [
+     "be careful",
+     "exercise caution"
+    ],
+    [
+     "very safe",
+     "secure"
+    ],
+    [
+     "in a hurry",
+     "in a rush"
+    ],
+    [
+     "very dangerous",
+     "hazardous"
+    ],
+    [
+     "take a test",
+     "sit the driving test"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "cop",
+     "police officer"
+    ],
+    [
+     "ticket",
+     "penalty notice"
+    ],
+    [
+     "car crash",
+     "road traffic accident"
+    ],
+    [
+     "bad driver",
+     "reckless driver"
+    ],
+    [
+     "road rules",
+     "traffic regulations"
+    ],
+    [
+     "drive slow",
+     "drive at a reduced speed"
+    ],
+    [
+     "wear a belt",
+     "fasten a seatbelt"
+    ],
+    [
+     "learn to drive",
+     "undertake driving lessons"
+    ],
+    [
+     "fast car",
+     "high-performance vehicle"
+    ],
+    [
+     "fix the car",
+     "repair the vehicle"
+    ],
+    [
+     "get stuck",
+     "become immobilised"
+    ],
+    [
+     "get home",
+     "return home"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal?",
+   "options": [
+    "a) The cops gave him a ticket, which was kinda unfair.",
+    "b) The police officer issued a penalty notice to the driver."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

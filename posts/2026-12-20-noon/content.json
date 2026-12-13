@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Driving test",
+ "slides": [
+  {
+   "hindi": "Driving test kal hai",
+   "english": "My driving test is tomorrow."
+  },
+  {
+   "hindi": "Mujhe reverse gear sikhna hai",
+   "english": "I need to learn reverse gear."
+  },
+  {
+   "hindi": "Signal pehle dena zaroori hai",
+   "english": "You must signal first."
+  },
+  {
+   "hindi": "Brake dhire daba do",
+   "english": "Press the brake gently."
+  },
+  {
+   "hindi": "Instructor bahut sakht hai",
+   "english": "My instructor is very strict."
+  }
+ ],
+ "question": {
+  "hindi": "Mera license ban gaya",
+  "prompt": "How do you say this in English?"
+ }
+}
