@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Newspapers and news",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "HEADLINE",
+     "bullets": [
+      "The title of a news story.",
+      "Short and eye-catching."
+     ],
+     "examples": [
+      "The *headline* shocked the nation."
+     ]
+    },
+    {
+     "heading": "COLUMN",
+     "bullets": [
+      "A regular article by one writer.",
+      "Also a vertical block of text."
+     ],
+     "examples": [
+      "She writes a weekly *column* on health."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "REPORT",
+     "bullets": [
+      "Tell people about an event.",
+      "Often followed by *that*."
+     ],
+     "example": "The paper *reported* that prices had risen."
+    },
+    {
+     "heading": "CLAIM",
+     "bullets": [
+      "Say something is true without proof.",
+      "Often followed by *that*."
+     ],
+     "example": "Critics *claim* that the plan is too costly."
+    },
+    {
+     "heading": "ARGUE",
+     "bullets": [
+      "Give reasons for a view.",
+      "Often followed by *that*."
+     ],
+     "example": "Experts *argue* that schools need more funding."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "MEDIA WORDS",
+   "items": [
+    {
+     "word": "Publish",
+     "meaning": "to produce and release a printed work",
+     "example": "The newspaper *publishes* every morning."
+    },
+    {
+     "word": "Circulation",
+     "meaning": "the number of copies sold",
+     "example": "The paper has a large *circulation*."
+    },
+    {
+     "word": "Editorial",
+     "meaning": "an article giving the editor's opinion",
+     "example": "The *editorial* criticised the new law."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Band 8 news phrases",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "big news",
+     "major development"
+    ],
+    [
+     "fake news",
+     "misinformation"
+    ],
+    [
+     "told everyone",
+     "announced"
+    ],
+    [
+     "a lot of people",
+     "widespread public"
+    ],
+    [
+     "get worse",
+     "deteriorate"
+    ],
+    [
+     "get better",
+     "improve"
+    ],
+    [
+     "very important",
+     "significant"
+    ],
+    [
+     "go up",
+     "rise"
+    ],
+    [
+     "go down",
+     "decline"
+    ],
+    [
+     "look into",
+     "investigate"
+    ],
+    [
+     "find out",
+     "uncover"
+    ],
+    [
+     "changed a lot",
+     "transformed"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "the news says",
+     "reports indicate"
+    ],
+    [
+     "made up",
+     "fabricated"
+    ],
+    [
+     "big story",
+     "major event"
+    ],
+    [
+     "fact check",
+     "verify facts"
+    ],
+    [
+     "bad news",
+     "adverse news"
+    ],
+    [
+     "the paper said",
+     "the newspaper stated"
+    ],
+    [
+     "says that",
+     "asserts that"
+    ],
+    [
+     "learned about",
+     "became aware of"
+    ],
+    [
+     "hot topic",
+     "contentious issue"
+    ],
+    [
+     "the truth",
+     "the facts"
+    ],
+    [
+     "straight away",
+     "immediately"
+    ],
+    [
+     "spread fast",
+     "spread rapidly"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) The news said loads of people are annoyed.",
+    "b) Many citizens have expressed considerable concern."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

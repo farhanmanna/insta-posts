@@ -3708,6 +3708,118 @@
     "CASUAL / FORMAL AI"
    ],
    "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-17",
+   "slot": "noon",
+   "theme": "Shoe shopping",
+   "english": [
+    "I like these shoes.",
+    "Is this size available?",
+    "Please show me a bigger size.",
+    "Where is the trial room?",
+    "These shoes are very tight."
+   ],
+   "question": "Yeh size chhota hai"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-17",
+   "slot": "evening",
+   "theme": "Power cut",
+   "english": [
+    "The power went off again today.",
+    "Please switch on the inverter.",
+    "The fan has stopped too.",
+    "When will the electricity come back?",
+    "I need to charge my phone."
+   ],
+   "question": "Mujhe mombatti chahiye"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-17",
+   "slot": "noon",
+   "theme": "Study group",
+   "english": [
+    "We'll study together.",
+    "Who is coming?",
+    "Let's meet at the library tomorrow.",
+    "I didn't understand this chapter.",
+    "Please share your notes."
+   ],
+   "question": "Kal milte hain"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-17",
+   "slot": "evening",
+   "theme": "Sweets and mithai",
+   "english": [
+    "Open the box of sweets.",
+    "How much are the laddoos?",
+    "Please pack one kilo of barfi.",
+    "Don't eat too many sweets.",
+    "Do you have sugar-free sweets?"
+   ],
+   "question": "Mithai bahut meethi hai"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-17",
+   "slot": "noon",
+   "theme": "Opinions and memories",
+   "english": [
+    "Ring a bell",
+    "Give it a shot",
+    "Train vs Teach",
+    "Come clean",
+    "Cut it fine"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-17",
+   "slot": "evening",
+   "theme": "Dinner and school",
+   "english": [
+    "Dig in",
+    "Hang on",
+    "Stationary vs Stationery",
+    "Make the grade",
+    "Pass on"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-17",
+   "slot": "noon",
+   "theme": "Newspapers and news",
+   "english": [
+    "HEADLINE / COLUMN",
+    "REPORT / CLAIM / ARGUE",
+    "PUBLISH / CIRCULATION",
+    "Band 8 news phrases",
+    "CASUAL / FORMAL news"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-17",
+   "slot": "evening",
+   "theme": "Cafes and coffee",
+   "english": [
+    "AFFORDABLE / CHEAP",
+    "CALM / COSY / BUSY",
+    "BARISTA / ESPRESSO",
+    "Cafe adjectives",
+    "CASUAL / FORMAL cafe"
+   ],
+   "question": "Which sentence sounds more formal?"
   }
  ]
 }

@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Cafes and coffee",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "AFFORDABLE",
+     "bullets": [
+      "Costs a fair, reasonable amount.",
+      "Positive when talking about prices."
+     ],
+     "examples": [
+      "The café offers *affordable* lunches."
+     ]
+    },
+    {
+     "heading": "CHEAP",
+     "bullets": [
+      "Low in price, sometimes low in quality.",
+      "Can sound negative in Writing."
+     ],
+     "examples": [
+      "Instant coffee is *cheap*, but tasteless."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "CALM",
+     "bullets": [
+      "Quiet and relaxing.",
+      "Often used with *atmosphere*."
+     ],
+     "example": "The café has a *calm* atmosphere."
+    },
+    {
+     "heading": "COSY",
+     "bullets": [
+      "Warm, comfortable and small.",
+      "Often used with *corner*."
+     ],
+     "example": "We found a *cosy* corner by the window."
+    },
+    {
+     "heading": "BUSY",
+     "bullets": [
+      "Full of people or activity.",
+      "Often used with *street*."
+     ],
+     "example": "The café is always *busy* at weekends."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "CAFE WORDS",
+   "items": [
+    {
+     "word": "Barista",
+     "meaning": "a person who makes coffee",
+     "example": "The *barista* made a perfect latte."
+    },
+    {
+     "word": "Espresso",
+     "meaning": "strong coffee in a small cup",
+     "example": "I ordered a double *espresso*."
+    },
+    {
+     "word": "Takeaway",
+     "meaning": "food or drink to take outside",
+     "example": "We bought a *takeaway* coffee."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Cafe adjectives",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "very nice",
+     "delightful"
+    ],
+    [
+     "very good",
+     "excellent"
+    ],
+    [
+     "really tasty",
+     "delicious"
+    ],
+    [
+     "very hot",
+     "piping hot"
+    ],
+    [
+     "very cold",
+     "chilled"
+    ],
+    [
+     "very quiet",
+     "tranquil"
+    ],
+    [
+     "very busy",
+     "bustling"
+    ],
+    [
+     "very friendly",
+     "welcoming"
+    ],
+    [
+     "very expensive",
+     "pricey"
+    ],
+    [
+     "very strong",
+     "robust"
+    ],
+    [
+     "very fresh",
+     "freshly prepared"
+    ],
+    [
+     "very big",
+     "generous"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "yummy",
+     "delicious"
+    ],
+    [
+     "coffee place",
+     "café"
+    ],
+    [
+     "get a coffee",
+     "purchase a beverage"
+    ],
+    [
+     "hang out",
+     "spend time"
+    ],
+    [
+     "cool place",
+     "appealing venue"
+    ],
+    [
+     "grab a seat",
+     "take a seat"
+    ],
+    [
+     "pricey",
+     "expensive"
+    ],
+    [
+     "super good",
+     "outstanding"
+    ],
+    [
+     "chat",
+     "converse"
+    ],
+    [
+     "wait ages",
+     "wait for a long time"
+    ],
+    [
+     "want more",
+     "request a refill"
+    ],
+    [
+     "a big cup",
+     "a large beverage"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal?",
+   "options": [
+    "a) The café is kinda pricey, but it's super good.",
+    "b) The café is expensive, but the food is outstanding."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

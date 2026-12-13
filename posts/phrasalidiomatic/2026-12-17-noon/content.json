@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Opinions and memories",
+ "pages": [
+  {
+   "title": "Ring a bell",
+   "meaning": "to sound familiar when you hear it",
+   "synonym": "remind you of something",
+   "examples": [
+    "That name rings a bell.",
+    "The song rings a bell for me."
+   ],
+   "tip": [
+    "Idiom: sounds familiar",
+    "ring a bell -> remember"
+   ]
+  },
+  {
+   "title": "Give it a shot",
+   "meaning": "to try something once",
+   "synonym": "have a go",
+   "examples": [
+    "Let's give it a shot.",
+    "I'll give the recipe a shot tonight."
+   ],
+   "tip": [
+    "give it a shot -> try",
+    "Friendly and informal"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "curve",
+   "title": "Train vs Teach",
+   "intro": "Both involve learning, but differently.",
+   "left": {
+    "label": "Teach",
+    "examples": [
+     "She teaches maths.",
+     "He taught me to swim."
+    ],
+    "note": "Give knowledge"
+   },
+   "right": {
+    "label": "Train",
+    "examples": [
+     "They train every morning.",
+     "I train for the marathon."
+    ],
+    "note": "Build skills or fitness"
+   },
+   "tip": [
+    "teach -> knowledge, lessons",
+    "train -> practice, sport"
+   ]
+  },
+  {
+   "title": "Come clean",
+   "meaning": "to admit a secret or mistake",
+   "synonym": "confess",
+   "examples": [
+    "I came clean about the broken vase.",
+    "You should come clean to your parents."
+   ],
+   "tip": [
+    "come clean -> confess",
+    "Often used with 'about'"
+   ]
+  },
+  {
+   "title": "Cut it fine",
+   "meaning": "to leave very little time to do something",
+   "synonym": "cut it close",
+   "examples": [
+    "We cut it fine to catch the train.",
+    "You're cutting it fine with that deadline."
+   ],
+   "tip": [
+    "cut it fine -> almost late",
+    "Informal idiom"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I'll give it a shot.",
+    "b) I'll give it a shoot."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

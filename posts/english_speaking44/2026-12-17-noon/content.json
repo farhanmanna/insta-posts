@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Study group",
+ "slides": [
+  {
+   "hindi": "Hum sab saath mein padhenge",
+   "english": "We'll study together."
+  },
+  {
+   "hindi": "Kaun kaun aa raha hai?",
+   "english": "Who is coming?"
+  },
+  {
+   "hindi": "Chalo kal library mein milte hain",
+   "english": "Let's meet at the library tomorrow."
+  },
+  {
+   "hindi": "Yeh chapter samajh nahi aaya",
+   "english": "I didn't understand this chapter."
+  },
+  {
+   "hindi": "Notes share kar do",
+   "english": "Please share your notes."
+  }
+ ],
+ "question": {
+  "hindi": "Kal milte hain",
+  "prompt": "How do you say this in English?"
+ }
+}

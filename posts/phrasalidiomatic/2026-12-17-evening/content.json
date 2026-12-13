@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Dinner and school",
+ "pages": [
+  {
+   "title": "Dig in",
+   "meaning": "to start eating with enthusiasm",
+   "synonym": "tuck in",
+   "examples": [
+    "Dinner's ready, dig in!",
+    "The kids dug in to the pizza."
+   ],
+   "tip": [
+    "Dig in -> start eating",
+    "Used for meals"
+   ]
+  },
+  {
+   "title": "Hang on",
+   "meaning": "to wait for a short time",
+   "synonym": "wait",
+   "examples": [
+    "Hang on a minute, I'm coming.",
+    "Hang on, I need my phone."
+   ],
+   "tip": [
+    "Hang on = wait",
+    "Hang on to = keep hold of"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "divider",
+   "title": "Stationary vs Stationery",
+   "intro": "Sound alike, but spelled differently.",
+   "left": {
+    "label": "Stationary",
+    "examples": [
+     "The car stayed stationary.",
+     "A stationary object."
+    ],
+    "note": "Not moving"
+   },
+   "right": {
+    "label": "Stationery",
+    "examples": [
+     "Buy pens and stationery.",
+     "Office stationery is cheap."
+    ],
+    "note": "Pens, paper, supplies"
+   },
+   "tip": [
+    "stationary -> still (A for 'at a standstill')",
+    "stationery -> paper (E for envelope)"
+   ]
+  },
+  {
+   "title": "Make the grade",
+   "meaning": "to reach the required standard",
+   "synonym": "measure up",
+   "examples": [
+    "She made the grade in maths.",
+    "Did the essay make the grade?"
+   ],
+   "tip": [
+    "make the grade -> pass",
+    "Used for tests and standards"
+   ]
+  },
+  {
+   "title": "Pass on",
+   "meaning": "to give something to someone else",
+   "synonym": "hand down, share",
+   "examples": [
+    "Please pass on my thanks.",
+    "She passed on her old books."
+   ],
+   "tip": [
+    "pass on + thing + to + person",
+    "Also: pass on a message"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) I need new stationary for school.",
+    "b) I need new stationery for school."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

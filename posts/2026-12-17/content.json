@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Power cut",
+ "slides": [
+  {
+   "hindi": "Aaj phir light chali gayi",
+   "english": "The power went off again today."
+  },
+  {
+   "hindi": "Inverter chalu karo",
+   "english": "Please switch on the inverter."
+  },
+  {
+   "hindi": "Fan bhi band ho gaya hai",
+   "english": "The fan has stopped too."
+  },
+  {
+   "hindi": "Bijli kab aayegi?",
+   "english": "When will the electricity come back?"
+  },
+  {
+   "hindi": "Mobile ko charge karna hai",
+   "english": "I need to charge my phone."
+  }
+ ],
+ "question": {
+  "hindi": "Mujhe mombatti chahiye",
+  "prompt": "How do you say this in English?"
+ }
+}

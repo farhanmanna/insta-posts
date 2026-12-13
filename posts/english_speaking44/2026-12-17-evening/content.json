@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Sweets and mithai",
+ "slides": [
+  {
+   "hindi": "Mithai ka dabba kholo",
+   "english": "Open the box of sweets."
+  },
+  {
+   "hindi": "Laddoo kitne ke hain?",
+   "english": "How much are the laddoos?"
+  },
+  {
+   "hindi": "Ek kilo barfi pack kar dijiye",
+   "english": "Please pack one kilo of barfi."
+  },
+  {
+   "hindi": "Bahut zyada meetha mat khao",
+   "english": "Don't eat too many sweets."
+  },
+  {
+   "hindi": "Sugar-free mithai hai kya?",
+   "english": "Do you have sugar-free sweets?"
+  }
+ ],
+ "question": {
+  "hindi": "Mithai bahut meethi hai",
+  "prompt": "How do you say this in English?"
+ }
+}

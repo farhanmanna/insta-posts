@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Shoe shopping",
+ "slides": [
+  {
+   "hindi": "Mujhe ye joote pasand hain",
+   "english": "I like these shoes."
+  },
+  {
+   "hindi": "Kya ye size available hai?",
+   "english": "Is this size available?"
+  },
+  {
+   "hindi": "Thoda bada size dikhaiye",
+   "english": "Please show me a bigger size."
+  },
+  {
+   "hindi": "Trial room kahan hai?",
+   "english": "Where is the trial room?"
+  },
+  {
+   "hindi": "Ye joota bahut tight hai",
+   "english": "These shoes are very tight."
+  }
+ ],
+ "question": {
+  "hindi": "Yeh size chhota hai",
+  "prompt": "How do you say this in English?"
+ }
+}
