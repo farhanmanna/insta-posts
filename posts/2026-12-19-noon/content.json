@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Lost wallet",
+ "slides": [
+  {
+   "hindi": "Mera purse kho gaya hai",
+   "english": "I've lost my purse."
+  },
+  {
+   "hindi": "Usme kuch paise the",
+   "english": "There was some money in it."
+  },
+  {
+   "hindi": "Police complaint kahan karun?",
+   "english": "Where can I file a police complaint?"
+  },
+  {
+   "hindi": "Mere card block karwane hain",
+   "english": "I need to block my cards."
+  },
+  {
+   "hindi": "Agar mil jaye to call karna",
+   "english": "Please call me if you find it."
+  }
+ ],
+ "question": {
+  "hindi": "Mera purse gum gaya hai",
+  "prompt": "How do you say this in English?"
+ }
+}

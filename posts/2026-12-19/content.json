@@ -1,0 +1,32 @@
+{
+ "handle": "learnenglishsentences",
+ "website": "www.englishsentences.in",
+ "header": "Daily use English Sentences",
+ "theme": "Bakery visit",
+ "slides": [
+  {
+   "hindi": "Taaza bread kab bana hai?",
+   "english": "When was the bread baked?"
+  },
+  {
+   "hindi": "Ek dozen pav do",
+   "english": "Give me a dozen buns."
+  },
+  {
+   "hindi": "Cake par naam likhwa do",
+   "english": "Please get a name written on the cake."
+  },
+  {
+   "hindi": "Yeh biscuit kitne ka hai?",
+   "english": "How much is this biscuit?"
+  },
+  {
+   "hindi": "Thodi der mein wapas aaunga",
+   "english": "I'll come back in a while."
+  }
+ ],
+ "question": {
+  "hindi": "Ek pav aur do",
+  "prompt": "How do you say this in English?"
+ }
+}

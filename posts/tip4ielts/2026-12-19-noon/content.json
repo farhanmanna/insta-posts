@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Hospitals and clinics",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "HOSPITAL",
+     "bullets": [
+      "A large place where patients receive care.",
+      "Often has many wards."
+     ],
+     "examples": [
+      "The *hospital* has a new emergency unit."
+     ]
+    },
+    {
+     "heading": "CLINIC",
+     "bullets": [
+      "A smaller centre for outpatient care.",
+      "Often run by a doctor or a team."
+     ],
+     "examples": [
+      "I visited a local *clinic* for a check-up."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "TREAT",
+     "bullets": [
+      "Give medical care to someone.",
+      "Often followed by *for*."
+     ],
+     "example": "Doctors *treat* patients for infections."
+    },
+    {
+     "heading": "CURE",
+     "bullets": [
+      "Make an illness go away completely.",
+      "Not all illnesses can be *cured*."
+     ],
+     "example": "Scientists hope to *cure* the disease."
+    },
+    {
+     "heading": "RECOVER",
+     "bullets": [
+      "Get better after an illness.",
+      "Often followed by *from*."
+     ],
+     "example": "She *recovered* from the operation quickly."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "HOSPITAL WORDS",
+   "items": [
+    {
+     "word": "Ward",
+     "meaning": "a room with beds for patients",
+     "example": "He was moved to the *ward* this morning."
+    },
+    {
+     "word": "Surgery",
+     "meaning": "an operation to treat a problem",
+     "example": "The *surgery* lasted three hours."
+    },
+    {
+     "word": "ICU",
+     "meaning": "intensive care unit for critical patients",
+     "example": "The patient stayed in the *ICU* overnight."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'sick'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "very sick",
+     "seriously ill"
+    ],
+    [
+     "a bit sick",
+     "unwell"
+    ],
+    [
+     "feel bad",
+     "feel unwell"
+    ],
+    [
+     "get better",
+     "recover"
+    ],
+    [
+     "very sore",
+     "extremely painful"
+    ],
+    [
+     "very tired",
+     "exhausted"
+    ],
+    [
+     "very weak",
+     "frail"
+    ],
+    [
+     "healthy again",
+     "fully recovered"
+    ],
+    [
+     "sick person",
+     "patient"
+    ],
+    [
+     "big problem",
+     "serious condition"
+    ],
+    [
+     "very strong",
+     "robust"
+    ],
+    [
+     "doctor visit",
+     "medical consultation"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "doc",
+     "physician"
+    ],
+    [
+     "a shot",
+     "an injection"
+    ],
+    [
+     "a checkup",
+     "a routine examination"
+    ],
+    [
+     "get fixed",
+     "undergo treatment"
+    ],
+    [
+     "feel rough",
+     "feel unwell"
+    ],
+    [
+     "bug",
+     "infection"
+    ],
+    [
+     "pain killer",
+     "analgesic"
+    ],
+    [
+     "get seen",
+     "be examined"
+    ],
+    [
+     "in bed",
+     "confined to bed"
+    ],
+    [
+     "the drugs",
+     "the medication"
+    ],
+    [
+     "stay in",
+     "remain at home"
+    ],
+    [
+     "fine now",
+     "fully recovered"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) The doc said I'm okay now.",
+    "b) The physician confirmed that the patient has fully recovered."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

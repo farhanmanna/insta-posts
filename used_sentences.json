@@ -3932,6 +3932,118 @@
     "CASUAL / FORMAL classes"
    ],
    "question": "Which sentence sounds more formal?"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-19",
+   "slot": "noon",
+   "theme": "Lost wallet",
+   "english": [
+    "I've lost my purse.",
+    "There was some money in it.",
+    "Where can I file a police complaint?",
+    "I need to block my cards.",
+    "Please call me if you find it."
+   ],
+   "question": "Mera purse gum gaya hai"
+  },
+  {
+   "channel": "learnenglishsentences",
+   "date": "2026-12-19",
+   "slot": "evening",
+   "theme": "Bakery visit",
+   "english": [
+    "When was the bread baked?",
+    "Give me a dozen buns.",
+    "Please get a name written on the cake.",
+    "How much is this biscuit?",
+    "I'll come back in a while."
+   ],
+   "question": "Ek pav aur do"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-19",
+   "slot": "noon",
+   "theme": "Chess game",
+   "english": [
+    "Let's play a game.",
+    "That move was wrong.",
+    "You play with the black pieces.",
+    "Your king is in danger.",
+    "I lost, let's play again."
+   ],
+   "question": "Ab tumhari baari hai"
+  },
+  {
+   "channel": "english_speaking44",
+   "date": "2026-12-19",
+   "slot": "evening",
+   "theme": "Beach trip",
+   "english": [
+    "We're going to the beach tomorrow.",
+    "Park the car in the parking lot.",
+    "The water is very cold.",
+    "We'll collect some shells.",
+    "The sun is very strong today."
+   ],
+   "question": "Sunscreen lagana mat bhoolna"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-19",
+   "slot": "noon",
+   "theme": "Helping and starting over",
+   "english": [
+    "Get a move on",
+    "Lend a hand",
+    "Hung vs Hanged",
+    "Turn over a new leaf",
+    "Break the news"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "phrasalidiomatic",
+   "date": "2026-12-19",
+   "slot": "evening",
+   "theme": "Family and friends",
+   "english": [
+    "Make up for",
+    "Round up",
+    "Stand by",
+    "Bring vs Carry",
+    "Get the picture"
+   ],
+   "question": "Which one is correct?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-19",
+   "slot": "noon",
+   "theme": "Hospitals and clinics",
+   "english": [
+    "HOSPITAL / CLINIC",
+    "TREAT / CURE / RECOVER",
+    "WARD / SURGERY / ICU",
+    "Instead of 'sick'",
+    "CASUAL / FORMAL health care"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
+  },
+  {
+   "channel": "tip4ielts",
+   "date": "2026-12-19",
+   "slot": "evening",
+   "theme": "Hiking and mountains",
+   "english": [
+    "TRAIL / SUMMIT",
+    "CHALLENGING / SCENIC / REMOTE",
+    "ASCEND / DESCEND / EQUIPMENT",
+    "Instead of 'climb'",
+    "CASUAL / FORMAL hiking"
+   ],
+   "question": "Which sentence sounds more formal for Writing Task 2?"
   }
  ]
 }

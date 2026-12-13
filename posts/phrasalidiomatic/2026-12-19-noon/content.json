@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Helping and starting over",
+ "pages": [
+  {
+   "title": "Get a move on",
+   "meaning": "to hurry up",
+   "synonym": "speed up, hurry",
+   "examples": [
+    "Get a move on, the bus is here!",
+    "We need to get a move on."
+   ],
+   "tip": [
+    "get a move on -> hurry",
+    "Informal, friendly tone"
+   ]
+  },
+  {
+   "title": "Lend a hand",
+   "meaning": "to help someone with a task",
+   "synonym": "help out",
+   "examples": [
+    "Can you lend me a hand with these boxes?",
+    "She always lends a hand at work."
+   ],
+   "tip": [
+    "lend a hand + with + task",
+    "Lend = give, hand = help"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "circles",
+   "title": "Hung vs Hanged",
+   "intro": "Both are past forms of hang.",
+   "left": {
+    "label": "Hung",
+    "examples": [
+     "I hung the picture.",
+     "The coats were hung neatly."
+    ],
+    "note": "Most everyday uses"
+   },
+   "right": {
+    "label": "Hanged",
+    "examples": [
+     "The rope hanged the man.",
+     "Hanged in the past, sadly."
+    ],
+    "note": "Only for execution"
+   },
+   "tip": [
+    "hung -> pictures, clothes",
+    "hanged -> people (formal)"
+   ]
+  },
+  {
+   "title": "Turn over a new leaf",
+   "meaning": "to start behaving better or differently",
+   "synonym": "start afresh",
+   "examples": [
+    "He turned over a new leaf this year.",
+    "I'm turning over a new leaf today."
+   ],
+   "tip": [
+    "Idiom: fresh start",
+    "Often used at New Year"
+   ]
+  },
+  {
+   "title": "Break the news",
+   "meaning": "to tell someone sad or shocking news",
+   "synonym": "reveal the news",
+   "examples": [
+    "She broke the news gently.",
+    "Who will break the news to them?"
+   ],
+   "tip": [
+    "break the news to someone",
+    "Used for sad or big news"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) The painter hanged the picture on the wall.",
+    "b) The painter hung the picture on the wall."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "handle": "phrasalidiomatic",
+ "theme": "Family and friends",
+ "pages": [
+  {
+   "title": "Make up for",
+   "meaning": "to compensate for a mistake or loss",
+   "synonym": "compensate",
+   "examples": [
+    "I'll make up for missing your birthday.",
+    "Nothing can make up for that loss."
+   ],
+   "tip": [
+    "make up for + mistake",
+    "Used with sorry-type situations"
+   ]
+  },
+  {
+   "title": "Round up",
+   "meaning": "to gather people or things together",
+   "synonym": "collect, gather",
+   "examples": [
+    "Round up the kids for dinner.",
+    "We rounded up everyone for the photo."
+   ],
+   "tip": [
+    "round up + people / things",
+    "round up = also 'increase to a whole number'"
+   ]
+  },
+  {
+   "title": "Stand by",
+   "meaning": "to support someone, or be ready to act",
+   "synonym": "support, wait ready",
+   "examples": [
+    "My friends stood by me.",
+    "Stand by, the call will start soon."
+   ],
+   "tip": [
+    "stand by someone -> support",
+    "stand by -> be ready"
+   ]
+  },
+  {
+   "type": "compare",
+   "layout": "steps",
+   "title": "Bring vs Carry",
+   "intro": "Both involve moving something.",
+   "left": {
+    "label": "Carry",
+    "examples": [
+     "She carried the heavy bag.",
+     "I carry my laptop everywhere."
+    ],
+    "note": "Hold and move"
+   },
+   "right": {
+    "label": "Bring",
+    "examples": [
+     "Please bring your ID.",
+     "Bring a friend to the party."
+    ],
+    "note": "Come with something"
+   },
+   "tip": [
+    "bring -> towards the speaker",
+    "carry -> move from one place"
+   ]
+  },
+  {
+   "title": "Get the picture",
+   "meaning": "to understand a situation",
+   "synonym": "understand",
+   "examples": [
+    "Now I get the picture.",
+    "Do you get the picture?"
+   ],
+   "tip": [
+    "get the picture -> understand",
+    "Informal idiom"
+   ]
+  },
+  {
+   "type": "question",
+   "title": "Your turn!",
+   "question": "Which one is correct?",
+   "options": [
+    "a) Please carry me a glass of water.",
+    "b) Please bring me a glass of water."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Chess game",
+ "slides": [
+  {
+   "hindi": "Chalo ek game khelte hain",
+   "english": "Let's play a game."
+  },
+  {
+   "hindi": "Yeh chaal galat thi",
+   "english": "That move was wrong."
+  },
+  {
+   "hindi": "Tum kaale se khelte ho",
+   "english": "You play with the black pieces."
+  },
+  {
+   "hindi": "Tumhara king khatre mein hai",
+   "english": "Your king is in danger."
+  },
+  {
+   "hindi": "Main haar gaya, phir khelenge",
+   "english": "I lost, let's play again."
+  }
+ ],
+ "question": {
+  "hindi": "Ab tumhari baari hai",
+  "prompt": "How do you say this in English?"
+ }
+}

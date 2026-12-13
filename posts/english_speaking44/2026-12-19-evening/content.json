@@ -1,0 +1,32 @@
+{
+ "handle": "english_speaking44",
+ "website": "",
+ "header": "Daily use English Sentences",
+ "theme": "Beach trip",
+ "slides": [
+  {
+   "hindi": "Kal beach jaana hai",
+   "english": "We're going to the beach tomorrow."
+  },
+  {
+   "hindi": "Gaadi parking mein daal dena",
+   "english": "Park the car in the parking lot."
+  },
+  {
+   "hindi": "Paani bahut thanda hai",
+   "english": "The water is very cold."
+  },
+  {
+   "hindi": "Shell collect karenge",
+   "english": "We'll collect some shells."
+  },
+  {
+   "hindi": "Dhoop bahut tez hai",
+   "english": "The sun is very strong today."
+  }
+ ],
+ "question": {
+  "hindi": "Sunscreen lagana mat bhoolna",
+  "prompt": "How do you say this in English?"
+ }
+}

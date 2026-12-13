@@ -1,0 +1,201 @@
+{
+ "handle": "tip4ielts",
+ "theme": "Hiking and mountains",
+ "pages": [
+  {
+   "type": "sections",
+   "sections": [
+    {
+     "heading": "TRAIL",
+     "bullets": [
+      "A path through nature for walking.",
+      "Often marked with signs."
+     ],
+     "examples": [
+      "The *trail* leads to a waterfall."
+     ]
+    },
+    {
+     "heading": "SUMMIT",
+     "bullets": [
+      "The highest point of a mountain.",
+      "Also used for a meeting of leaders."
+     ],
+     "examples": [
+      "We reached the *summit* at sunrise."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pens",
+   "sections": [
+    {
+     "heading": "CHALLENGING",
+     "bullets": [
+      "Difficult but rewarding.",
+      "Often used with *route* or *climb*."
+     ],
+     "example": "The *challenging* route took six hours."
+    },
+    {
+     "heading": "SCENIC",
+     "bullets": [
+      "Beautiful to look at.",
+      "Often used with *views* or *drive*."
+     ],
+     "example": "We took a *scenic* route through the hills."
+    },
+    {
+     "heading": "REMOTE",
+     "bullets": [
+      "Far away from towns.",
+      "Used for places, not people."
+     ],
+     "example": "They stayed in a *remote* village."
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": "CLIMBING WORDS",
+   "items": [
+    {
+     "word": "Ascend",
+     "meaning": "to go up or climb",
+     "example": "The path begins to *ascend* steeply."
+    },
+    {
+     "word": "Descend",
+     "meaning": "to go down",
+     "example": "We *descended* after lunch."
+    },
+    {
+     "word": "Equipment",
+     "meaning": "tools and gear needed for an activity",
+     "example": "Pack the right *equipment* for the climb."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Instead of 'climb'",
+   "tag": "UPGRADE",
+   "rows": [
+    [
+     "go up",
+     "ascend"
+    ],
+    [
+     "go down",
+     "descend"
+    ],
+    [
+     "walk a lot",
+     "trek"
+    ],
+    [
+     "hard walk",
+     "strenuous trek"
+    ],
+    [
+     "very tall",
+     "towering"
+    ],
+    [
+     "big hill",
+     "steep incline"
+    ],
+    [
+     "very high",
+     "elevated"
+    ],
+    [
+     "get to the top",
+     "reach the summit"
+    ],
+    [
+     "nice view",
+     "breathtaking view"
+    ],
+    [
+     "stop for a bit",
+     "take a brief rest"
+    ],
+    [
+     "go slowly",
+     "proceed cautiously"
+    ],
+    [
+     "get lost",
+     "lose your bearings"
+    ]
+   ]
+  },
+  {
+   "type": "glossary",
+   "left": "CASUAL",
+   "right": "FORMAL",
+   "rows": [
+    [
+     "hill walk",
+     "hike"
+    ],
+    [
+     "big hill",
+     "mountain"
+    ],
+    [
+     "lots of people",
+     "large crowds"
+    ],
+    [
+     "wear good shoes",
+     "wear appropriate footwear"
+    ],
+    [
+     "gear",
+     "equipment"
+    ],
+    [
+     "camp out",
+     "stay overnight in a tent"
+    ],
+    [
+     "tiring",
+     "strenuous"
+    ],
+    [
+     "cool view",
+     "impressive scenery"
+    ],
+    [
+     "go off the path",
+     "deviate from the trail"
+    ],
+    [
+     "make it",
+     "complete the route"
+    ],
+    [
+     "rest",
+     "take a break"
+    ],
+    [
+     "hard to walk",
+     "difficult to traverse"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "title": "YOUR TURN!",
+   "question": "Which sentence sounds more formal for Writing Task 2?",
+   "options": [
+    "a) Hiking is kinda fun, and the views are cool.",
+    "b) Hiking is a rewarding activity that offers breathtaking scenery."
+   ],
+   "cta": "Write a or b in the comments!"
+  }
+ ]
+}
